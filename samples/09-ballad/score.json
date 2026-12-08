@@ -1,0 +1,82 @@
+{
+  "id": "09-ballad",
+  "profile": "Ballad",
+  "lyric": "月の舟が　岸を離れる",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Wide legato arc with a held closing vowel",
+  "tempo": 102.58,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 62,
+      "beats": 0.75,
+      "kana": "つ"
+    },
+    {
+      "midi": 65,
+      "beats": 0.75,
+      "kana": "き"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 69,
+      "beats": 1,
+      "kana": "ふ"
+    },
+    {
+      "midi": 70,
+      "beats": 0.75,
+      "kana": "ね"
+    },
+    {
+      "midi": 69,
+      "beats": 1,
+      "kana": "が"
+    },
+    {
+      "midi": null,
+      "beats": 0.25,
+      "kana": ""
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "き"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "し"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "は"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "な"
+    },
+    {
+      "midi": 70,
+      "beats": 0.75,
+      "kana": "れ"
+    },
+    {
+      "midi": 69,
+      "beats": 2.5,
+      "kana": "る"
+    }
+  ]
+}

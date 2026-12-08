@@ -1,0 +1,82 @@
+{
+  "id": "05-happy",
+  "profile": "Happy",
+  "lyric": "坂を越えたら　空が跳ねた",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Rising sequence with a bright second peak",
+  "tempo": 95.74,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 64,
+      "beats": 0.5,
+      "kana": "さ"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "こ"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "え"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "た"
+    },
+    {
+      "midi": 72,
+      "beats": 1.25,
+      "kana": "ら"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "そ"
+    },
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "ら"
+    },
+    {
+      "midi": 74,
+      "beats": 0.5,
+      "kana": "が"
+    },
+    {
+      "midi": 76,
+      "beats": 1,
+      "kana": "は"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "ね"
+    },
+    {
+      "midi": 72,
+      "beats": 2.25,
+      "kana": "た"
+    }
+  ]
+}

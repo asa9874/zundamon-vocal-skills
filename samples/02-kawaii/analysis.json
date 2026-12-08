@@ -1,0 +1,350 @@
+{
+  "credit": "VOICEVOX:ずんだもん",
+  "engine": {
+    "version": "0.26.2",
+    "style": {
+      "name": "ノーマル",
+      "id": 3003,
+      "type": "frame_decode"
+    },
+    "teacher": {
+      "name": "ノーマル",
+      "id": 6000,
+      "type": "sing"
+    },
+    "teacher_character": "波音リツ",
+    "frame_rate": 93.75,
+    "can_predict_volume": true
+  },
+  "sample_rate": 24000,
+  "lyric": "桃の雲に　耳をつけた",
+  "versions": {
+    "Original": {
+      "file": "original.wav",
+      "analysis": {
+        "duration_seconds": 6.99733,
+        "peak_dbfs": -6.389,
+        "active_rms_dbfs": -20.63,
+        "near_clip_samples": 0,
+        "max_sample_step": 0.3328,
+        "mostly_untracked_vowels": 0,
+        "vowels_checked": 12,
+        "median_abs_center_cents": 13.27,
+        "median_center_spread_cents": 23.4,
+        "inter_vowel_rms_sd_db": 2.91,
+        "notes": [
+          {
+            "id": "0",
+            "midi": 67,
+            "phoneme": "o",
+            "center_cents": -23.44,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -20.14
+          },
+          {
+            "id": "1",
+            "midi": 67,
+            "phoneme": "o",
+            "center_cents": -0.08,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.53
+          },
+          {
+            "id": "2",
+            "midi": 71,
+            "phoneme": "o",
+            "center_cents": -32.72,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -17.7
+          },
+          {
+            "id": "3",
+            "midi": 69,
+            "phoneme": "u",
+            "center_cents": -15.86,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.78
+          },
+          {
+            "id": "4",
+            "midi": 72,
+            "phoneme": "o",
+            "center_cents": -3.52,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -16.74
+          },
+          {
+            "id": "5",
+            "midi": 71,
+            "phoneme": "i",
+            "center_cents": 29.14,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -24.68
+          },
+          {
+            "id": "7",
+            "midi": 67,
+            "phoneme": "i",
+            "center_cents": 13.92,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -23.65
+          },
+          {
+            "id": "8",
+            "midi": 69,
+            "phoneme": "i",
+            "center_cents": -7.49,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -24.42
+          },
+          {
+            "id": "9",
+            "midi": 71,
+            "phoneme": "o",
+            "center_cents": 4.39,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -17.46
+          },
+          {
+            "id": "10",
+            "midi": 72,
+            "phoneme": "u",
+            "center_cents": -2.4,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.12
+          },
+          {
+            "id": "11",
+            "midi": 74,
+            "phoneme": "e",
+            "center_cents": -53.12,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -16.54
+          },
+          {
+            "id": "12",
+            "midi": 72,
+            "phoneme": "a",
+            "center_cents": 12.61,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -19.94
+          }
+        ],
+        "raw_near_clip_samples": 0,
+        "matched_gain_db": 0.0
+      },
+      "edits": {}
+    },
+    "Tuned": {
+      "file": "tuned.wav",
+      "analysis": {
+        "duration_seconds": 6.99733,
+        "peak_dbfs": -5.893,
+        "active_rms_dbfs": -20.63,
+        "near_clip_samples": 0,
+        "max_sample_step": 0.3786,
+        "mostly_untracked_vowels": 0,
+        "vowels_checked": 12,
+        "median_abs_center_cents": 11.84,
+        "median_center_spread_cents": 19.78,
+        "inter_vowel_rms_sd_db": 2.91,
+        "notes": [
+          {
+            "id": "0",
+            "midi": 67,
+            "phoneme": "o",
+            "center_cents": -14.74,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -19.61
+          },
+          {
+            "id": "1",
+            "midi": 67,
+            "phoneme": "o",
+            "center_cents": 2.91,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.1
+          },
+          {
+            "id": "2",
+            "midi": 71,
+            "phoneme": "o",
+            "center_cents": -23.91,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -17.33
+          },
+          {
+            "id": "3",
+            "midi": 69,
+            "phoneme": "u",
+            "center_cents": -11.03,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.59
+          },
+          {
+            "id": "4",
+            "midi": 72,
+            "phoneme": "o",
+            "center_cents": -0.4,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -16.58
+          },
+          {
+            "id": "5",
+            "midi": 71,
+            "phoneme": "i",
+            "center_cents": 18.31,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -24.75
+          },
+          {
+            "id": "7",
+            "midi": 67,
+            "phoneme": "i",
+            "center_cents": 12.64,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -23.56
+          },
+          {
+            "id": "8",
+            "midi": 69,
+            "phoneme": "i",
+            "center_cents": -3.99,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -24.1
+          },
+          {
+            "id": "9",
+            "midi": 71,
+            "phoneme": "o",
+            "center_cents": 3.82,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -17.52
+          },
+          {
+            "id": "10",
+            "midi": 72,
+            "phoneme": "u",
+            "center_cents": -2.9,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -22.05
+          },
+          {
+            "id": "11",
+            "midi": 74,
+            "phoneme": "e",
+            "center_cents": -33.16,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -16.44
+          },
+          {
+            "id": "12",
+            "midi": 72,
+            "phoneme": "a",
+            "center_cents": 18.19,
+            "voiced_windows": 5,
+            "vowel_rms_dbfs": -19.75
+          }
+        ],
+        "raw_near_clip_samples": 0,
+        "matched_gain_db": -0.961
+      },
+      "edits": {
+        "edited_notes": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "centers": [
+          {
+            "id": "0",
+            "phoneme": "o",
+            "target_hz": 391.995,
+            "engine_center_cents": -32.92
+          },
+          {
+            "id": "1",
+            "phoneme": "o",
+            "target_hz": 391.995,
+            "engine_center_cents": -12.42
+          },
+          {
+            "id": "2",
+            "phoneme": "o",
+            "target_hz": 493.883,
+            "engine_center_cents": -34.87
+          },
+          {
+            "id": "3",
+            "phoneme": "u",
+            "target_hz": 440.0,
+            "engine_center_cents": -16.51
+          },
+          {
+            "id": "4",
+            "phoneme": "o",
+            "target_hz": 523.251,
+            "engine_center_cents": -5.73
+          },
+          {
+            "id": "5",
+            "phoneme": "i",
+            "target_hz": 493.883,
+            "engine_center_cents": 32.89
+          },
+          {
+            "id": "7",
+            "phoneme": "i",
+            "target_hz": 391.995,
+            "engine_center_cents": -3.07
+          },
+          {
+            "id": "8",
+            "phoneme": "i",
+            "target_hz": 440.0,
+            "engine_center_cents": -15.11
+          },
+          {
+            "id": "9",
+            "phoneme": "o",
+            "target_hz": 493.883,
+            "engine_center_cents": -0.43
+          },
+          {
+            "id": "10",
+            "phoneme": "u",
+            "target_hz": 523.251,
+            "engine_center_cents": -7.38
+          },
+          {
+            "id": "11",
+            "phoneme": "e",
+            "target_hz": 587.33,
+            "engine_center_cents": -86.05
+          },
+          {
+            "id": "12",
+            "phoneme": "a",
+            "target_hz": 523.251,
+            "engine_center_cents": 18.8
+          }
+        ],
+        "profile": "Kawaii",
+        "articulation": "bounce",
+        "strength": 1.0,
+        "max_cents": 30.224191691492642,
+        "max_envelope_db": 2.6999448978533622,
+        "pitch_conditioned_volume": true
+      }
+    }
+  }
+}

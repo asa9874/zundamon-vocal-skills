@@ -1,0 +1,77 @@
+{
+  "id": "02-kawaii",
+  "profile": "Kawaii",
+  "lyric": "桃の雲に　耳をつけた",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Bouncy repeated notes and bright upward reply",
+  "tempo": 88.91,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "も"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "も"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "く"
+    },
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "も"
+    },
+    {
+      "midi": 71,
+      "beats": 1,
+      "kana": "に"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "み"
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "み"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "つ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.5,
+      "kana": "け"
+    },
+    {
+      "midi": 72,
+      "beats": 2.75,
+      "kana": "た"
+    }
+  ]
+}

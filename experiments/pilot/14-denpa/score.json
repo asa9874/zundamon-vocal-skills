@@ -1,0 +1,92 @@
+{
+  "id": "14-denpa",
+  "profile": "Denpa",
+  "lyric": "ぴかぴか針が　くるくる回るよ",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Fast repeated cells, short accents and a long punchline",
+  "tempo": 111.7,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "ぴ"
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "ぴ"
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "は"
+    },
+    {
+      "midi": 76,
+      "beats": 0.5,
+      "kana": "り"
+    },
+    {
+      "midi": 72,
+      "beats": 1.25,
+      "kana": "が"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "く"
+    },
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "る"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "く"
+    },
+    {
+      "midi": 72,
+      "beats": 0.5,
+      "kana": "る"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "ま"
+    },
+    {
+      "midi": 76,
+      "beats": 0.5,
+      "kana": "わ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "る"
+    },
+    {
+      "midi": 72,
+      "beats": 3.25,
+      "kana": "よ"
+    }
+  ]
+}

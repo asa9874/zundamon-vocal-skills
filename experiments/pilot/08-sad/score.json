@@ -1,0 +1,77 @@
+{
+  "id": "08-sad",
+  "profile": "Sad",
+  "lyric": "雨のあとに　鍵を置いた",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Falling phrases with a brief semitone tension",
+  "tempo": 109.42,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "あ"
+    },
+    {
+      "midi": 67,
+      "beats": 0.75,
+      "kana": "め"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 65,
+      "beats": 1,
+      "kana": "あ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.75,
+      "kana": "と"
+    },
+    {
+      "midi": 62,
+      "beats": 1.5,
+      "kana": "に"
+    },
+    {
+      "midi": null,
+      "beats": 0.75,
+      "kana": ""
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 64,
+      "beats": 0.75,
+      "kana": "ぎ"
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 61,
+      "beats": 1,
+      "kana": "お"
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "い"
+    },
+    {
+      "midi": 60,
+      "beats": 2.75,
+      "kana": "た"
+    }
+  ]
+}

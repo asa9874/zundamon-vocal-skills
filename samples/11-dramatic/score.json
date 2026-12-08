@@ -1,0 +1,77 @@
+{
+  "id": "11-dramatic",
+  "profile": "Dramatic",
+  "lyric": "影を越えて　鐘を鳴らせ",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Low opening against a high accented climax",
+  "tempo": 109.42,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 60,
+      "beats": 1,
+      "kana": "か"
+    },
+    {
+      "midi": 60,
+      "beats": 0.5,
+      "kana": "げ"
+    },
+    {
+      "midi": 63,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 65,
+      "beats": 0.75,
+      "kana": "こ"
+    },
+    {
+      "midi": 63,
+      "beats": 0.75,
+      "kana": "え"
+    },
+    {
+      "midi": 67,
+      "beats": 1.25,
+      "kana": "て"
+    },
+    {
+      "midi": null,
+      "beats": 0.75,
+      "kana": ""
+    },
+    {
+      "midi": 63,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "ね"
+    },
+    {
+      "midi": 70,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "な"
+    },
+    {
+      "midi": 75,
+      "beats": 1.25,
+      "kana": "ら"
+    },
+    {
+      "midi": 72,
+      "beats": 3,
+      "kana": "せ"
+    }
+  ]
+}

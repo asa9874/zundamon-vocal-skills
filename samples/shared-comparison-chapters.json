@@ -1,0 +1,82 @@
+[
+  {
+    "seconds": 0.0,
+    "sample": "shared",
+    "version": "original"
+  },
+  {
+    "seconds": 7.347,
+    "sample": "shared",
+    "version": "natural"
+  },
+  {
+    "seconds": 14.695,
+    "sample": "shared",
+    "version": "kawaii"
+  },
+  {
+    "seconds": 22.042,
+    "sample": "shared",
+    "version": "lazy"
+  },
+  {
+    "seconds": 29.389,
+    "sample": "shared",
+    "version": "cozy"
+  },
+  {
+    "seconds": 36.737,
+    "sample": "shared",
+    "version": "happy"
+  },
+  {
+    "seconds": 44.084,
+    "sample": "shared",
+    "version": "energetic"
+  },
+  {
+    "seconds": 51.431,
+    "sample": "shared",
+    "version": "emotional"
+  },
+  {
+    "seconds": 58.779,
+    "sample": "shared",
+    "version": "sad"
+  },
+  {
+    "seconds": 66.126,
+    "sample": "shared",
+    "version": "ballad"
+  },
+  {
+    "seconds": 73.473,
+    "sample": "shared",
+    "version": "dreamy"
+  },
+  {
+    "seconds": 80.821,
+    "sample": "shared",
+    "version": "dramatic"
+  },
+  {
+    "seconds": 88.168,
+    "sample": "shared",
+    "version": "playful"
+  },
+  {
+    "seconds": 95.515,
+    "sample": "shared",
+    "version": "anime-pop"
+  },
+  {
+    "seconds": 102.863,
+    "sample": "shared",
+    "version": "denpa"
+  },
+  {
+    "seconds": 110.21,
+    "sample": "shared",
+    "version": "vocaloid"
+  }
+]

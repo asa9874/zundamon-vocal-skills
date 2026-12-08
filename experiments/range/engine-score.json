@@ -1,0 +1,664 @@
+{
+  "notes": [
+    {
+      "id": "lead",
+      "key": null,
+      "frame_length": 22,
+      "lyric": ""
+    },
+    {
+      "id": "0",
+      "key": 57,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "1",
+      "key": 57,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "2",
+      "key": 57,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "3",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "4",
+      "key": 58,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "5",
+      "key": 58,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "6",
+      "key": 58,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "7",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "8",
+      "key": 59,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "9",
+      "key": 59,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "10",
+      "key": 59,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "11",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "12",
+      "key": 60,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "13",
+      "key": 60,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "14",
+      "key": 60,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "15",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "16",
+      "key": 61,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "17",
+      "key": 61,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "18",
+      "key": 61,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "19",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "20",
+      "key": 62,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "21",
+      "key": 62,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "22",
+      "key": 62,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "23",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "24",
+      "key": 63,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "25",
+      "key": 63,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "26",
+      "key": 63,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "27",
+      "key": null,
+      "frame_length": 14,
+      "lyric": ""
+    },
+    {
+      "id": "28",
+      "key": 64,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "29",
+      "key": 64,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "30",
+      "key": 64,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "31",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "32",
+      "key": 65,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "33",
+      "key": 65,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "34",
+      "key": 65,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "35",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "36",
+      "key": 66,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "37",
+      "key": 66,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "38",
+      "key": 66,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "39",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "40",
+      "key": 67,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "41",
+      "key": 67,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "42",
+      "key": 67,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "43",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "44",
+      "key": 68,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "45",
+      "key": 68,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "46",
+      "key": 68,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "47",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "48",
+      "key": 69,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "49",
+      "key": 69,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "50",
+      "key": 69,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "51",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "52",
+      "key": 70,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "53",
+      "key": 70,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "54",
+      "key": 70,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "55",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "56",
+      "key": 71,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "57",
+      "key": 71,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "58",
+      "key": 71,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "59",
+      "key": null,
+      "frame_length": 14,
+      "lyric": ""
+    },
+    {
+      "id": "60",
+      "key": 72,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "61",
+      "key": 72,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "62",
+      "key": 72,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "63",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "64",
+      "key": 73,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "65",
+      "key": 73,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "66",
+      "key": 73,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "67",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "68",
+      "key": 74,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "69",
+      "key": 74,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "70",
+      "key": 74,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "71",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "72",
+      "key": 75,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "73",
+      "key": 75,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "74",
+      "key": 75,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "75",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "76",
+      "key": 76,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "77",
+      "key": 76,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "78",
+      "key": 76,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "79",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "80",
+      "key": 77,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "81",
+      "key": 77,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "82",
+      "key": 77,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "83",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "84",
+      "key": 78,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "85",
+      "key": 78,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "86",
+      "key": 78,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "87",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "88",
+      "key": 79,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "89",
+      "key": 79,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "90",
+      "key": 79,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "91",
+      "key": null,
+      "frame_length": 14,
+      "lyric": ""
+    },
+    {
+      "id": "92",
+      "key": 80,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "93",
+      "key": 80,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "94",
+      "key": 80,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "95",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "96",
+      "key": 81,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "97",
+      "key": 81,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "98",
+      "key": 81,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "99",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "100",
+      "key": 82,
+      "frame_length": 51,
+      "lyric": "あ"
+    },
+    {
+      "id": "101",
+      "key": 82,
+      "frame_length": 40,
+      "lyric": "い"
+    },
+    {
+      "id": "102",
+      "key": 82,
+      "frame_length": 41,
+      "lyric": "う"
+    },
+    {
+      "id": "103",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "104",
+      "key": 83,
+      "frame_length": 50,
+      "lyric": "あ"
+    },
+    {
+      "id": "105",
+      "key": 83,
+      "frame_length": 41,
+      "lyric": "い"
+    },
+    {
+      "id": "106",
+      "key": 83,
+      "frame_length": 40,
+      "lyric": "う"
+    },
+    {
+      "id": "107",
+      "key": null,
+      "frame_length": 13,
+      "lyric": ""
+    },
+    {
+      "id": "tail",
+      "key": null,
+      "frame_length": 17,
+      "lyric": ""
+    }
+  ]
+}

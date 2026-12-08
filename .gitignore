@@ -1,0 +1,7 @@
+__pycache__/
+.voicevox-cache/
+engine-probe*
+engine.log
+*.tmp
+*.tmp.mp3
+.venv/
