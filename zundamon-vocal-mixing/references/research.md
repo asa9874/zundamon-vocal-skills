@@ -1,5 +1,7 @@
 # Implementation and evidence
 
+[Mixing guide](../README.md) · [Mix decisions and outputs](mix-decisions.md)
+
 ## Production methods applied
 
 | Source | Applied technique |
@@ -15,8 +17,10 @@
 
 ## What the renderer measures
 
-The spectral dynamics stages respond to the incoming vocal's band-energy ratios. A profile sets maximum processing and the kind of space. Timing, density, detected gaps and backing overlap inform the arrangement-dependent decisions. Input from an aligned note score improves the duration and density cues. Acoustic pitch, sibilance and note-density estimates can be wrong near weak attacks or dense consonants. The dry input can be replayed at the same loudness to assess the effect of those choices.
+- **Tone and space.** Band-energy ratios drive spectral processing. The profile sets the limits and the kind of space.
+- **Timing and density.** The renderer uses the note lengths, gaps and overlap with the backing. An aligned score improves the timing cues near weak attacks and dense consonants.
+- **A/B and stems.** Compare the gain-matched dry vocal and mix at the same loudness. Use the return stems, LUFS, true peak and decay measurements to inspect the processing. Listen for smooth consonants, a clear next entry and a stable mono center.
 
-Dry and effect stems are separated. A wet waveform with stereo side energy and a longer decay establishes a different signal and amount of space. LUFS, true peak and a difference in decay do not establish a more human vocal delivery. Listen for smooth consonants, consonant masking on the next entry, an audible residual tail and a stable mono center.
+## Runtime and licensing
 
 No third-party audio or plugin is bundled. The runner uses separately installed FFmpeg, NumPy and SciPy. The sound in the demonstrations was synthesized locally by VOICEVOX and carries the Zundamon credit. [FFmpeg licensing](https://ffmpeg.org/legal.html) · [NumPy license](https://numpy.org/doc/stable/license.html) · [SciPy license](https://github.com/scipy/scipy/blob/v1.16.3/LICENSE.txt) · [Zundamon voice terms](https://www.zunko.jp/con_ongen_kiyaku.html)

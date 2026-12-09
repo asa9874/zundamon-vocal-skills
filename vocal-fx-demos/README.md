@@ -1,20 +1,33 @@
 # 즌다몽 보컬 FX 테스트
 
-**[영상용 대사 37초](video-preview.mp3)** · [구간표](video-preview-chapters.json)
+[FX 샘플 모음](../samples/README.md#보컬-fx) · [FX 카탈로그와 사용법](../zundamon-vocal-effects/README.md) · [개별 샘플](#개별-샘플)
 
-새로 합성한 즌다몽 대사 「こちら、ずんだもん。聞こえるのだ？」를 원본 → 무전기 → 장내 방송 → 문 너머 → 수중 → 헬멧 → 속삭임 → 방송 진행자 → 검열음 순서로 들을 수 있다.
+## 효과별 맞춤 대사와 가창
 
-**[재미용 가창 26초](fun-preview.mp3)** · [구간표](fun-preview-chapters.json)
+효과에 어울리는 원본을 각각 새로 합성했다. 30쌍의 원본·변조 MP3와 대사는 [README 비교표](../README.ko.md#변조특수효과-mp3)에 있다. 일본어 대사 26개와 짧은 가창 4개를 사용했다. [대사·악보·효과 설정](scene-recipes.json) · [음량·피크·합성 스타일 기록](scenes/verification.json)
 
-같은 노래 구절을 원본 → 카툰 떨림 → 오래된 테이프 → 통신 끊김 → 재생 정지 → 음성 동결 → 역재생 → 유령 순서로 들을 수 있다.
+VOICEVOX Editor를 켠 상태에서 저장소 루트에서 실행한다. Python 의존성은 믹싱 Skill의 `requirements.txt`를 설치한다. FFmpeg의 `rubberband`와 `libmp3lame`이 필요하다.
 
-**[19초 변조 비교 듣기](quick-contrast.mp3)**
+```powershell
+python zundamon-vocal-effects/scripts/render_scenes.py vocal-fx-demos/scene-recipes.json --out vocal-fx-demos/scenes
+```
 
-원본 → 낮고 큰 목소리 → 높고 작은 목소리 → 보코더 → 무전기 → 스터터 순서다.
+## 미리듣기
 
-[단독 효과 29종과 조합 1종 모음](all-effects.mp3) · [구간표](all-effects-chapters.json) · [측정값](verification.json)
+아래 연속 재생 파일은 한 음성에 여러 효과를 차례로 입힌 기존 비교다.
 
-같은 즌다몽 가사와 멜로디를 사용하고, 길게 울리는 효과에는 꼬리까지 담았다. 개별 음원의 통합 음량은 약 −19 LUFS다.
+| 음원 | 듣는 순서 | 구간표 |
+| --- | --- | --- |
+| [영상용 대사 · 37초](video-preview.mp3) | 원본 → 무전기 → 장내 방송 → 문 너머 → 수중 → 헬멧 → 속삭임 → 방송 진행자 → 검열음 | [JSON](video-preview-chapters.json) |
+| [재미용 가창 · 26초](fun-preview.mp3) | 원본 → 카툰 떨림 → 오래된 테이프 → 통신 끊김 → 재생 정지 → 음성 동결 → 역재생 → 유령 | [JSON](fun-preview-chapters.json) |
+| [변조 비교 · 19초](quick-contrast.mp3) | 원본 → 낮고 큰 목소리 → 높고 작은 목소리 → 보코더 → 무전기 → 스터터 | — |
+| [전체 효과](all-effects.mp3) | 단독 효과 29종과 조합 1종 | [JSON](all-effects-chapters.json) |
+
+영상용 대사에는 새로 합성한 「こちら、ずんだもん。聞こえるのだ？」를 사용했다.
+
+## 개별 샘플
+
+같은 가사와 멜로디에 효과를 하나씩 적용했다. 길게 울리는 효과는 잔향까지 담았고, 개별 음원의 통합 음량은 약 −19 LUFS다. [음원별 측정값](verification.json)
 
 | 효과 | 바로 듣기 | 들어볼 지점 |
 | --- | --- | --- |
@@ -50,6 +63,6 @@
 | 음성 역재생 | [MP3](reverse-voice.mp3) · [WAV](reverse-voice.wav) | 발음과 멜로디 전체를 되감음 |
 | 무전기 + 비트크러시 + 딜레이 | [MP3](radio-echo.mp3) · [WAV](radio-echo.wav) | 무전기 질감이 좌우로 이어지는 복합 효과 |
 
-샘플의 음량, 피크, 원본과의 파형 차이, 파일 디코딩을 확인했다. 스테레오 효과는 헤드폰에서 좌우를, 스피커에서 가운데 보컬의 남는 정도를 비교할 수 있다. [Skill](../zundamon-vocal-effects/SKILL.md) · [효과별 느낌과 활용 예](../zundamon-vocal-effects/README.md) · [자료 및 검증 방법](../zundamon-vocal-effects/references/research.md)
+샘플의 음량, 피크, 원본과의 파형 차이, 파일 디코딩을 확인했다. 헤드폰에서는 좌우 이동을, 스피커에서는 가운데 남는 보컬을 비교할 수 있다. [자료와 검증 방법](../zundamon-vocal-effects/references/research.md)
 
 음성 크레딧 **VOICEVOX:ずんだもん**

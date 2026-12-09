@@ -1,72 +1,89 @@
-# 즌다몽 가창 조교 Skill
+# 즌다몽 보컬 Skill
 
-[English](README.md)
+[English](README.md) · [샘플 모음](samples/README.md) · [라이선스 및 크레딧](docs/LICENSES.md)
 
-로컬 VOICEVOX의 즌다몽 허밍으로 일본어 노래를 합성하는 Codex Agent Skill이다. 단선율 악보와 모라 단위 가사를 받아 프레이즈마다 피치와 강약을 조교하고, 같은 조건의 기본 가창과 조교 가창을 출력한다. 편집 가능한 악보와 가사, 합성 쿼리, 음표별 파형 측정값을 함께 보존한다.
+로컬 VOICEVOX로 즌다몽 일본어 가창을 만들고, 보컬을 믹싱하거나 대사에 특수효과를 적용한다.
+
+[조교 전후 MP3](#조교-전후-mp3) · [변조·특수효과 MP3](#변조특수효과-mp3) · [사용 가이드](#사용-가이드)
+
+## 조교 전후 MP3
+
+같은 가사와 멜로디를 기본 가창과 조교 버전으로 들어볼 수 있다. 한 버전은 약 7초다.
+
+- [15가지 분위기 연속 비교 MP3](samples/before-after.mp3)에서는 각 분위기의 기본 가창과 조교 버전이 차례로 나온다.
+- [Natural 3단계 MP3](humanized/natural-compare.mp3)와 [Ballad 3단계 MP3](humanized/ballad-compare.mp3)는 각각 약 22초다. **기본 → 기존 조교 → 강한 조교** 순서로 듣고 음이 들어오는 순간과 긴 끝음의 비브라토를 비교해 보자.
+
+| 분위기 | 조교 전 | 조교 후 | 들어볼 차이 |
+| --- | --- | --- | --- |
+| Natural | [기본 MP3](samples/01-natural/original.mp3) | [조교 MP3](samples/01-natural/tuned.mp3) | 음이 내려올 때 힘을 빼는 느낌과 차분한 끝음 |
+| Kawaii | [기본 MP3](samples/02-kawaii/original.mp3) | [조교 MP3](samples/02-kawaii/tuned.mp3) | 음이 시작될 때 톡 튀는 강세 |
+| Lazy | [기본 MP3](samples/03-lazy/original.mp3) | [조교 MP3](samples/03-lazy/tuned.mp3) | 낮은 음역에서 느리게 가라앉는 모음 |
+| Cozy | [기본 MP3](samples/04-cozy/original.mp3) | [조교 MP3](samples/04-cozy/tuned.mp3) | 부드럽게 이어지는 음과 끝음 |
+| Happy | [기본 MP3](samples/05-happy/original.mp3) | [조교 MP3](samples/05-happy/tuned.mp3) | 밝게 올라가는 선율과 높은 음의 강세 |
+| Energetic | [기본 MP3](samples/06-energetic/original.mp3) | [조교 MP3](samples/06-energetic/tuned.mp3) | 짧고 힘 있는 진입과 후반 상승 |
+| Emotional | [기본 MP3](samples/07-emotional/original.mp3) | [조교 MP3](samples/07-emotional/tuned.mp3) | 길게 끄는 모음의 후반에 커지는 강세 |
+| Sad | [기본 MP3](samples/08-sad/original.mp3) | [조교 MP3](samples/08-sad/tuned.mp3) | 하강하는 선율과 가라앉는 끝음 |
+| Ballad | [기본 MP3](samples/09-ballad/original.mp3) | [조교 MP3](samples/09-ballad/tuned.mp3) | 길게 이어지는 모음과 종지의 여운 |
+| Dreamy | [기본 MP3](samples/10-dreamy/original.mp3) | [조교 MP3](samples/10-dreamy/tuned.mp3) | 넓은 음정 도약과 떠 있는 듯한 끝음 |
+| Dramatic | [기본 MP3](samples/11-dramatic/original.mp3) | [조교 MP3](samples/11-dramatic/tuned.mp3) | 낮은 시작에서 후반 절정으로 올라가는 흐름 |
+| Playful | [기본 MP3](samples/12-playful/original.mp3) | [조교 MP3](samples/12-playful/tuned.mp3) | 번갈아 솟고 가라앉는 음의 움직임 |
+| Anime Pop | [기본 MP3](samples/13-anime-pop/original.mp3) | [조교 MP3](samples/13-anime-pop/tuned.mp3) | 위로 치고 올라가는 후크와 긴 끝음 |
+| Denpa | [기본 MP3](samples/14-denpa/original.mp3) | [조교 MP3](samples/14-denpa/tuned.mp3) | 짧은 음이 빠르게 반복될 때의 강세 |
+| Vocaloid | [기본 MP3](samples/15-vocaloid/original.mp3) | [조교 MP3](samples/15-vocaloid/tuned.mp3) | 또렷한 음정과 끝부분에 들어오는 비브라토 |
+
+## 변조·특수효과 MP3
+
+효과마다 어울리는 일본어 대사나 짧은 멜로디를 따로 만들었다. 각 행의 원본과 변조 후는 동일한 VOICEVOX 가창·대사에서 나온 한 쌍이며 청취 음량을 맞췄다. **♪**는 가창이다.
+
+| 효과 | 대사 또는 가사 | 원본 | 변조 후 | 들어볼 차이 |
+| --- | --- | --- | --- | --- |
+| 거인 | 「ここは我が山だ。小さき旅人よ、通りたければ名を名乗るのだ！」 | [원본 MP3](vocal-fx-demos/scenes/giant/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/giant/effect.mp3) | 음과 포먼트가 함께 내려가 크고 묵직하게 들린다. |
+| 하이톤 | 「わっ、どんぐり見つけた！ この帽子、ぼくにぴったりなのだ！」 | [원본 MP3](vocal-fx-demos/scenes/chipmunk/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/chipmunk/effect.mp3) | 음과 포먼트가 함께 올라가 작고 가늘게 들린다. |
+| 포먼트 변조 | 「あいうえお。ふしぎな仮面をかぶったら、ぼくの声が変わったのだ。」 | [원본 MP3](vocal-fx-demos/scenes/formant/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/formant/effect.mp3) | 멜로디 높이는 대체로 유지하면서 음색이 어두워진다. |
+| 보코더 | 「ビー。ずんだロボ、起動完了。枝豆を三粒、補給してください。」 | [원본 MP3](vocal-fx-demos/scenes/vocoder/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/vocoder/effect.mp3) | 고정 음정의 신스가 가사에 맞춰 말하는 듯하다. |
+| 링 모듈레이션 | 「ガガッ。金属炉、臨界寸前。冷却弁を、今すぐ開けるのだ！」 | [원본 MP3](vocal-fx-demos/scenes/ring/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/ring/effect.mp3) | 자음과 모음에 금속성 떨림이 붙는다. |
+| 속삭임풍 | 「しーっ。足音がするのだ。宝箱のことは、ふたりだけの秘密なのだ。」 | [원본 MP3](vocal-fx-demos/scenes/whisper/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/whisper/effect.mp3) | 가사 리듬을 따라 숨소리 같은 질감이 남는다. |
+| 유령 | 「うふふふ。ずんだ幽霊なのだ。今夜は、おどかしに来たのだ。」 | [원본 MP3](vocal-fx-demos/scenes/ghost/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/ghost/effect.mp3) | 웃음과 첫마디 앞에서 잔향이 차오르고 목소리가 높고 멀게 바뀐다. |
+| 방송 진행자 | 「さあ始まりました、ずんだナイト！ 今夜も枝豆の時間なのだ！」 | [원본 MP3](vocal-fx-demos/scenes/announcer/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/announcer/effect.mp3) | 살짝 낮고 단단한 목소리가 앞쪽으로 모인다. |
+| 전화기·라디오 | 「もしもし、こちら古い受信機。聞こえたら、ダイヤルはそのままなのだ。」 | [원본 MP3](vocal-fx-demos/scenes/radio/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/radio/effect.mp3) | 저음과 고음이 줄고 거친 중음이 남는다. |
+| 무전기 송수신 | 「こちら枝豆一号。入口に着いたのだ。異常なし、どうぞ。」 | [원본 MP3](vocal-fx-demos/scenes/walkie/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/walkie/effect.mp3) | 송수신 때 짧게 삑 소리가 나고 목소리 사이로 잡음이 섞인다. |
+| 장내 방송 | 「ご案内します。三番線に、ずんだ行きの急行列車がまいります。」 | [원본 MP3](vocal-fx-demos/scenes/pa-speaker/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/pa-speaker/effect.mp3) | 확성기처럼 거친 목소리 뒤에 멀리 떨어진 반사음이 들린다. |
+| 문 너머 | 「おーい、ドアの向こうだよ！ 鍵をそっちに置いたのだ！」 | [원본 MP3](vocal-fx-demos/scenes/behind-door/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/behind-door/effect.mp3) | 고음과 자음이 약해져 닫힌 문 건너에서 들리는 듯하다. |
+| 수중 | 「ぶくぶく。海の底で、光る枝豆を見つけたのだ。」 | [원본 MP3](vocal-fx-demos/scenes/underwater/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/underwater/effect.mp3) | 먹먹한 목소리의 밝기가 물결처럼 변한다. |
+| 헬멧 내부 | 「宇宙服、密閉よし。酸素よし。これより船の外に出るのだ。」 | [원본 MP3](vocal-fx-demos/scenes/helmet/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/helmet/effect.mp3) | 가까운 목소리에 작은 통 같은 짧은 울림이 붙는다. |
+| 검열음 | 「秘密の合言葉は……まめパンチ。って、言っちゃったのだ！」 | [원본 MP3](vocal-fx-demos/scenes/censor/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/censor/effect.mp3) | 합성한 암호 문구 「まめパンチ」만 삐 소리로 바뀐다. |
+| 핑퐁 딜레이 | 「こっち！ ……そっち！ ……ほら、声を追いかけるのだ！」 | [원본 MP3](vocal-fx-demos/scenes/ping-pong/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/ping-pong/effect.mp3) | 같은 음절이 왼쪽과 오른쪽에서 번갈아 돌아온다. |
+| 대형 홀 | 「この大聖堂に、ずんだの祝福を！ ああ……」 | [원본 MP3](vocal-fx-demos/scenes/hall/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/hall/effect.mp3) | 음이 끝난 뒤 넓은 스테레오 잔향이 길게 남는다. |
+| 리버스 리버브 | 「静かに。……目覚めよ、枝豆の精霊！」 | [원본 MP3](vocal-fx-demos/scenes/reverse/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/reverse/effect.mp3) | 「目覚めよ」가 나오기 직전 잔향이 먼저 차오른다. |
+| 비트크러시 | 「ピコッ！ ずんだクエスト、ステージクリア！ コインを拾うのだ！」 | [원본 MP3](vocal-fx-demos/scenes/bitcrush/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/bitcrush/effect.mp3) | 옛 게임기처럼 각지고 자글거리는 소리가 난다. |
+| 오래된 테이프 | 「これは昔のカセット。夏の庭で、みんなと遊んだ日の声なのだ。」 | [원본 MP3](vocal-fx-demos/scenes/tape/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/tape/effect.mp3) | 음이 천천히 흔들리고 고음이 둥글어진다. |
+| 통신 끊김 | 「映像が乱れているのだ。聞こえる？ 今から座標を送るのだ！」 | [원본 MP3](vocal-fx-demos/scenes/broken-signal/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/broken-signal/effect.mp3) | 음이 불규칙하게 빠지고 일부 음절이 짧게 반복된다. |
+| 카툰 떨림 | 「うわわわっ、足がー！ 床がつるつるなのだー！」 | [원본 MP3](vocal-fx-demos/scenes/cartoon-wobble/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/cartoon-wobble/effect.mp3) | 음높이가 크게 출렁여 캐릭터가 휘청이는 듯하다. |
+| 좌우 이동 | 「右へ、左へ！ ぼくはどこだ？ こっちなのだー！」 | [원본 MP3](vocal-fx-demos/scenes/auto-pan/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/auto-pan/effect.mp3) | 헤드폰에서 목소리가 좌우로 오가는 게 들린다. |
+| 재생 정지 | 「それじゃ最後のナンバー、ずんだダンスをどうぞー！」 | [원본 MP3](vocal-fx-demos/scenes/vinyl-stop/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/vinyl-stop/effect.mp3) | 마지막 소절의 속도와 음높이가 함께 떨어지며 멈춘다. |
+| 음성 동결 | ♪ 「ときよ、とまれー」 | [원본 MP3](vocal-fx-demos/scenes/freeze/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/freeze/effect.mp3) | 「とまれー」의 마지막 모음이 길게 고정된다. |
+| 음성 역재생 | 「まめよ、めざめよ。ずんだの扉よ、ひらくのだ。」 | [원본 MP3](vocal-fx-demos/scenes/reverse-voice/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/reverse-voice/effect.mp3) | 음절과 멜로디가 거꾸로 흘러간다. |
+| 스테레오 코러스 | ♪ 「そらへ うたおう」 | [원본 MP3](vocal-fx-demos/scenes/chorus/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/chorus/effect.mp3) | 살짝 다른 타이밍의 목소리가 양옆에서 출렁인다. |
+| 옥타브 레이어 | ♪ 「まめの ちからよ」 | [원본 MP3](vocal-fx-demos/scenes/octaves/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/octaves/effect.mp3) | 위아래 옥타브가 동시에 붙어 목소리가 두꺼워진다. |
+| 스터터 | ♪ 「ずんだ ビートで おどろう」 | [원본 MP3](vocal-fx-demos/scenes/stutter/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/stutter/effect.mp3) | 「ずんだビート」의 모음이 박자에 맞춰 끊기고 반복된다. |
+| 무전기 + 비트크러시 + 딜레이 | 「未来のぼくから、最後の通信。ずんだの種を、忘れないで。」 | [원본 MP3](vocal-fx-demos/scenes/radio-echo/original.mp3) | [변조 후 MP3](vocal-fx-demos/scenes/radio-echo/effect.mp3) | 거친 무전기 질감이 좌우에서 반복된다. |
+
+[대사·악보·효과 설정](vocal-fx-demos/scene-recipes.json) · [렌더링 검증](vocal-fx-demos/scenes/verification.json) · [같은 음성으로 만든 기존 비교 모음](vocal-fx-demos/README.md#미리듣기)
+
+## 사용 가이드
+
+| 원하는 작업 | 입력 | 사용 안내 |
+| --- | --- | --- |
+| 가창 합성·조교 | 멜로디와 모라 단위 일본어 가사 | [가창 조교 시작하기](zundamon-vocal-tuning/README.md) |
+| 보컬 믹싱 | 보컬 WAV, 선택적으로 악보와 반주 | [보컬 믹싱 시작하기](zundamon-vocal-mixing/README.md) · [원본 → Clean → Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
+| 음성 변조·특수효과 | 가창 또는 대사 WAV | [29가지 보컬 FX와 활용표](zundamon-vocal-effects/README.md) |
+
+## 처음 실행하기
+
+1. 위에서 할 작업을 골라 사용 안내의 설치 조건과 예제 명령을 확인한다.
+2. Codex로 실행할 때는 해당 안내에 연결된 `SKILL.md`를 참조한다.
+3. 렌더링 결과에서 WAV와 비교 MP3를 확인한다. 분위기별 음원, 영상용 대사, 믹싱 스템은 [샘플 모음](samples/README.md)에서 찾을 수 있다.
+
+조교의 자료 조사와 검증 결과는 [가창 조교 연구 보고서](docs/RESEARCH.ko.md)에 정리했다. 믹싱과 FX의 설계·검증 기록은 각 사용 안내에서 열 수 있다.
 
 **음성 크레딧 · VOICEVOX:ずんだもん**
-
-## 음원
-
-- **즌다몽 보컬 FX 29종** · [효과별 느낌과 활용표](zundamon-vocal-effects/README.md) · [영상용 대사](vocal-fx-demos/video-preview.mp3) · [재미용 가창](vocal-fx-demos/fun-preview.mp3)
-
-- **제작 사례 기반 조교** · 음절별 피치와 실제 낭독 자음을 적용한 두 구절. [비교와 조사 기록](producer-study/README.md)
-
-- **강한 조교 비교** · 같은 악보를 기본 → 기존 조교 → 새 조교 순서로 청취. [Natural](humanized/natural-compare.mp3) · [Ballad](humanized/ballad-compare.mp3) · [전체 목록](humanized/README.md)
-
-- **15가지 분위기 조교 전후 모음** · [MP3](samples/before-after.mp3) · [WAV](samples/before-after.wav) · [구간표](samples/before-after-chapters.json)
-- **공통 가사·멜로디 비교 모음** · [MP3](samples/shared-comparison.mp3) · [WAV](samples/shared-comparison.wav) · [구간표](samples/shared-comparison-chapters.json) · [공통 Original](samples/shared/original.mp3)
-
-각 샘플은 약 7초이며 즌다몽 가창만 들어 있다. 공통 악보 비교에서는 15가지 분위기 모두 같은 가사 `窓に咲いた　朝の色`와 같은 멜로디를 사용한다.
-
-| 분위기 | 창작 일본어 가사 | 가창 특징 | MP3 전후 비교 | 공통 악보 |
-| --- | --- | --- | --- | --- |
-| Natural | 朝の窓　風がほどく | 하강하는 응답과 조용한 종지 | [Original](samples/01-natural/original.mp3) · [Tuned](samples/01-natural/tuned.mp3) | [Natural](samples/shared/natural.mp3) |
-| Kawaii | 桃の雲に　耳をつけた | 통통 튀는 어택과 밝은 응답 | [Original](samples/02-kawaii/original.mp3) · [Tuned](samples/02-kawaii/tuned.mp3) | [Kawaii](samples/shared/kawaii.mp3) |
-| Lazy | まだ靴下が　床で寝てる | 낮은 음역과 늦게 내려가는 모음 | [Original](samples/03-lazy/original.mp3) · [Tuned](samples/03-lazy/tuned.mp3) | [Lazy](samples/shared/lazy.mp3) |
-| Cozy | 湯気の輪に　夜をあずける | 완만한 곡선과 부드러운 종지 | [Original](samples/04-cozy/original.mp3) · [Tuned](samples/04-cozy/tuned.mp3) | [Cozy](samples/shared/cozy.mp3) |
-| Happy | 坂を越えたら　空が跳ねた | 상행 음계와 고음 악센트 | [Original](samples/05-happy/original.mp3) · [Tuned](samples/05-happy/tuned.mp3) | [Happy](samples/shared/happy.mp3) |
-| Energetic | 赤い靴で　坂を駆ける | 짧은 어택과 후반 상승 | [Original](samples/06-energetic/original.mp3) · [Tuned](samples/06-energetic/tuned.mp3) | [Energetic](samples/shared/energetic.mp3) |
-| Emotional | 胸の奥で　灯が消えない | 뒤쪽에서 커지는 모음 | [Original](samples/07-emotional/original.mp3) · [Tuned](samples/07-emotional/tuned.mp3) | [Emotional](samples/shared/emotional.mp3) |
-| Sad | 雨のあとに　鍵を置いた | 하강하는 선율과 가라앉는 끝음 | [Original](samples/08-sad/original.mp3) · [Tuned](samples/08-sad/tuned.mp3) | [Sad](samples/shared/sad.mp3) |
-| Ballad | 月の舟が　岸を離れる | 이어지는 모음과 긴 종지 | [Original](samples/09-ballad/original.mp3) · [Tuned](samples/09-ballad/tuned.mp3) | [Ballad](samples/shared/ballad.mp3) |
-| Dreamy | 星の底で　水が光る | 떠 있는 끝음과 넓은 음정 간격 | [Original](samples/10-dreamy/original.mp3) · [Tuned](samples/10-dreamy/tuned.mp3) | [Dreamy](samples/shared/dreamy.mp3) |
-| Dramatic | 影を越えて　鐘を鳴らせ | 낮은 시작과 후반 절정 | [Original](samples/11-dramatic/original.mp3) · [Tuned](samples/11-dramatic/tuned.mp3) | [Dramatic](samples/shared/dramatic.mp3) |
-| Playful | 猫の帽子が　空を飛んだ | 번갈아 솟고 내려앉는 모음 | [Original](samples/12-playful/original.mp3) · [Tuned](samples/12-playful/tuned.mp3) | [Playful](samples/shared/playful.mp3) |
-| Anime Pop | 青い地図に　明日を描く | 상승하는 후크와 긴 응답 | [Original](samples/13-anime-pop/original.mp3) · [Tuned](samples/13-anime-pop/tuned.mp3) | [Anime Pop](samples/shared/anime-pop.mp3) |
-| Denpa | ぴかぴか針が　くるくる回るよ | 빠르게 반복하는 짧은 음형 | [Original](samples/14-denpa/original.mp3) · [Tuned](samples/14-denpa/tuned.mp3) | [Denpa](samples/shared/denpa.mp3) |
-| Vocaloid | 銀の糸で　空を縫い直す | 안정된 중심 음정과 늦은 비브라토 | [Original](samples/15-vocaloid/original.mp3) · [Tuned](samples/15-vocaloid/tuned.mp3) | [Vocaloid](samples/shared/vocaloid.mp3) |
-
-각 샘플 폴더에는 WAV, Standard MIDI, 입력 악보 JSON, 프레임 단위 엔진 악보, 가창 쿼리와 음표별 측정값이 있다. [창작 악보 원본](zundamon-vocal-tuning/assets/scores.json) · [전체 검증 결과](samples/verification.json)
-
-## 설치 및 사용
-
-1. 설치된 VOICEVOX Editor를 켠다. 기본 접속 주소는 `http://127.0.0.1:50021`이며 다른 포트는 `--engine`으로 지정한다.
-2. Python 의존성을 설치한다. MP3가 필요하면 FFmpeg의 `libmp3lame` 지원 빌드를 PATH에 둔다.
-3. Codex에서 Skill을 찾을 수 있도록 `zundamon-vocal-tuning` 폴더를 사용자 Skill 디렉터리에 둔다. 진입점 옆에 스크립트, 참고 문서, 예제 악보를 같이 둔다. [SKILL.md](zundamon-vocal-tuning/SKILL.md)
-
-```powershell
-python -m pip install -r requirements.txt
-python zundamon-vocal-tuning/scripts/render.py --out demo-vocal --profile "Anime Pop" --mp3 render samples/shared/score.json
-python zundamon-vocal-tuning/scripts/render.py --out samples batch
-python zundamon-vocal-tuning/scripts/verify.py samples
-python -m unittest discover -s tests -v
-```
-
-에디터를 닫아 둔 경우 `--engine-exe "C:\path\to\VOICEVOX\vv-engine\run.exe" --engine http://127.0.0.1:50132`로 설치 엔진을 직접 호출한다. 스크립트가 시작한 엔진은 스크립트가 종료한다. 중단된 렌더링은 이미 확보한 쿼리와 음원을 재사용한다. 캐시와 분리한 새 렌더링에는 새 부모 폴더를 사용한다.
-
-Codex 요청 예시 · “$zundamon-vocal-tuning으로 118 BPM 멜로디와 일본어 가사를 조교해 줘. 초반은 따뜻하게 부르고 끝부분은 부드럽게 마무리해 줘. 기존 MIDI와 음량이 맞는 무반주 조교 전후 WAV도 남겨 줘.”
-
-## 조교 방식 및 검증
-
-| 항목 | 구현과 결과 |
-| --- | --- |
-| 환경 조회 | 엔진 API가 제공하는 프레임 레이트, 가창 스타일과 합성 기능을 조회한다. Engine 0.26.2, 93.75fps, 24kHz 모노, 즌다몽 노멀 허밍에서 검증했다. |
-| 표현 | 프레이즈 위치, 박, 음정 도약, 최고음, 길이와 모음에 따라 진입과 종지의 피치와 강약을 바꾼다. 긴 모음에 지연 비브라토를 적용할 수 있다. 자음, 휴지, 음소 길이, 지정한 보존 음표는 원본 가이드를 유지한다. |
-| 완성 음원 | 6.997초 WAV 46개. PCM 클리핑 0건. 활동 구간 RMS 차이는 보고서의 0.001dB 정밀도에서 0dB였다. 개별 및 모음 MP3 48개를 디코딩해 확인했다. |
-| 음정 | 15개 분위기별 음정 중앙 절대오차의 중앙값은 Original 8.09센트, Tuned 9.23센트였다. 6개 분위기에서 오차가 줄었다. 공통 악보에서는 각 프로필이 서로 다른 F0 제어 곡선을 냈다. |
-| 범위 | 단선율과 모라가 정렬된 JSON을 사용하고 입력 악보의 음고와 엔진의 음소 길이를 보존한다. 자연스러움, 발음 명료도, 즌다몽 음색 유사도, 분위기 선호는 청취 평가가 필요하다. |
-
-반주 제작이나 MV 편집에는 선행 휴지를 포함한 무반주 WAV를 배치하고, 악보·가사·음소 쿼리를 동기화에 쓸 수 있다. [악보 입력 형식](zundamon-vocal-tuning/references/score.md) · [분위기별 조교](zundamon-vocal-tuning/references/profiles.md)
-
-공식 엔진·에디터 코드, 일본어권 제작 사례, 영·일·한 자료, 음역 시험, 시도한 조교와 수정 결과를 연구 보고서에 정리했다. [연구 보고서](docs/RESEARCH.ko.md) · [출처와 라이선스](docs/LICENSES.md)

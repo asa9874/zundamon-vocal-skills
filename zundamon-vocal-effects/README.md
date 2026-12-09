@@ -1,9 +1,12 @@
 # 즌다몽 보컬 FX
 
-즌다몽의 노래나 대사를 캐릭터 목소리, 영상 속 장치와 공간, 음악적 특수효과로 바꾸는 Codex Skill이다. **단독 효과 29종**을 지원하며 여러 효과를 겹치거나 짧은 구절에만 적용할 수 있다. 비교용 출력은 음량을 맞춰 효과 자체를 듣기 쉽게 한다.
+[프로젝트 홈](../README.ko.md) · [FX 샘플 모음](../samples/README.md#보컬-fx) · [Codex Skill](SKILL.md)
 
-- [영상용 대사 비교](../vocal-fx-demos/video-preview.mp3) · [재미용 가창 비교](../vocal-fx-demos/fun-preview.mp3)
-- [전체 효과와 개별 WAV·MP3](../vocal-fx-demos/README.md) · [조사 자료](references/research.md)
+즌다몽의 노래와 대사에 **단독 효과 29종**을 적용할 수 있다. 효과를 여러 개 겹치거나 원하는 구절만 처리할 수 있다.
+
+[목소리와 캐릭터](#목소리와-캐릭터) · [영상 속 장소와 장치](#영상-속-장소와-장치) · [재미와 음악적 연출](#재미와-음악적-연출) · [쓰는 법](#쓰는-법)
+
+[30가지 효과별 원본·변조 MP3](../README.ko.md#변조특수효과-mp3) · [기존 개별 WAV·MP3와 연속 미리듣기](../vocal-fx-demos/README.md)
 
 ## 목소리와 캐릭터
 
@@ -51,15 +54,21 @@
 
 ## 쓰는 법
 
-Codex에서 `$zundamon-vocal-effects`를 호출하고 파일, 원하는 느낌, 구간을 말하면 된다. 예를 들어 “1.3초부터 2.6초까지만 무전기처럼 하고, 마지막 말에 핑퐁 딜레이를 넣어줘”처럼 요청할 수 있다. 서로 다른 구간에 다른 체인이 필요하면 구간별 효과를 렌더링해 원래 타임라인에 맞춰 배치한다.
+Codex에서 `$zundamon-vocal-effects`를 호출하고 파일, 원하는 효과, 적용 구간을 알려준다. “1.3초부터 2.6초까지만 무전기처럼 하고, 마지막 말에 핑퐁 딜레이를 넣어줘”처럼 요청할 수 있다.
+
+명령어 예제는 저장소 루트에서 실행한다. Python 3.11 이상과 FFmpeg가 필요하다. 음높이와 포먼트 효과에는 FFmpeg의 `rubberband` 필터가, MP3 비교에는 `libmp3lame`이 필요하다.
 
 ```powershell
-python scripts/vocal_fx.py --list
-python scripts/vocal_fx.py voice.wav --fx "walkie:static=.45" --out walkie-mix --compare
-python scripts/vocal_fx.py voice.wav --region 2.3:3.1 --fx "censor:kind=beep,hz=1047" --out beep-demo
-python scripts/vocal_fx.py voice.wav --score score.json --fx "radio" --fx "ping-pong:mix=.48" --out stereo-radio
+python -m pip install -r zundamon-vocal-mixing/requirements.txt
+python zundamon-vocal-effects/scripts/vocal_fx.py --list
+python zundamon-vocal-effects/scripts/vocal_fx.py voice.wav --fx "walkie:static=.45" --out walkie-mix --compare
+python zundamon-vocal-effects/scripts/vocal_fx.py voice.wav --region 2.3:3.1 --fx "censor:kind=beep,hz=1047" --out beep-demo
+python zundamon-vocal-effects/scripts/vocal_fx.py voice.wav --score score.json --fx "radio" --fx "ping-pong:mix=.48" --out stereo-radio
 ```
 
-`mix=0..1`은 단계별 효과 비율이다. `censor`로 말소리를 완전히 교체하려면 `mix=1`을 사용한다. `auto-pan`은 스테레오에서 잘 들리며 모노에서는 좌우 배치가 사라진다. 영상 편집에서 원본 영상의 컷 위치를 유지해야 할 때는 FX 출력의 잔향 길이와 앞 여백을 확인한다. [실행 환경과 타임라인](references/effects.md)
+- `mix=0..1`은 단계별 효과 비율이다. `censor`로 말소리를 완전히 교체하려면 `mix=1`을 사용한다.
+- 구간마다 효과가 다르면 각각 렌더링해서 원래 타임라인에 맞춰 배치한다.
+- `auto-pan`의 좌우 이동은 스테레오에서 확인한다. 영상 컷에 맞출 때는 FX 출력의 앞 여백과 잔향 길이를 함께 확인한다.
+- [실행 환경·매개변수·출력 파일](references/effects.md) · [조사 자료와 검증 결과](references/research.md)
 
 음성 크레딧 **VOICEVOX:ずんだもん**

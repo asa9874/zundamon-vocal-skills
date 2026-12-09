@@ -1,6 +1,12 @@
 # 라이선스 및 크레딧
 
-샘플의 합성 음성 크레딧은 **VOICEVOX:ずんだもん**이다. 각 MP3의 Artist 태그와 샘플별 분석·악보에도 함께 기록했다. 합성 음성을 외부에서 사용할 때 원래 음성 이용 조건을 따른다. 로컬 엔진 배포의 이용 문구는 설치 파일의 engine_manifest_assets/terms_of_service.md에서 별도로 확인했다. [즌다몽 음원 이용 규약](https://www.zunko.jp/con_ongen_kiyaku.html) · [VOICEVOX 소프트웨어 이용 약관](https://voicevox.hiroshiba.jp/term/)
+[프로젝트 홈](../README.ko.md) · [가창 조교 연구 보고서](RESEARCH.ko.md) · [샘플 모음](../samples/README.md)
+
+## 음성 크레딧
+
+샘플의 합성 음성 크레딧은 **VOICEVOX:ずんだもん**이다. 각 MP3의 Artist 태그와 샘플별 분석·악보에도 기록했다. 외부에서 합성 음성을 사용할 경우 음성 이용 규약을 따른다. 로컬 엔진 배포에 적용되는 문구는 설치 폴더의 `engine_manifest_assets/terms_of_service.md`에서 확인했다. [즌다몽 음원 이용 규약](https://www.zunko.jp/con_ongen_kiyaku.html) · [VOICEVOX 소프트웨어 이용 약관](https://voicevox.hiroshiba.jp/term/)
+
+## 소프트웨어와 예제 자료
 
 | 대상 | 조건과 사용 범위 |
 | --- | --- |

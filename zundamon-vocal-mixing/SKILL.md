@@ -5,6 +5,8 @@ description: Mix dry VOICEVOX Zundamon singing into a clear lead, close vocal, t
 
 # Zundamon vocal mixing
 
+[Setup and example commands](README.md)
+
 Start with the isolated dry vocal. Use the tuning score JSON and a time-aligned instrumental if available. Read [Mix decisions](references/mix-decisions.md) to select a sound from the brief. Use `auto` when the user wants the music to determine the style. Close variations may share a starting profile, but should use the actual melody and instrumental.
 
 Run the renderer from this skill folder or use its absolute path:

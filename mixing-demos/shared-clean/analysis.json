@@ -1,0 +1,83 @@
+{
+  "credit": "VOICEVOX:ずんだもん",
+  "input_vocal": "studio.wav",
+  "input_backing": null,
+  "mode_requested": "clean",
+  "mode_used": "clean",
+  "sample_rate": 48000,
+  "input_seconds": 6.9973,
+  "vocal_stem_seconds": 7.8424,
+  "context": {
+    "source": "score",
+    "bpm": 107.14,
+    "median_pitch_hz": 440.0,
+    "median_note_seconds": 0.4200112002986746,
+    "notes_or_onsets_per_second": 1.745985185185185,
+    "phrase_count": 2,
+    "score_rest_splits": 0,
+    "phrases": [
+      {
+        "start_seconds": 0.19,
+        "end_seconds": 2.94
+      },
+      {
+        "start_seconds": 3.43,
+        "end_seconds": 6.7
+      }
+    ],
+    "median_internal_gap_seconds": 0.49,
+    "voiced_occupancy": 0.8428571428571429
+  },
+  "lead": {
+    "high_pass_hz": 105.0,
+    "gain_ride_peak_db": 2.43,
+    "dynamic_body_cut_peak_db": 1.03,
+    "dynamic_presence_cut_peak_db": 1.89,
+    "compression_ratio": 2.2,
+    "compressor_threshold_dbfs": -23.04,
+    "compression_peak_db": 3.37,
+    "compressor_release_ms": 112.0,
+    "de_ess_hz": [
+      5100,
+      10000
+    ],
+    "de_ess_peak_db": 4.5,
+    "de_ess_frames_above_0_6_db": 162,
+    "backing_mid_band_overlap_db": null,
+    "backing_adaptive_presence_db": 0.0
+  },
+  "ambience": {
+    "reverb_pre_delay_ms": 25.21,
+    "reverb_design_rt60_seconds": 0.805,
+    "reverb_send_db": -21.0,
+    "reverb_damping_filter_hz": 6200,
+    "ducking_peak_db": 5.5,
+    "phrase_end_delay_sends": 0,
+    "delay_first_repeat_ms": null,
+    "delay_used_bpm": null,
+    "delay_bpm_assumed": false,
+    "space_scale": 1.0
+  },
+  "comparison": {
+    "target_lufs": -20.0,
+    "matched_solo_lufs": -20.0,
+    "backing_fader_db": null,
+    "vocal_fx_to_center_db": -20.98,
+    "fx_peak_after_last_phrase_dbfs": -34.81,
+    "stereo_side_rms_dbfs": -48.81,
+    "outputs": {
+      "dry-reference.wav": {
+        "integrated_lufs": -20.0,
+        "true_peak_dbtp": -6.93
+      },
+      "vocal-mixed.wav": {
+        "integrated_lufs": -20.01,
+        "true_peak_dbtp": -8.27
+      }
+    },
+    "mp3_order": [
+      "dry-reference.wav",
+      "vocal-mixed.wav"
+    ]
+  }
+}

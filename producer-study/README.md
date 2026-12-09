@@ -1,12 +1,15 @@
 # 즌다몽 제작 사례를 적용한 조교
 
-**가장 짧은 비교 · [「咲いた」에서 「朝」까지](renders/shared-excerpt.mp3)**\
-앞은 직전 강한 조교, 뒤는 이번 조교다. 같은 구절을 약 3초씩 들을 수 있다.
+[가창 조교 샘플](../samples/README.md#가창-조교) · [가창 조교 사용 가이드](../zundamon-vocal-tuning/README.md)
 
-- [공통 악보 전체 비교](renders/shared-compare.mp3) · 기본 가창 → 직전 강한 조교 → 이번 조교
-- [Ballad 전체 비교](renders/ballad-compare.mp3) · 같은 순서
-- [공통 악보에서 자음을 붙이기 전](renders/shared/drawn-only.mp3) · [자음을 붙인 후](renders/shared/studio.mp3)
-- [Ballad에서 자음을 붙이기 전](renders/ballad/drawn-only.mp3) · [자음을 붙인 후](renders/ballad/studio.mp3)
+## 비교 듣기
+
+가장 짧은 예시는 「咲いた」에서 「朝」까지다. 직전 강한 조교와 이번 조교를 약 3초씩 들을 수 있다. [6초 구절 비교 MP3](renders/shared-excerpt.mp3)
+
+| 악보 | 기본 → 강한 조교 → 제작 사례 적용 | 자음 편집 전후 |
+| --- | --- | --- |
+| 공통 악보 | [전체 비교 MP3](renders/shared-compare.mp3) | [편집 전](renders/shared/drawn-only.mp3) · [편집 후](renders/shared/studio.mp3) |
+| Ballad | [전체 비교 MP3](renders/ballad-compare.mp3) | [편집 전](renders/ballad/drawn-only.mp3) · [편집 후](renders/ballad/studio.mp3) |
 
 음성 크레딧 **VOICEVOX:ずんだもん**
 

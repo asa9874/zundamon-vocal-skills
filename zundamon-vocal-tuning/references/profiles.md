@@ -1,5 +1,7 @@
 # Performance profiles
 
+[Tuning guide](../README.md) · [Score format](score.md) · [Output verification](verification.md)
+
 Choose by delivery and articulation. A slow track can need decisive accents, and a fast track can use an even voiced line. In dense or high-register passages, compare the same note against Original and decrease `--strength` if a consonant, vowel or contour gets less clear.
 
 | Profile | Gesture and placement |
@@ -20,6 +22,12 @@ Choose by delivery and articulation. A slow track can need decisive accents, and
 | Denpa | Short meter-linked punch on repeated cells and a bright final flick. |
 | Vocaloid | Tighter center on sustained vowels and intentional late modulation. |
 
-The renderer uses the note's phrase position, local interval, beat alignment, relative peak, duration and linked vowel. `--strength 0` bypasses the edit. Try `0.65` for a restrained delivery. The source score keeps its timing at the engine's frame resolution.
+## Adjust strength and timing
 
-With `--humanize`, the renderer chooses a focal note and draws a stronger dynamic arc around it. It adds a pitch connection from the previous note, advances or delays eligible interior note boundaries by up to about 44 ms, and adds gradual late vibrato to eligible vowels on the focus and cadence notes. Short notes limit the available timing shift. Score keys, kana and rest positions are kept. If any note requests preservation, the existing timing is used for the whole score, and the chosen note also keeps its original vowel contours. Compare the Human take with the level-matched standard take before choosing it for a production.
+The renderer uses phrase position, nearby intervals, beat alignment, local peaks, note duration and the matched vowel. The score keeps its timing at the engine's frame resolution.
+
+- **Strength.** `--strength 0` bypasses the edit. Try `0.65` for restrained delivery.
+- **Humanize.** `--humanize` chooses a focal note, connects its pitch to the preceding note and can add late vibrato to a long vowel. It can move eligible internal note boundaries by up to about 44 ms. Short notes limit the shift. Score keys, kana and rest positions are kept.
+- **Preserve a note.** With `preserve: true`, the chosen note keeps its original vowel contours, and Humanize retains the existing timing for the whole score.
+
+Compare the Human take with the level-matched standard take before choosing it for a production.

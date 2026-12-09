@@ -1,5 +1,9 @@
 # Research and verification
 
+[FX guide and catalog](../README.md) · [Effect selection and controls](effects.md)
+
+## Sources and implementation
+
 | Source | What it informed |
 | --- | --- |
 | [Ableton Live Audio Effect Reference](https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/) | Separate amplitude and sample-rate reduction, ring modulation and carrier/modulator filter-bank vocoding. These effects are implemented in local Python and SciPy. |
@@ -14,10 +18,14 @@
 | [Kilohearts, Tape Stop](https://kilohearts.com/products/tape_stop) and [Ableton spectral freeze](https://www.ableton.com/en/blog/freeze-delay-and-deconstruct-sound-design-with-spectral-time/) | Playback-rate deceleration and freezing a captured sound create different time effects. The local renderer integrates a declining playback rate for the stop. It freezes the voice by looping a captured fragment with a pitch-period-aligned overlap when a stable periodicity is available. |
 | [Adobe Audition, Generate Tones](https://helpx.adobe.com/audition/desktop/effects-reference/generate-tones-effect.html) | Use a synthesized tone or silence to replace a selected interval. The replacement tapers nearby boundaries and removes the input waveform inside the selected span at full mix. |
 
-The synthetic vowel check measured approximately 180 Hz at the input, 113 Hz at −8 semitones and 286 Hz at +8. The −5 formant preset kept the measured fundamental near 180 Hz and moved the power-spectrum centroid from about 988 Hz to 875 Hz. The centroid describes the controlled test tone. It measures a spectrum change and does not certify how musically convincing a transformed voice sounds.
+## Render checks
+
+The synthetic vowel check measured approximately 180 Hz at the input, 113 Hz at −8 semitones and 286 Hz at +8. The −5 formant preset kept the measured fundamental near 180 Hz and moved the power-spectrum centroid from about 988 Hz to 875 Hz. Listen to a musical phrase to judge how the measured change sounds in context.
 
 The Zundamon gallery uses one actual VOICEVOX vocal performance for all versions and matches loudness by static gain. The effect ranges are larger than typical finishing-mix moves. The results report decoded duration, level, true peak and waveform change. The center, stereo movement, consonant clarity and intelligibility should also be compared by listening.
 
 The video preview uses a new spoken VOICEVOX 0.26.2 Zundamon Normal take of 「こちら、ずんだもん。聞こえるのだ？」. The walkie tone, transmission noise, censor tone and other sounds come from local oscillators and filters. Behind-door and underwater are editorial simulations. Helmet reflections model a small cavity through short colored taps.
+
+## Runtime and licensing
 
 The code calls separately installed FFmpeg including Rubber Band, and uses the mixer skill's installed Python dependencies. The recipes and IR generator do not bundle third-party recordings or effect binaries. Rubber Band is available under the GPL with a commercial license option. [Rubber Band licensing](https://breakfastquay.com/rubberband/) · [FFmpeg licensing](https://ffmpeg.org/legal.html) · [Zundamon voice terms](https://www.zunko.jp/con_ongen_kiyaku.html)

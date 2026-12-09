@@ -1,0 +1,999 @@
+{
+  "credit": "VOICEVOX:ずんだもん",
+  "engine_version": "0.26.2",
+  "scenes": {
+    "giant": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ここは我が山だ。小さき旅人よ、通りたければ名を名乗るのだ！",
+      "source_pcm_sha256": "508f40c7af20425924eecd53ea9856cc43d3f7563afd1f8b2fe3046249012cc6",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "giant",
+          "mix": 1.0,
+          "semitones": -8.0,
+          "formant": "shifted"
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 3.38,
+      "original": {
+        "seconds": 5.909,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -1.69
+      },
+      "effect": {
+        "seconds": 5.909,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -2.86
+      }
+    },
+    "chipmunk": {
+      "voice": {
+        "mode": "speech",
+        "style": "あまあま",
+        "id": 1
+      },
+      "text": "わっ、どんぐり見つけた！ この帽子、ぼくにぴったりなのだ！",
+      "source_pcm_sha256": "1311cd00e99389049e1a6bea02140bbd7b7433088832fe9ae0554a1d37c66110",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "chipmunk",
+          "mix": 1.0,
+          "semitones": 7.0,
+          "formant": "shifted"
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.26,
+      "original": {
+        "seconds": 5.664,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -3.52
+      },
+      "effect": {
+        "seconds": 5.664,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -4.44
+      }
+    },
+    "formant": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "あいうえお。ふしぎな仮面をかぶったら、ぼくの声が変わったのだ。",
+      "source_pcm_sha256": "b31d47784a8e4a243273e4c3be23c1bef82df6e3849d8f7024e404cdf6c1e583",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "formant",
+          "mix": 1.0,
+          "semitones": -6.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.79,
+      "difference_rms_relative_to_original_db": 3.31,
+      "original": {
+        "seconds": 5.205,
+        "integrated_lufs": -19.78,
+        "true_peak_dbtp": -3.51
+      },
+      "effect": {
+        "seconds": 5.205,
+        "integrated_lufs": -19.8,
+        "true_peak_dbtp": -1.2
+      }
+    },
+    "vocoder": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ビー。ずんだロボ、起動完了。枝豆を三粒、補給してください。",
+      "source_pcm_sha256": "31f13100c67cb60bae579aaede5021d5a149091cc14d262180c753b15b198d89",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "vocoder",
+          "mix": 0.92,
+          "root": 50,
+          "bands": 24
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.3,
+      "difference_rms_relative_to_original_db": 2.86,
+      "original": {
+        "seconds": 6.741,
+        "integrated_lufs": -19.3,
+        "true_peak_dbtp": -3.84
+      },
+      "effect": {
+        "seconds": 6.741,
+        "integrated_lufs": -19.3,
+        "true_peak_dbtp": -1.28
+      }
+    },
+    "ring": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ガガッ。金属炉、臨界寸前。冷却弁を、今すぐ開けるのだ！",
+      "source_pcm_sha256": "236dff52b76c63d586044d4b84c6c5e2413f252013fc273c1c3ffd7ba5a4cfa0",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "ring",
+          "mix": 0.86,
+          "hz": 68.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -20.5,
+      "difference_rms_relative_to_original_db": 2.25,
+      "original": {
+        "seconds": 6.763,
+        "integrated_lufs": -20.51,
+        "true_peak_dbtp": -5.13
+      },
+      "effect": {
+        "seconds": 6.763,
+        "integrated_lufs": -20.5,
+        "true_peak_dbtp": -1.21
+      }
+    },
+    "whisper": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "しーっ。足音がするのだ。宝箱のことは、ふたりだけの秘密なのだ。",
+      "source_pcm_sha256": "59a6937cec015bf1503bc5de2cfaffe0fac3a81f652a41c17ac88bf5f599335c",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "whisper",
+          "mix": 1.0,
+          "bands": 18,
+          "air": 0.42
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -23.77,
+      "difference_rms_relative_to_original_db": 2.56,
+      "original": {
+        "seconds": 6.539,
+        "integrated_lufs": -23.77,
+        "true_peak_dbtp": -5.26
+      },
+      "effect": {
+        "seconds": 6.539,
+        "integrated_lufs": -23.77,
+        "true_peak_dbtp": -1.34
+      }
+    },
+    "ghost": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "うふふふ。ずんだ幽霊なのだ。今夜は、おどかしに来たのだ。",
+      "source_pcm_sha256": "72046ad6ded9297a698036f8df740ef2c6f8b72ebb012af61ab4f3564dd93141",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "ghost",
+          "mix": 0.88,
+          "semitones": 5.0,
+          "decay": 2.2
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 2.215,
+      "target_lufs": -19.12,
+      "difference_rms_relative_to_original_db": 2.98,
+      "original": {
+        "seconds": 5.995,
+        "integrated_lufs": -19.09,
+        "true_peak_dbtp": -1.14
+      },
+      "effect": {
+        "seconds": 8.21,
+        "integrated_lufs": -19.13,
+        "true_peak_dbtp": -6.11
+      }
+    },
+    "announcer": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "さあ始まりました、ずんだナイト！ 今夜も枝豆の時間なのだ！",
+      "source_pcm_sha256": "abe48adab5d21dde43b9fca411e1cabe280a5a9a8cc8439146501492d7ae22c1",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "announcer",
+          "mix": 1.0,
+          "drive": 14.0,
+          "semitones": -2.7
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 3.36,
+      "original": {
+        "seconds": 5.109,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -3.68
+      },
+      "effect": {
+        "seconds": 5.171,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -15.35
+      }
+    },
+    "radio": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "もしもし、こちら古い受信機。聞こえたら、ダイヤルはそのままなのだ。",
+      "source_pcm_sha256": "747b2d8b327446b77ac8e4de602d04654a4ba803ce9bc4699025f0dc03766001",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "radio",
+          "mix": 0.96,
+          "low": 450.0,
+          "high": 2750.0,
+          "drive": 15.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.37,
+      "original": {
+        "seconds": 6.08,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -4.31
+      },
+      "effect": {
+        "seconds": 6.08,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -12.6
+      }
+    },
+    "walkie": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "こちら枝豆一号。入口に着いたのだ。異常なし、どうぞ。",
+      "source_pcm_sha256": "8344ab7031b6f022505763e6932c93f755e22559d891c0529e6f98953a1ef3ba",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "walkie",
+          "mix": 1.0,
+          "static": 0.47,
+          "tone_hz": 1270.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.78,
+      "original": {
+        "seconds": 5.632,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -2.63
+      },
+      "effect": {
+        "seconds": 5.822,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -9.42
+      }
+    },
+    "pa-speaker": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ご案内します。三番線に、ずんだ行きの急行列車がまいります。",
+      "source_pcm_sha256": "9b78de053c8ac6e6580617824c03b08d5b1cb746cedf1b7c15d23a86abc04f88",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "pa-speaker",
+          "mix": 1.0,
+          "echo_ms": 143.0,
+          "distance": 0.83
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.96,
+      "original": {
+        "seconds": 6.24,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -2.24
+      },
+      "effect": {
+        "seconds": 6.941,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -6.62
+      }
+    },
+    "behind-door": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "おーい、ドアの向こうだよ！ 鍵をそっちに置いたのだ！",
+      "source_pcm_sha256": "f443b2b9e1d4eb32b452be636fc6a5711b452b678aeac0127cfd52008fa9dd19",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "behind-door",
+          "mix": 1.0,
+          "cutoff": 500.0,
+          "leak": 0.1
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 4.69,
+      "original": {
+        "seconds": 4.416,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -4.6
+      },
+      "effect": {
+        "seconds": 4.455,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -8.17
+      }
+    },
+    "underwater": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ぶくぶく。海の底で、光る枝豆を見つけたのだ。",
+      "source_pcm_sha256": "3884a9e0e625e2fb71030fae93544d57681b67f7ed7e0e4feb8f09bb14078739",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "underwater",
+          "mix": 1.0,
+          "cutoff": 680.0,
+          "wobble": 2.4
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.85,
+      "difference_rms_relative_to_original_db": 3.93,
+      "original": {
+        "seconds": 4.853,
+        "integrated_lufs": -19.87,
+        "true_peak_dbtp": -1.14
+      },
+      "effect": {
+        "seconds": 4.94,
+        "integrated_lufs": -19.98,
+        "true_peak_dbtp": -5.33
+      }
+    },
+    "helmet": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "宇宙服、密閉よし。酸素よし。これより船の外に出るのだ。",
+      "source_pcm_sha256": "f329aa4bb008bbbca6029d9cad2a2ad2bb4cb7671c9bc839c8c50f04c4c07322",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "helmet",
+          "mix": 0.94,
+          "cavity_ms": 9.8,
+          "strength": 1.24
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -2.95,
+      "original": {
+        "seconds": 6.069,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -5.07
+      },
+      "effect": {
+        "seconds": 6.145,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -3.09
+      }
+    },
+    "censor": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "秘密の合言葉は……まめパンチ。って、言っちゃったのだ！",
+      "source_pcm_sha256": "0412927a843ce7b44dfe0c1589817f1b3715ad83c4829a1f7feabb8b15dbe67f",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "censor",
+          "mix": 1.0,
+          "hz": 1050.0,
+          "kind": "beep"
+        }
+      ],
+      "region_seconds": [
+        1.887,
+        3.007
+      ],
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -3.09,
+      "original": {
+        "seconds": 5.469,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -3.15
+      },
+      "effect": {
+        "seconds": 5.469,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -2.07
+      }
+    },
+    "ping-pong": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "こっち！ ……そっち！ ……ほら、声を追いかけるのだ！",
+      "source_pcm_sha256": "b00e45453f6e8bb0ec1e8a723326f9880846c681d11a7f5a21ca666aafe0f544",
+      "bpm": 115,
+      "effects": [
+        {
+          "name": "ping-pong",
+          "mix": 0.64,
+          "beats": 0.75,
+          "feedback": 0.58,
+          "repeats": 4
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 0.58,
+      "original": {
+        "seconds": 5.153,
+        "integrated_lufs": -19.15,
+        "true_peak_dbtp": -4.62
+      },
+      "effect": {
+        "seconds": 6.719,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -1.61
+      }
+    },
+    "hall": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "この大聖堂に、ずんだの祝福を！ ああ……",
+      "source_pcm_sha256": "ef05c51965528d8b2a0e225729c1f4117a51dcfcafb7e1c694fd3b95a5a7e176",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "hall",
+          "mix": 0.7,
+          "decay": 3.4,
+          "predelay_ms": 53.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.53,
+      "original": {
+        "seconds": 4.864,
+        "integrated_lufs": -19.06,
+        "true_peak_dbtp": -2.26
+      },
+      "effect": {
+        "seconds": 8.332,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -6.17
+      }
+    },
+    "reverse": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "静かに。……目覚めよ、枝豆の精霊！",
+      "source_pcm_sha256": "3efd1039d6614687661c56792f4603bad20bbb039123a726e3c02cc9c541a2e1",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "reverse",
+          "mix": 0.88,
+          "decay": 1.42
+        }
+      ],
+      "region_seconds": [
+        1.861,
+        2.611
+      ],
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -1.8,
+      "original": {
+        "seconds": 4.581,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -6.09
+      },
+      "effect": {
+        "seconds": 4.581,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -7.49
+      }
+    },
+    "bitcrush": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "ピコッ！ ずんだクエスト、ステージクリア！ コインを拾うのだ！",
+      "source_pcm_sha256": "5657fee39d73fad2ef26c4cfbe3851dafc52e87edbd1441d3d73e22a3d51ef3e",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "bitcrush",
+          "mix": 0.97,
+          "bits": 5,
+          "rate": 4800.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.17,
+      "difference_rms_relative_to_original_db": -1.88,
+      "original": {
+        "seconds": 4.757,
+        "integrated_lufs": -19.17,
+        "true_peak_dbtp": -2.6
+      },
+      "effect": {
+        "seconds": 4.757,
+        "integrated_lufs": -19.22,
+        "true_peak_dbtp": -1.63
+      }
+    },
+    "tape": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "これは昔のカセット。夏の庭で、みんなと遊んだ日の声なのだ。",
+      "source_pcm_sha256": "509cf55e996f4ad65823e9bbc0bb29748a027a83400247ea0ffc3f0f397fa192",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "tape",
+          "mix": 0.97,
+          "wow_ms": 14.0,
+          "flutter_ms": 1.75
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 2.98,
+      "original": {
+        "seconds": 6.037,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -5.37
+      },
+      "effect": {
+        "seconds": 6.037,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -13.83
+      }
+    },
+    "broken-signal": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "映像が乱れているのだ。聞こえる？ 今から座標を送るのだ！",
+      "source_pcm_sha256": "c44f501a528552deafd4a540042e77c76c5adf74800e4914496b04c57eb15484",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "broken-signal",
+          "mix": 0.99,
+          "hz": 3.8,
+          "dropout_ms": 95.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -2.01,
+      "original": {
+        "seconds": 5.365,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -3.65
+      },
+      "effect": {
+        "seconds": 5.365,
+        "integrated_lufs": -19.02,
+        "true_peak_dbtp": -3.66
+      }
+    },
+    "cartoon-wobble": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "うわわわっ、足がー！ 床がつるつるなのだー！",
+      "source_pcm_sha256": "ff1a67e61b6441817172931e6406ff15933c8e80c18523517bc59addeae63f92",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "cartoon-wobble",
+          "mix": 1.0,
+          "hz": 5.4,
+          "depth_ms": 14.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 3.0,
+      "original": {
+        "seconds": 4.0,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -3.45
+      },
+      "effect": {
+        "seconds": 4.0,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -3.6
+      }
+    },
+    "auto-pan": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "右へ、左へ！ ぼくはどこだ？ こっちなのだー！",
+      "source_pcm_sha256": "8313b76d8bdaa6c99c7bc9904c358168e5dcb7a3827b3c22763f9113cea16311",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "auto-pan",
+          "mix": 1.0,
+          "hz": 0.75,
+          "depth": 1.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.55,
+      "difference_rms_relative_to_original_db": -5.36,
+      "original": {
+        "seconds": 4.501,
+        "integrated_lufs": -19.55,
+        "true_peak_dbtp": -4.21
+      },
+      "effect": {
+        "seconds": 4.501,
+        "integrated_lufs": -19.54,
+        "true_peak_dbtp": -1.12
+      }
+    },
+    "vinyl-stop": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "それじゃ最後のナンバー、ずんだダンスをどうぞー！",
+      "source_pcm_sha256": "d7c2627ed6440d29bc1259ee261601c719d2ab5f174b41b901e3d2816a712989",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "vinyl-stop",
+          "mix": 1.0,
+          "stop_ms": 1080.0,
+          "end_speed": 0.04
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -3.47,
+      "original": {
+        "seconds": 3.915,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -3.65
+      },
+      "effect": {
+        "seconds": 4.009,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -3.99
+      }
+    },
+    "freeze": {
+      "voice": {
+        "mode": "singing",
+        "style": {
+          "name": "ノーマル",
+          "id": 3003,
+          "type": "frame_decode"
+        },
+        "teacher": "波音リツ"
+      },
+      "text": "ときよ、とまれー",
+      "source_pcm_sha256": "6cb7b4940b9a0e46b51b412a7c8849a98eaf1e66fa2f50f9a9cbc3fa175d7744",
+      "bpm": 98,
+      "effects": [
+        {
+          "name": "freeze",
+          "mix": 1.0,
+          "hold": 2.1,
+          "grain_ms": 84.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -4.36,
+      "original": {
+        "seconds": 3.787,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -6.77
+      },
+      "effect": {
+        "seconds": 5.54,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -5.9
+      }
+    },
+    "reverse-voice": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "まめよ、めざめよ。ずんだの扉よ、ひらくのだ。",
+      "source_pcm_sha256": "3c341b8987516ea94e1dc9d0298fec32313c5518320a8dc3d9c1fd7ec08bb5e3",
+      "bpm": 120,
+      "effects": [
+        {
+          "name": "reverse-voice",
+          "mix": 1.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 3.06,
+      "original": {
+        "seconds": 5.131,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -2.39
+      },
+      "effect": {
+        "seconds": 5.131,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -2.18
+      }
+    },
+    "chorus": {
+      "voice": {
+        "mode": "singing",
+        "style": {
+          "name": "ノーマル",
+          "id": 3003,
+          "type": "frame_decode"
+        },
+        "teacher": "波音リツ"
+      },
+      "text": "そらへ うたおう",
+      "source_pcm_sha256": "a5a7eeed821975f7728f7268f2d07f4c2931add771ab91d7ee60e37278ed3815",
+      "bpm": 108,
+      "effects": [
+        {
+          "name": "chorus",
+          "mix": 0.79,
+          "depth_ms": 7.2,
+          "rate": 0.79
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 1.52,
+      "original": {
+        "seconds": 3.328,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -5.87
+      },
+      "effect": {
+        "seconds": 3.328,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -4.13
+      }
+    },
+    "octaves": {
+      "voice": {
+        "mode": "singing",
+        "style": {
+          "name": "ノーマル",
+          "id": 3003,
+          "type": "frame_decode"
+        },
+        "teacher": "波音リツ"
+      },
+      "text": "まめの ちからよ",
+      "source_pcm_sha256": "5a35e13d7f6985effff30fa9fab5c6444c71e111c2ccec083d24079ddcb702a5",
+      "bpm": 112,
+      "effects": [
+        {
+          "name": "octaves",
+          "mix": 0.85,
+          "lower": -2.0,
+          "upper": -4.0
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 1.31,
+      "original": {
+        "seconds": 3.093,
+        "integrated_lufs": -18.99,
+        "true_peak_dbtp": -8.59
+      },
+      "effect": {
+        "seconds": 3.093,
+        "integrated_lufs": -19.0,
+        "true_peak_dbtp": -9.33
+      }
+    },
+    "stutter": {
+      "voice": {
+        "mode": "singing",
+        "style": {
+          "name": "ノーマル",
+          "id": 3003,
+          "type": "frame_decode"
+        },
+        "teacher": "波音リツ"
+      },
+      "text": "ずんだ ビートで おどろう",
+      "source_pcm_sha256": "cc60e67a9175396ad56c0fb1bbedcafeec3ed7081b41a66dea5ff586e6da5bd1",
+      "bpm": 136,
+      "effects": [
+        {
+          "name": "stutter",
+          "mix": 0.93,
+          "beats": 0.25,
+          "duty": 0.57
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": -0.06,
+      "original": {
+        "seconds": 3.392,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -4.51
+      },
+      "effect": {
+        "seconds": 3.392,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -6.24
+      }
+    },
+    "radio-echo": {
+      "voice": {
+        "mode": "speech",
+        "style": "ノーマル",
+        "id": 3
+      },
+      "text": "未来のぼくから、最後の通信。ずんだの種を、忘れないで。",
+      "source_pcm_sha256": "6d5aa3e2472ce99ef682b471657ec6426a997c785075393171dcf840343de426",
+      "bpm": 104,
+      "effects": [
+        {
+          "name": "radio",
+          "mix": 0.96,
+          "low": 410.0,
+          "high": 2800.0,
+          "drive": 16.0
+        },
+        {
+          "name": "bitcrush",
+          "mix": 0.53,
+          "bits": 6,
+          "rate": 4600.0
+        },
+        {
+          "name": "ping-pong",
+          "mix": 0.66,
+          "beats": 0.75,
+          "feedback": 0.57,
+          "repeats": 4
+        }
+      ],
+      "region_seconds": null,
+      "source_start_offset_seconds": 0.0,
+      "target_lufs": -19.0,
+      "difference_rms_relative_to_original_db": 4.17,
+      "original": {
+        "seconds": 6.272,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -1.65
+      },
+      "effect": {
+        "seconds": 8.003,
+        "integrated_lufs": -19.01,
+        "true_peak_dbtp": -6.38
+      }
+    }
+  }
+}

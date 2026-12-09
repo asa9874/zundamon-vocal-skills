@@ -1,5 +1,7 @@
 # Mix decisions and operation
 
+[Mixing guide](../README.md) · [Implementation and evidence](research.md)
+
 ## Pick a delivery
 
 | Request or material | Mode | What to listen for |
@@ -10,15 +12,18 @@
 | 울려 퍼지는 음성, 서정적인 롱톤 | `bloom` | A centered lead and audible stereo decay coexist. Pre-delay and ducking make space for consonants. Dotted-eighth echoes are sent at selected endings. |
 | 악보에 맞춰 자동 선택 | `auto` | Uses score note length, density, tempo and gaps. Without a score it uses acoustic estimates. Read the selected mode in `analysis.json`. |
 
-A rising hook over a dense instrumental can still need the tight profile. A sustained note beside a real pause can take more wet gain. Use `--space 0.6` when tails crowd the entry and `--space 0` for a processed center-only export. The default is `1.0`. `--space` scales the returns, and does not change a note's pitch or timing.
+Choose `tight` when the next phrase or a busy instrumental leaves little room for decay. A sustained note followed by a pause can take a stronger return. Use `--space 0.6` to reduce reverb and delay, or `--space 0` for a processed center-only export. The default return scale is `1.0`.
 
 ## Inputs
 
-- Python 3.11+ with `requirements.txt`. FFmpeg must be on PATH with `loudnorm` and the PCM WAV encoder. MP3 comparison also requires `libmp3lame`.
-- Use an isolated vocal with its original leading silence. The renderer centers the incoming vocal and decodes it to 48 kHz. VOICEVOX's self-contained 24 kHz WAVs are accepted. Resampling keeps playback compatible while preserving the input's bandwidth.
-- Optional score JSON accepts `tempo`, `leading_seconds`, `trailing_seconds` and `notes` containing `midi` and `beats`. A rest uses `"midi": null`. This is the vocal-tuning skill's native score format. Supply the aligned score for note density and rest cues. If score timing differs substantially from the audio length, cue positions come from the waveform.
-- Optional backing is an aligned stereo or mono instrumental with the same time zero. With an instrumental, the renderer estimates masking in the vocal presence band and sets a bounded relative level. `--lead-db` adjusts relative vocal prominence. It writes a song mix and a dry-vocal song comparison alongside the vocal outputs.
-- `--bpm` overrides the score tempo for effects. Without an explicit or score tempo, active rhythmic delay uses a declared 100 BPM fallback. Supply the arrangement tempo for tempo-synced delivery.
+| Input | What to supply |
+| --- | --- |
+| Vocal | An isolated vocal with its original leading silence. The renderer centers the input and converts it to 48 kHz. It accepts the 24 kHz WAV from VOICEVOX. |
+| Score | Optional tuning score JSON with `tempo`, `leading_seconds`, `trailing_seconds` and `notes`. Each note has `midi` and `beats`. A rest uses `"midi": null`. An aligned score supplies note density and rest cues. The renderer reads cues from the waveform if the lengths differ substantially. |
+| Backing | Optional mono or stereo instrumental aligned to the same start time. The renderer estimates overlap in the vocal presence band to set the relative level within a bounded range. Use `--lead-db` to adjust vocal prominence. |
+| Tempo | `--bpm` overrides the score tempo. Supply the arrangement tempo for synchronized delay. Without either value, rhythmic delay uses 100 BPM and records the fallback. |
+
+Run from the skill folder. Install the Python 3.11+ dependencies and put FFmpeg on PATH with `loudnorm` and a PCM WAV encoder. MP3 comparisons also require `libmp3lame`.
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -38,6 +43,6 @@ python scripts/mix_vocal.py vocal.wav --score score.json --backing instrumental.
 | `compare.mp3` | Dry followed by mixed, separated by 0.4 seconds. With backing, both takes contain the instrumental. |
 | `analysis.json` | Source of timing cues, profile, gain reduction, effects timing, vocal LUFS and true peak. |
 
-All vocal stems are stereo 48 kHz/24-bit WAVs and share a timeline and tail. Recombining the three processed stems at unity gain reconstructs the mixed vocal to PCM rounding. The default solo review target is −20 LUFS. A common lower target is used when either take needs headroom. It is a review level. Final delivery loudness depends on the project format.
+All vocal stems are stereo 48 kHz/24-bit WAVs with a shared timeline and tail. Summing the processed lead and both returns at unity gain reconstructs the mixed vocal to PCM rounding. The solo comparison targets −20 LUFS and lowers both versions together when either needs more headroom.
 
 For a fast song, listen across closely spaced consonants before increasing space. For a spacious song, listen to the decay over the next note in stereo and mono. If a vocal has an unwanted pitch or timing contour, make that edit at the synthesis or tuning stage. Re-render the mix from the revised dry vocal.

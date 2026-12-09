@@ -5,6 +5,8 @@ description: Tune VOICEVOX Zundamon Japanese singing from a monophonic melody, k
 
 # Zundamon vocal tuning
 
+[Setup and example commands](README.md)
+
 Use the installed VOICEVOX Engine on loopback. Zundamon is the output voice. The engine may use another singer's guide model to predict frame data.
 
 1. Read [Score and Japanese reading](references/score.md) to align the original notes and kana. Keep the original score and lyric alongside the aligned input.

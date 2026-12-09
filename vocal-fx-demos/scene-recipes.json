@@ -1,0 +1,156 @@
+{
+  "giant": {
+    "text": "ここは我が山だ。小さき旅人よ、通りたければ名を名乗るのだ！",
+    "voice": {"speedScale": 0.91, "pitchScale": -0.025},
+    "fx": ["giant:semitones=-8"]
+  },
+  "chipmunk": {
+    "text": "わっ、どんぐり見つけた！ この帽子、ぼくにぴったりなのだ！",
+    "style": "あまあま",
+    "fx": ["chipmunk:semitones=7"]
+  },
+  "formant": {
+    "text": "あいうえお。ふしぎな仮面をかぶったら、ぼくの声が変わったのだ。",
+    "fx": ["formant:semitones=-6"]
+  },
+  "vocoder": {
+    "text": "ビー。ずんだロボ、起動完了。枝豆を三粒、補給してください。",
+    "voice": {"intonationScale": 0.76},
+    "fx": ["vocoder:root=50,bands=24,mix=.92"]
+  },
+  "ring": {
+    "text": "ガガッ。金属炉、臨界寸前。冷却弁を、今すぐ開けるのだ！",
+    "fx": ["ring:hz=68,mix=.86"]
+  },
+  "whisper": {
+    "text": "しーっ。足音がするのだ。宝箱のことは、ふたりだけの秘密なのだ。",
+    "voice": {"speedScale": 0.94, "intonationScale": 0.87},
+    "fx": ["whisper:air=.42"]
+  },
+  "ghost": {
+    "text": "うふふふ。ずんだ幽霊なのだ。今夜は、おどかしに来たのだ。",
+    "voice": {"speedScale": 0.91, "pitchScale": -0.025, "intonationScale": 1.13},
+    "fx": ["ghost:semitones=5,decay=2.2,mix=.88"]
+  },
+  "announcer": {
+    "text": "さあ始まりました、ずんだナイト！ 今夜も枝豆の時間なのだ！",
+    "voice": {"speedScale": 1.04, "intonationScale": 1.18},
+    "fx": ["announcer:drive=14,semitones=-2.7"]
+  },
+  "radio": {
+    "text": "もしもし、こちら古い受信機。聞こえたら、ダイヤルはそのままなのだ。",
+    "fx": ["radio:low=450,high=2750,drive=15"]
+  },
+  "walkie": {
+    "text": "こちら枝豆一号。入口に着いたのだ。異常なし、どうぞ。",
+    "fx": ["walkie:static=.47"]
+  },
+  "pa-speaker": {
+    "text": "ご案内します。三番線に、ずんだ行きの急行列車がまいります。",
+    "voice": {"speedScale": 0.94, "intonationScale": 0.86},
+    "fx": ["pa-speaker:echo_ms=143,distance=.83"]
+  },
+  "behind-door": {
+    "text": "おーい、ドアの向こうだよ！ 鍵をそっちに置いたのだ！",
+    "voice": {"intonationScale": 1.16},
+    "fx": ["behind-door:cutoff=500,leak=.10"]
+  },
+  "underwater": {
+    "text": "ぶくぶく。海の底で、光る枝豆を見つけたのだ。",
+    "voice": {"speedScale": 0.93},
+    "fx": ["underwater:cutoff=680,wobble=2.4"]
+  },
+  "helmet": {
+    "text": "宇宙服、密閉よし。酸素よし。これより船の外に出るのだ。",
+    "fx": ["helmet:cavity_ms=9.8,strength=1.24"]
+  },
+  "censor": {
+    "text": "秘密の合言葉は……まめパンチ。って、言っちゃったのだ！",
+    "lines": ["秘密の合言葉は", "まめパンチ", "って、言っちゃったのだ！"],
+    "target": 1,
+    "fx": ["censor:kind=beep,hz=1050"]
+  },
+  "ping-pong": {
+    "text": "こっち！ ……そっち！ ……ほら、声を追いかけるのだ！",
+    "lines": ["こっち！", "そっち！", "ほら、声を追いかけるのだ！"],
+    "bpm": 115,
+    "gap_seconds": 0.63,
+    "fx": ["ping-pong:beats=.75,feedback=.58,mix=.64"]
+  },
+  "hall": {
+    "text": "この大聖堂に、ずんだの祝福を！ ああ……",
+    "voice": {"speedScale": 0.88, "intonationScale": 1.12},
+    "fx": ["hall:decay=3.4,predelay_ms=53,mix=.70"]
+  },
+  "reverse": {
+    "text": "静かに。……目覚めよ、枝豆の精霊！",
+    "lines": ["静かに。", "目覚めよ、枝豆の精霊！"],
+    "gap_seconds": 0.88,
+    "target": 1,
+    "target_limit_seconds": 0.75,
+    "fx": ["reverse:decay=1.42,mix=.88"]
+  },
+  "bitcrush": {
+    "text": "ピコッ！ ずんだクエスト、ステージクリア！ コインを拾うのだ！",
+    "voice": {"speedScale": 1.08},
+    "fx": ["bitcrush:bits=5,rate=4800,mix=.97"]
+  },
+  "tape": {
+    "text": "これは昔のカセット。夏の庭で、みんなと遊んだ日の声なのだ。",
+    "voice": {"speedScale": 0.94, "intonationScale": 0.81},
+    "fx": ["tape:wow_ms=14,flutter_ms=1.75,mix=.97"]
+  },
+  "broken-signal": {
+    "text": "映像が乱れているのだ。聞こえる？ 今から座標を送るのだ！",
+    "fx": ["broken-signal:hz=3.8,dropout_ms=95"]
+  },
+  "cartoon-wobble": {
+    "text": "うわわわっ、足がー！ 床がつるつるなのだー！",
+    "voice": {"intonationScale": 1.22},
+    "fx": ["cartoon-wobble:hz=5.4,depth_ms=14"]
+  },
+  "auto-pan": {
+    "text": "右へ、左へ！ ぼくはどこだ？ こっちなのだー！",
+    "fx": ["auto-pan:hz=.75,depth=1"]
+  },
+  "vinyl-stop": {
+    "text": "それじゃ最後のナンバー、ずんだダンスをどうぞー！",
+    "voice": {"speedScale": 0.96},
+    "fx": ["vinyl-stop:stop_ms=1080,end_speed=.04"]
+  },
+  "freeze": {
+    "text": "ときよ、とまれー",
+    "bpm": 98,
+    "notes": [["と", 62, 0.5], ["き", 64, 0.5], ["よ", 65, 0.75], ["", null, 0.5], ["と", 65, 0.5], ["ま", 67, 0.5], ["れ", 69, 2.25]],
+    "fx": ["freeze:hold=2.1,grain_ms=84"]
+  },
+  "reverse-voice": {
+    "text": "まめよ、めざめよ。ずんだの扉よ、ひらくのだ。",
+    "voice": {"speedScale": 0.92},
+    "fx": ["reverse-voice"]
+  },
+  "chorus": {
+    "text": "そらへ うたおう",
+    "bpm": 108,
+    "notes": [["そ", 64, 0.5], ["ら", 67, 0.5], ["へ", 69, 0.75], ["", null, 0.25], ["う", 67, 0.5], ["た", 69, 0.5], ["お", 71, 0.5], ["う", 72, 1.75]],
+    "fx": ["chorus:depth_ms=7.2,rate=.79,mix=.79"]
+  },
+  "octaves": {
+    "text": "まめの ちからよ",
+    "bpm": 112,
+    "notes": [["ま", 62, 0.5], ["め", 64, 0.5], ["の", 65, 0.75], ["", null, 0.25], ["ち", 65, 0.5], ["か", 67, 0.5], ["ら", 69, 0.5], ["よ", 69, 1.5]],
+    "fx": ["octaves:lower=-2,upper=-4,mix=.85"]
+  },
+  "stutter": {
+    "text": "ずんだ ビートで おどろう",
+    "bpm": 136,
+    "notes": [["ず", 64, 0.5], ["ん", 64, 0.5], ["だ", 67, 0.75], ["", null, 0.25], ["び", 67, 1], ["と", 69, 0.5], ["で", 67, 0.5], ["お", 69, 0.5], ["ど", 67, 0.5], ["ろ", 64, 0.5], ["う", 64, 1.25]],
+    "fx": ["stutter:beats=.25,duty=.57,mix=.93"]
+  },
+  "radio-echo": {
+    "text": "未来のぼくから、最後の通信。ずんだの種を、忘れないで。",
+    "bpm": 104,
+    "voice": {"speedScale": 0.9},
+    "fx": ["radio:drive=16", "bitcrush:bits=6,mix=.53", "ping-pong:beats=.75,mix=.66"]
+  }
+}
