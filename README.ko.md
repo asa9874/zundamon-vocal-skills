@@ -1,6 +1,6 @@
 # 즌다몽 보컬 Skill
 
-[English](README.md) · [샘플 모음](samples/README.md) · [라이선스 및 크레딧](docs/LICENSES.md)
+[English](README.md) · [샘플 모음](samples/README.md) · [MIT 라이선스](LICENSE) · [음원 이용 조건과 크레딧](docs/LICENSES.md)
 
 로컬 VOICEVOX로 즌다몽 일본어 가창을 만들고, 보컬을 믹싱하거나 대사에 특수효과를 적용한다.
 
@@ -87,3 +87,5 @@
 조교의 자료 조사와 검증 결과는 [가창 조교 연구 보고서](docs/RESEARCH.ko.md)에 정리했다. 믹싱과 FX의 설계·검증 기록은 각 사용 안내에서 열 수 있다.
 
 **음성 크레딧 · VOICEVOX:ずんだもん**
+
+MIT 라이선스는 자체 소프트웨어와 기술 문서에 적용됩니다. 샘플 음원, 대사·가사·멜로디, 외부 구성 요소는 각각의 이용 조건을 따릅니다. [라이선스 적용 범위와 음원 크레딧](docs/LICENSES.md)

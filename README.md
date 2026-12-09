@@ -1,6 +1,6 @@
 # Zundamon Vocal Skills
 
-[한국어](README.ko.md) · [Sample library](samples/README.md) · [Licenses and credits](docs/LICENSES.md)
+[한국어](README.ko.md) · [Sample library](samples/README.md) · [MIT License](LICENSE) · [Audio terms and credits](docs/LICENSES.md#english)
 
 Synthesize and tune Japanese singing with local VOICEVOX, mix a dry lead vocal, or add creative effects to singing and dialogue.
 
@@ -87,3 +87,5 @@ Each effect has its own Japanese line or short melody. The original and processe
 For the tuning experiments and measurements, see the [tuning research report (Korean)](docs/RESEARCH.ko.md). The mixing and FX guides link to their own implementation and verification notes.
 
 **Voice credit · VOICEVOX:ずんだもん**
+
+The MIT License applies to the original software and technical documentation. Sample recordings, dialogue, lyrics, music, and third-party components have separate terms. [License scope and audio credits](docs/LICENSES.md#english)
