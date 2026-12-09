@@ -8,10 +8,9 @@ from pathlib import Path
 
 import numpy as np
 
-from effects import (RATE, bitcrush, chorus, chop, echoes, formant_only, hall,
-                     octaves, pitch, radio, reverse_swell, ring, vocoder)
-from playful_fx import (auto_pan, broken_signal, cartoon, freeze, reverse_voice, tape, vinyl_stop)
-from scene_fx import (announcer, behind_door, censor, ghost, helmet, pa_speaker, underwater, walkie, whisper)
+from effects import RATE, bitcrush, echoes, hall, pitch, radio, vocoder
+from playful_fx import auto_pan, vinyl_stop
+from scene_fx import behind_door, censor, helmet, pa_speaker, phone_dropouts, school_speaker, underwater, walkie
 from audio_io import load_audio, matched_levels, meters, write_audio
 from context import db, rms
 from dsp import smoothstep
@@ -32,34 +31,22 @@ PRESETS = {
     'radio': Preset(radio, .96, {'low': (410., 100, 2200), 'high': (2800., 500, 7500),
                                  'drive': (13., 0, 30)}),
     'bitcrush': Preset(bitcrush, .91, {'bits': (5, 3, 16), 'rate': (4600., 1400, 24000)}),
-    'giant': Preset(pitch, 1., {'semitones': (-8., -12, 12), 'formant': ('shifted', 'preserved')}),
-    'chipmunk': Preset(pitch, 1., {'semitones': (8., -12, 12), 'formant': ('shifted', 'preserved')}),
-    'formant': Preset(formant_only, 1., {'semitones': (-5., -9, 9)}),
-    'octaves': Preset(octaves, .77, {'lower': (-2., -20, 6), 'upper': (-3., -20, 6)}),
-    'chorus': Preset(chorus, .66, {'depth_ms': (5.8, 0, 12), 'rate': (.86, .12, 3.5)}),
-    'vocoder': Preset(vocoder, .94, {'root': (48, 40, 66), 'bands': (22, 12, 40)}),
-    'ring': Preset(ring, .89, {'hz': (83., 18, 1200)}),
+    'anonymous-voice': Preset(pitch, 1., {'semitones': (-8., -12, -3), 'formant': ('shifted', 'preserved')}),
+    'helium': Preset(pitch, 1., {'semitones': (8., 3, 12)}),
+    'robot-voice': Preset(vocoder, .94, {'root': (48, 40, 66), 'bands': (22, 12, 40)}),
     'ping-pong': Preset(echoes, .59, {'beats': (.75, .125, 2), 'feedback': (.57, 0, .9),
                                      'repeats': (4, 1, 6)}),
     'hall': Preset(hall, .64, {'decay': (3.15, .45, 5), 'predelay_ms': (47., 0, 135)}),
-    'reverse': Preset(reverse_swell, .72, {'decay': (1.5, .45, 3.5)}),
-    'stutter': Preset(chop, .97, {'beats': (.25, .125, 1), 'duty': (.64, .2, .96)}),
     'walkie': Preset(walkie, 1., {'static': (.38, 0., 1.2), 'tone_hz': (1270., 500, 2500)}),
     'pa-speaker': Preset(pa_speaker, 1., {'echo_ms': (112., 38, 250), 'distance': (.76, 0., 1.)}),
     'behind-door': Preset(behind_door, 1., {'cutoff': (540., 220, 2200), 'leak': (.09, 0., .65)}),
     'underwater': Preset(underwater, 1., {'cutoff': (675., 240, 2400), 'wobble': (2.1, .25, 6.)}),
     'helmet': Preset(helmet, .94, {'cavity_ms': (9.1, 2.8, 21.), 'strength': (1.1, .3, 1.8)}),
-    'whisper': Preset(whisper, 1., {'bands': (18, 10, 36), 'air': (.34, -.5, .9)}),
-    'ghost': Preset(ghost, .85, {'semitones': (7., -10, 10), 'decay': (1.74, .45, 3.1)}),
-    'announcer': Preset(announcer, 1., {'drive': (12., 0, 22), 'semitones': (-2.2, -6, 3)}),
+    'school-speaker': Preset(school_speaker, 1., {'drive': (17., 0, 28)}),
     'censor': Preset(censor, 1., {'hz': (1047., 300, 4200), 'kind': ('beep', 'mute')}),
-    'tape': Preset(tape, .96, {'wow_ms': (12., 0, 16), 'flutter_ms': (1.48, 0, 2.6)}),
-    'broken-signal': Preset(broken_signal, .99, {'hz': (3.2, .4, 8), 'dropout_ms': (72., 25, 215)}),
-    'cartoon-wobble': Preset(cartoon, 1., {'hz': (5.2, .5, 10.), 'depth_ms': (11., 1, 18)}),
+    'phone-dropouts': Preset(phone_dropouts, 1., {'hz': (2.5, .4, 8), 'dropout_ms': (115., 25, 215)}),
     'auto-pan': Preset(auto_pan, 1., {'hz': (1.1, .1, 6.), 'depth': (1., 0., 1.)}),
     'vinyl-stop': Preset(vinyl_stop, 1., {'stop_ms': (890., 160, 1900), 'end_speed': (.035, .01, .46)}),
-    'freeze': Preset(freeze, 1., {'hold': (1.45, .3, 4.), 'grain_ms': (74., 30, 190)}),
-    'reverse-voice': Preset(reverse_voice, 1.),
 }
 
 

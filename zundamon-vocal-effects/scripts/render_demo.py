@@ -58,12 +58,8 @@ def main():
     source = load_audio(args.vocal, RATE, 2)
     bpm, bpm_source = read_bpm(args.bpm, args.score)
     _, _, phrases = analyze(np.mean(source, axis=1), RATE)
-    start = phrases[min(1, len(phrases) - 1)][0]
-    reverse_target = (start, min(len(source), start + round(.67 * RATE)))
-    regions = {'censor': censor_target(source, phrases[0][0])}
-    if reverse_target[1] - reverse_target[0] > .15 * RATE:
-        regions['reverse'] = reverse_target
-    specs = [(name, [name], regions.get(name)) for name in PRESETS]
+    censor_bounds = censor_target(source, phrases[0][0])
+    specs = [(name, [name], censor_bounds if name == 'censor' else None) for name in PRESETS]
     specs.append(('radio-echo', ['radio', 'bitcrush:bits=6,mix=.46', 'ping-pong:mix=.57'], None))
 
     presets = {'dry': (source, source, 0, [], None)}
@@ -91,7 +87,7 @@ def main():
     montage(args.out, 'all-effects', gallery.items())
 
     # Compare the same up-front phrase against several high-contrast treatments.
-    names = ('dry', 'giant', 'chipmunk', 'vocoder', 'radio', 'stutter')
+    names = ('dry', 'anonymous-voice', 'helium', 'robot-voice', 'radio')
     end = min(len(source), round(2.89 * RATE))
     edge = np.arange(end) / RATE
     envelope = smoothstep((edge[-1] - edge) / .022)
@@ -99,16 +95,13 @@ def main():
     gains, _ = matched_levels(clips, RATE, -19.)
     montage(args.out, 'quick-contrast', ((name, clip * constant)
                                          for name, clip, constant in zip(names, clips, gains, strict=True)))
-    start, end = phrases[-1]
-    from_sample = max(start, end - round(2.38 * RATE))
-    to_sample = min(len(source), end + round(.13 * RATE))
-    fun = ('cartoon-wobble', 'tape', 'broken-signal', 'vinyl-stop', 'freeze', 'reverse-voice', 'ghost')
-    preview(args.out, 'fun-preview', source[from_sample:to_sample],
+    dialogue = load_audio(args.dialogue, RATE, 2) if args.dialogue else source[:round(3.5 * RATE)]
+    fun = ('phone-dropouts', 'vinyl-stop')
+    preview(args.out, 'fun-preview', dialogue,
             [('dry', [], None), *((name, [name], None) for name in fun)], bpm)
 
-    dialogue = load_audio(args.dialogue, RATE, 2) if args.dialogue else source[:round(3.5 * RATE)]
     _, _, spoken = analyze(np.mean(dialogue, axis=1), RATE)
-    names = ('walkie', 'pa-speaker', 'behind-door', 'underwater', 'helmet', 'whisper', 'announcer')
+    names = ('walkie', 'pa-speaker', 'behind-door', 'underwater', 'helmet', 'school-speaker')
     video = [('dry', [], None), *((name, [name], None) for name in names),
              ('censor', ['censor'], censor_target(dialogue, spoken[0][0]))]
     preview(args.out, 'video-preview', dialogue, video, bpm)

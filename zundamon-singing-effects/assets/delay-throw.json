@@ -1,0 +1,21 @@
+{
+  "lyric": "よるを こえて、きみに とどけ",
+  "tempo": 126,
+  "send_beats": [[3.38,4],[11.15,12]],
+  "notes": [
+    {"kana":"よ", "midi":64, "beats":0.5},
+    {"kana":"る", "midi":64, "beats":0.5},
+    {"kana":"を", "midi":67, "beats":0.5},
+    {"kana":"こ", "midi":69, "beats":0.5},
+    {"kana":"え", "midi":67, "beats":0.75},
+    {"kana":"て", "midi":64, "beats":1.25},
+    {"kana":"", "midi":null, "beats":4},
+    {"kana":"き", "midi":65, "beats":0.5},
+    {"kana":"み", "midi":67, "beats":0.5},
+    {"kana":"に", "midi":69, "beats":0.5},
+    {"kana":"と", "midi":71, "beats":0.5},
+    {"kana":"ど", "midi":69, "beats":0.75},
+    {"kana":"け", "midi":72, "beats":1.25},
+    {"kana":"", "midi":null, "beats":1.75}
+  ]
+}

@@ -5,22 +5,18 @@
   },
   {
     "seconds": 3.27,
-    "name": "giant"
+    "name": "anonymous-voice"
   },
   {
     "seconds": 6.54,
-    "name": "chipmunk"
+    "name": "helium"
   },
   {
     "seconds": 9.81,
-    "name": "vocoder"
+    "name": "robot-voice"
   },
   {
     "seconds": 13.08,
     "name": "radio"
-  },
-  {
-    "seconds": 16.35,
-    "name": "stutter"
   }
 ]

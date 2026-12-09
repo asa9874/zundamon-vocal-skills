@@ -1,0 +1,36 @@
+{
+  "lyric": "ねえ きこえる？ そばに いる？",
+  "response_lyric": "きこえるよ、ここにいるよ",
+  "tempo": 112,
+  "notes": [
+    {"kana":"ね", "midi":64, "beats":0.5},
+    {"kana":"え", "midi":67, "beats":0.5},
+    {"kana":"き", "midi":67, "beats":0.5},
+    {"kana":"こ", "midi":69, "beats":0.5},
+    {"kana":"え", "midi":67, "beats":0.5},
+    {"kana":"る", "midi":64, "beats":0.5},
+    {"kana":"", "midi":null, "beats":5},
+    {"kana":"そ", "midi":65, "beats":0.5},
+    {"kana":"ば", "midi":67, "beats":0.5},
+    {"kana":"に", "midi":69, "beats":0.5},
+    {"kana":"い", "midi":67, "beats":0.75},
+    {"kana":"る", "midi":65, "beats":0.75},
+    {"kana":"", "midi":null, "beats":5}
+  ],
+  "response_notes": [
+    {"kana":"", "midi":null, "beats":3.5},
+    {"kana":"き", "midi":67, "beats":0.5},
+    {"kana":"こ", "midi":69, "beats":0.5},
+    {"kana":"え", "midi":72, "beats":0.75},
+    {"kana":"る", "midi":69, "beats":0.5},
+    {"kana":"よ", "midi":67, "beats":1},
+    {"kana":"", "midi":null, "beats":4.75},
+    {"kana":"こ", "midi":69, "beats":0.5},
+    {"kana":"こ", "midi":72, "beats":0.5},
+    {"kana":"に", "midi":72, "beats":0.5},
+    {"kana":"い", "midi":74, "beats":0.5},
+    {"kana":"る", "midi":72, "beats":0.75},
+    {"kana":"よ", "midi":69, "beats":1.5},
+    {"kana":"", "midi":null, "beats":0.25}
+  ]
+}

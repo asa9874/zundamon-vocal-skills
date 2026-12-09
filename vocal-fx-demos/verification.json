@@ -36,82 +36,38 @@
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": -0.84
     },
-    "giant": {
+    "anonymous-voice": {
       "integrated_lufs": -19.0,
       "true_peak_dbtp": -6.87,
       "duration": 6.9973,
       "original_offset_seconds": 0.0,
       "recipe": [
-        "giant"
+        "anonymous-voice"
       ],
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": 3.33
     },
-    "chipmunk": {
+    "helium": {
       "integrated_lufs": -19.01,
       "true_peak_dbtp": -7.15,
       "duration": 6.9973,
       "original_offset_seconds": 0.0,
       "recipe": [
-        "chipmunk"
+        "helium"
       ],
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": 2.38
     },
-    "formant": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -7.19,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "formant"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 3.23
-    },
-    "octaves": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -4.8,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "octaves"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": -0.77
-    },
-    "chorus": {
-      "integrated_lufs": -18.99,
-      "true_peak_dbtp": -5.37,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "chorus"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": -0.19
-    },
-    "vocoder": {
+    "robot-voice": {
       "integrated_lufs": -19.0,
       "true_peak_dbtp": -3.41,
       "duration": 6.9973,
       "original_offset_seconds": 0.0,
       "recipe": [
-        "vocoder"
+        "robot-voice"
       ],
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": 2.68
-    },
-    "ring": {
-      "integrated_lufs": -19.09,
-      "true_peak_dbtp": -1.73,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "ring"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 2.37
     },
     "ping-pong": {
       "integrated_lufs": -19.0,
@@ -134,31 +90,6 @@
       ],
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": 2.08
-    },
-    "reverse": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -6.34,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "reverse"
-      ],
-      "region_seconds": [
-        3.43,
-        4.1
-      ],
-      "difference_rms_relative_to_dry_db": -5.87
-    },
-    "stutter": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -4.47,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "stutter"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": -0.54
     },
     "walkie": {
       "integrated_lufs": -19.0,
@@ -215,38 +146,16 @@
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": -3.58
     },
-    "whisper": {
+    "school-speaker": {
       "integrated_lufs": -19.0,
-      "true_peak_dbtp": -4.99,
-      "duration": 6.9973,
+      "true_peak_dbtp": -12.84,
+      "duration": 7.0743,
       "original_offset_seconds": 0.0,
       "recipe": [
-        "whisper"
+        "school-speaker"
       ],
       "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 2.56
-    },
-    "ghost": {
-      "integrated_lufs": -19.01,
-      "true_peak_dbtp": -7.64,
-      "duration": 8.7523,
-      "original_offset_seconds": 1.7549791666666668,
-      "recipe": [
-        "ghost"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 2.3
-    },
-    "announcer": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -17.58,
-      "duration": 7.0593,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "announcer"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 3.02
+      "difference_rms_relative_to_dry_db": 1.64
     },
     "censor": {
       "integrated_lufs": -18.99,
@@ -262,38 +171,16 @@
       ],
       "difference_rms_relative_to_dry_db": -9.61
     },
-    "tape": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -14.76,
+    "phone-dropouts": {
+      "integrated_lufs": -18.98,
+      "true_peak_dbtp": -11.4,
       "duration": 6.9973,
       "original_offset_seconds": 0.0,
       "recipe": [
-        "tape"
+        "phone-dropouts"
       ],
       "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 2.94
-    },
-    "broken-signal": {
-      "integrated_lufs": -19.01,
-      "true_peak_dbtp": -4.39,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "broken-signal"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": -2.95
-    },
-    "cartoon-wobble": {
-      "integrated_lufs": -18.99,
-      "true_peak_dbtp": -5.91,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "cartoon-wobble"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 3.06
+      "difference_rms_relative_to_dry_db": 1.39
     },
     "auto-pan": {
       "integrated_lufs": -19.07,
@@ -316,28 +203,6 @@
       ],
       "region_seconds": null,
       "difference_rms_relative_to_dry_db": -7.13
-    },
-    "freeze": {
-      "integrated_lufs": -18.99,
-      "true_peak_dbtp": -4.95,
-      "duration": 8.04,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "freeze"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": -12.78
-    },
-    "reverse-voice": {
-      "integrated_lufs": -19.0,
-      "true_peak_dbtp": -5.83,
-      "duration": 6.9973,
-      "original_offset_seconds": 0.0,
-      "recipe": [
-        "reverse-voice"
-      ],
-      "region_seconds": null,
-      "difference_rms_relative_to_dry_db": 3.07
     },
     "radio-echo": {
       "integrated_lufs": -19.0,

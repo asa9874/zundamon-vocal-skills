@@ -1,6 +1,6 @@
 # 강한 가창 조교 비교
 
-[가창 조교 샘플](../samples/README.md#가창-조교) · [가창 조교 사용 가이드](../zundamon-vocal-tuning/README.md)
+[가창 실험 자료](../samples/README.md#가창-조교) · [이전 실험 재현](../zundamon-vocal-tuning/README.md)
 
 ## 비교 듣기
 

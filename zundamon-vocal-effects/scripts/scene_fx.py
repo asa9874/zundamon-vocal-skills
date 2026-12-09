@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from effects import RATE, Wet, radio, reverse_swell, room, shift_pitch
+from effects import RATE, Wet, radio, room
 from context import frame_level, gain, rms, sections
 from dsp import filtered, smoothstep
 
@@ -86,41 +86,31 @@ def helmet(audio, bpm, cavity_ms, strength):
     return Wet(shifted)
 
 
-def whisper(audio, bpm, bands, air):
-    """Follow band envelopes with unpitched noise instead of a harmonic carrier."""
-    source = np.mean(audio, axis=1)
-    noise = np.random.default_rng(941).standard_normal(len(source))
-    edges = np.geomspace(235, 10100, int(bands) + 1)
-    out = np.zeros(len(source))
-    for low, high in zip(edges[:-1], edges[1:], strict=True):
-        tone = filtered(source, RATE, (low, high), 'bandpass')
-        noisy = filtered(noise, RATE, (low, high), 'bandpass')
-        contour = np.sqrt(np.maximum(0., filtered(tone ** 2, RATE, 65, 'lowpass')))
-        color = (min(high, 6800) / 2400) ** air
-        out += color * contour * noisy / max(.008, rms(noisy))
-    out *= min(3., rms(source) / max(rms(out), 1e-8))
-    return Wet(np.repeat(out[:, None], 2, axis=1))
+def school_speaker(audio, bpm, drive):
+    mono = np.repeat(np.mean(audio, axis=1, keepdims=True), 2, axis=1)
+    body = filtered(mono, RATE, (530, 3550), 'bandpass', order=3)
+    cone = filtered(body, RATE, (1420, 2380), 'bandpass')
+    ceiling = max(.004, 4.8 * rms(body))
+    overloaded = np.clip((body + .72 * cone) * gain(drive), -ceiling, ceiling)
+    speaker = filtered(overloaded, RATE, (520, 3700), 'bandpass', order=3)
+    return Wet(slap(slap(speaker, 23, .16, .12), 54, .07, .13))
 
 
-def ghost(audio, bpm, semitones, decay):
-    pale = shift_pitch(audio, 2 ** (semitones / 12), 'preserved')
-    pale = filtered(pale, RATE, (360, 5200), 'bandpass')
-    reversed_tail = reverse_swell(pale, bpm, decay)
-    floating = reversed_tail.audio * .78
-    trigger = reversed_tail.lead_in
-    floating[trigger:trigger + len(pale)] += pale * [.53, .66]
-    return Wet(floating, trigger)
-
-
-def announcer(audio, bpm, drive, semitones):
-    delivered = shift_pitch(audio, 2 ** (semitones / 12), 'preserved')
-    body = filtered(delivered, RATE, (95, 8500), 'bandpass')
-    presence = filtered(body, RATE, (1000, 3500), 'bandpass')
-    weight = filtered(body, RATE, (155, 380), 'bandpass')
-    level = max(.004, 2.6 * rms(body))
-    bright = body + .38 * presence + .31 * weight
-    dense = level * np.tanh(bright * gain(drive) / level)
-    return Wet(slap(dense, 62, .15, .21))
+def phone_dropouts(audio, bpm, hz, dropout_ms):
+    track = radio(audio, bpm, 335, 3150, 5).audio
+    rng = np.random.default_rng(349)
+    for first, last in audible_phrases(audio):
+        span = last - first
+        count = max(1, round(span * hz / RATE))
+        starts = first + (np.arange(count) + rng.uniform(.20, .67, count)) * span / count
+        for point in starts:
+            start = int(point)
+            duration = dropout_ms / 1000 * rng.uniform(.68, 1.32)
+            length = min(last - start, round(duration * RATE))
+            clock = np.arange(length) / RATE
+            fade = smoothstep(clock / .003) * smoothstep((length / RATE - clock) / .007)
+            track[start:start + length] *= (1 - fade)[:, None]
+    return Wet(track)
 
 
 def censor(audio, bpm, hz, kind):

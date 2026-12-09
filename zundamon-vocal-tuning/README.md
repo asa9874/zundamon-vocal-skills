@@ -1,8 +1,8 @@
-# 가창 조교 시작하기
+# 이전 가창 실험 재현
 
-[프로젝트 홈](../README.ko.md) · [가창 샘플](../samples/README.md#가창-조교) · [Codex Skill](SKILL.md)
+[프로젝트 홈](../README.ko.md) · [가창 실험 자료](../samples/README.md#가창-조교)
 
-단선율 악보와 모라 단위 일본어 가사를 넣으면 로컬 VOICEVOX가 기본 가창과 조교 가창을 합성한다. 조교는 프레이즈 위치, 박, 음정 도약, 모음 길이를 보고 피치와 강약을 바꾼다.
+이 문서는 이전 가창 실험의 재현 절차를 기록한다. 엔진 연결 코드와 악보 파서는 노래 FX와 노멀·츤츤 음원 합성에서도 사용한다.
 
 ## 첫 렌더링
 
@@ -24,8 +24,6 @@ python zundamon-vocal-tuning/scripts/render.py --out demo-vocal --profile "Anime
 | WAV와 쿼리가 어떻게 달라졌는지 확인하기 | [조교 결과 확인과 문제 해결](references/verification.md) |
 
 `--humanize`를 추가하면 기본·조교 가창에 더해 긴 모음의 표현과 프레이즈 내부 타이밍을 바꾼 버전이 생성된다. 기존 가창을 살릴 음표는 입력에 `"preserve": true`를 붙인다. 반주나 MV에서 사용할 때는 선행 휴지를 포함한 드라이 WAV와 MIDI·가사·쿼리를 함께 전달한다.
-
-Codex에 요청할 때는 “이 악보를 `$zundamon-vocal-tuning`으로 조교하고, 기존 MIDI와 음량이 맞는 조교 전후 WAV를 남겨줘”처럼 입력과 산출물을 같이 지정한다. 로컬 Skill 폴더에 설치할 때는 이 디렉터리의 스크립트, 참고 문서, 예제 악보를 `SKILL.md`와 함께 둔다.
 
 ## 다시 만들고 검증하기
 

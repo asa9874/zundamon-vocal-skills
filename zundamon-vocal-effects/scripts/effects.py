@@ -15,7 +15,7 @@ sys.path.insert(0, str(MIXER))
 
 from audio_io import ffmpeg, pcm_options
 from context import gain, rms
-from dsp import filtered, smoothstep, stereo_room
+from dsp import filtered, stereo_room
 
 
 RATE = 48000
@@ -64,35 +64,8 @@ def shift_pitch(audio, ratio, formant):
     return output[:len(audio)].copy()
 
 
-def pitch(audio, bpm, semitones, formant):
+def pitch(audio, bpm, semitones, formant='shifted'):
     return Wet(shift_pitch(audio, 2 ** (semitones / 12), formant))
-
-
-def formant_only(audio, bpm, semitones):
-    ratio = 2 ** (semitones / 12)
-    moved = shift_pitch(audio, ratio, 'shifted')
-    return Wet(shift_pitch(moved, 1 / ratio, 'preserved'))
-
-
-def octaves(audio, bpm, lower, upper):
-    low = shift_pitch(audio, .5, 'preserved') * gain(lower)
-    high = shift_pitch(audio, 2., 'preserved') * gain(upper)
-    return Wet(low * [.92, .43] + high * [.37, .91])
-
-
-def chorus(audio, bpm, depth_ms, rate):
-    n = np.arange(len(audio), dtype=float)
-    t = n / RATE
-    field = np.zeros_like(audio)
-    mono = np.mean(audio, axis=1)
-    for side in (0, 1):
-        for voice, center in enumerate((17, 32)):
-            speed = rate * (1 + .31 * voice + .17 * side)
-            phase = np.pi * (.69 * side + .36 * voice)
-            wobble = depth_ms * np.sin(2 * np.pi * speed * t + phase)
-            position = n - RATE * (center + wobble) / 1000
-            field[:, side] += .62 * np.interp(position, n, mono, left=0)
-    return Wet(filtered(field, RATE, 6700, 'lowpass'))
 
 
 def harmonics(frequency, duration):
@@ -128,12 +101,6 @@ def vocoder(audio, bpm, root, bands):
     return Wet(out * makeup)
 
 
-def ring(audio, bpm, hz):
-    phase = 2 * np.pi * hz * np.arange(len(audio)) / RATE
-    modulator = np.column_stack((np.sin(phase), np.sin(phase + .16)))
-    return Wet(filtered(audio * modulator * 1.4, RATE, 140, 'highpass'))
-
-
 def echoes(audio, bpm, beats, feedback, repeats):
     step = round(RATE * 60 / bpm * beats)
     repeats = int(repeats)
@@ -162,29 +129,3 @@ def room(audio, decay, pre_ms):
 
 def hall(audio, bpm, decay, predelay_ms):
     return Wet(room(audio, decay, predelay_ms))
-
-
-def reverse_swell(audio, bpm, decay):
-    # Reverse a 100%-wet render to obtain a pre-echo aligned to the original word.
-    before = room(audio[::-1], decay, 0)[::-1].copy()
-    lead_in = len(before) - len(audio)
-    fade = min(round(.030 * RATE), len(before) // 2)
-    before[:fade] *= np.linspace(0, 1, fade)[:, None]
-    before[-fade:] *= np.linspace(1, 0, fade)[:, None]
-    return Wet(before, lead_in)
-
-
-def chop(audio, bpm, beats, duty):
-    step = max(1, round(60 / bpm * beats * RATE))
-    chunk = max(1, round(step * duty))
-    out = np.zeros_like(audio)
-    pattern = [0, 1, 1, 1, 4, 5, 5, 7]
-    for cell in range((len(audio) + step - 1) // step):
-        start = cell * step
-        source_cell = cell - cell % len(pattern) + pattern[cell % len(pattern)]
-        source = source_cell * step
-        length = min(chunk, len(audio) - start, len(audio) - source)
-        t = np.arange(length) / RATE
-        edge = smoothstep(t / .004) * smoothstep((t[-1] - t) / .006)
-        out[start:start + length] = audio[source:source + length] * edge[:, None]
-    return Wet(out)

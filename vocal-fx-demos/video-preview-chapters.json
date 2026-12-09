@@ -4,35 +4,31 @@
     "name": "dry"
   },
   {
-    "seconds": 3.9853,
+    "seconds": 3.7613,
     "name": "walkie"
   },
   {
-    "seconds": 8.1607,
+    "seconds": 7.7127,
     "name": "pa-speaker"
   },
   {
-    "seconds": 12.847,
+    "seconds": 12.175,
     "name": "behind-door"
   },
   {
-    "seconds": 16.8713,
+    "seconds": 15.9753,
     "name": "underwater"
   },
   {
-    "seconds": 20.9436,
+    "seconds": 19.8236,
     "name": "helmet"
   },
   {
-    "seconds": 24.999,
-    "name": "whisper"
+    "seconds": 23.655,
+    "name": "school-speaker"
   },
   {
-    "seconds": 28.9843,
-    "name": "announcer"
-  },
-  {
-    "seconds": 33.0316,
+    "seconds": 27.4933,
     "name": "censor"
   }
 ]

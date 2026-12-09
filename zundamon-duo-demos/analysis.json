@@ -1,0 +1,261 @@
+{
+  "credit": "VOICEVOX:ずんだもん",
+  "engine_version": "0.26.2",
+  "dialogue": {
+    "styles": {
+      "mame": {
+        "name": "ノーマル",
+        "id": 3
+      },
+      "tsun": {
+        "name": "ツンツン",
+        "id": 7
+      }
+    },
+    "speech_rate_multiplier": 1.0389,
+    "turns": [
+      {
+        "voice": "mame",
+        "text": "こちら、月見放送局。おやつ中継を始めるのだ！",
+        "fx": [
+          "radio:mix=.76"
+        ],
+        "speed": 1.07,
+        "gap": 0.27,
+        "start_seconds": 0.15,
+        "spoken_seconds": 4.309
+      },
+      {
+        "voice": "tsun",
+        "text": "始める前に開けてよ。廊下に閉め出されたんだけど！",
+        "fx": [
+          "behind-door:cutoff=790,leak=.23,mix=.84"
+        ],
+        "speed": 1.07,
+        "gap": 0.23,
+        "start_seconds": 4.729,
+        "spoken_seconds": 3.595
+      },
+      {
+        "voice": "mame",
+        "text": "こちらマメ、聞こえる？ 合言葉は、みどりのもちなのだ。",
+        "fx": [
+          "walkie:static=.29,mix=.86"
+        ],
+        "speed": 1.1,
+        "gap": 0.2,
+        "start_seconds": 8.553,
+        "spoken_seconds": 4.352
+      },
+      {
+        "voice": "tsun",
+        "text": "合言葉を放送するな！ それに鍵なら、ぼくが持ってる。",
+        "fx": [],
+        "speed": 1.09,
+        "gap": 0.42,
+        "start_seconds": 13.105,
+        "spoken_seconds": 3.968
+      },
+      {
+        "voice": "mame",
+        "text": "待つのだ。ドアの横に、でっかいボタンがあるのだ。",
+        "fx": [],
+        "speed": 1.1,
+        "gap": 0.23,
+        "start_seconds": 17.492,
+        "spoken_seconds": 3.733
+      },
+      {
+        "voice": "tsun",
+        "text": "やめろ！ そのボタンは、館内放送だ！",
+        "fx": [],
+        "speed": 1.06,
+        "gap": 0.33,
+        "start_seconds": 21.456,
+        "spoken_seconds": 3.157
+      },
+      {
+        "voice": "mame",
+        "text": "全館のみなさま、おもちの試食会は、ぼくの机で開催するのだ！",
+        "fx": [
+          "pa-speaker:echo_ms=121,distance=.72,mix=.76"
+        ],
+        "speed": 1.1,
+        "gap": 0.38,
+        "start_seconds": 24.942,
+        "spoken_seconds": 5.056
+      },
+      {
+        "voice": "tsun",
+        "text": "私物を放送するな！ ……って、鍵が滑った！",
+        "fx": [],
+        "speed": 1.06,
+        "gap": 0.22,
+        "start_seconds": 30.378,
+        "spoken_seconds": 3.936
+      },
+      {
+        "voice": "mame",
+        "text": "鍵が転がっていくのだ！ 右、左、そっちなのだ！",
+        "fx": [
+          "auto-pan:hz=.74,depth=.9,mix=.91"
+        ],
+        "speed": 1.1,
+        "gap": 0.23,
+        "start_seconds": 34.534,
+        "spoken_seconds": 4.235
+      },
+      {
+        "voice": "tsun",
+        "text": "拾った！ マイクを返せ。ここからは、ぼくが仕切る。",
+        "fx": [
+          "school-speaker:drive=15,mix=.91"
+        ],
+        "speed": 1.05,
+        "gap": 0.3,
+        "start_seconds": 38.998,
+        "spoken_seconds": 4.149
+      },
+      {
+        "voice": "mame",
+        "text": "携帯で中継してるけど、電波が悪いのだ。",
+        "fx": [
+          "phone-dropouts:hz=2.8,dropout_ms=110"
+        ],
+        "speed": 1.1,
+        "gap": 0.34,
+        "start_seconds": 43.447,
+        "spoken_seconds": 3.477
+      },
+      {
+        "voice": "tsun",
+        "text": "こちらツン。中継は……あれ？ おもちだけは、あるからな！",
+        "fx": [
+          "radio:mix=.55",
+          "vinyl-stop:stop_ms=720,end_speed=.12,mix=.83"
+        ],
+        "speed": 1.11,
+        "gap": 0.58,
+        "start_seconds": 47.264,
+        "spoken_seconds": 4.811
+      },
+      {
+        "voice": "mame",
+        "text": "というわけで、いただきます、なのだ。",
+        "fx": [],
+        "speed": 1.04,
+        "gap": 0.31,
+        "start_seconds": 52.654,
+        "spoken_seconds": 3.04
+      },
+      {
+        "voice": "tsun",
+        "text": "食べながらしゃべるな！ ……でも、うまい。",
+        "fx": [],
+        "speed": 1.04,
+        "gap": 0,
+        "start_seconds": 56.003,
+        "spoken_seconds": 3.147
+      }
+    ],
+    "output": {
+      "seconds": 60.0,
+      "integrated_lufs": -17.98,
+      "true_peak_dbtp": -2.18
+    }
+  },
+  "duet": {
+    "styles": {
+      "mame": {
+        "name": "ノーマル",
+        "id": 3003
+      },
+      "tsun": {
+        "name": "ツンツン",
+        "id": 3007
+      }
+    },
+    "teacher": "波音リツ",
+    "tempo": 96,
+    "instrumental_tracks": 0,
+    "phrases": [
+      {
+        "voice": "mame",
+        "lyric": "つきの よるに",
+        "harmony": false,
+        "start_seconds": 0.2
+      },
+      {
+        "voice": "tsun",
+        "lyric": "まだ ねむく ない",
+        "harmony": false,
+        "start_seconds": 5.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "こえを あわせ",
+        "harmony": false,
+        "start_seconds": 10.2
+      },
+      {
+        "voice": "tsun",
+        "lyric": "おくれるなよ",
+        "harmony": false,
+        "start_seconds": 15.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "ほしの あいず",
+        "harmony": false,
+        "start_seconds": 20.2
+      },
+      {
+        "voice": "tsun",
+        "lyric": "ちゃんと きいた",
+        "harmony": false,
+        "start_seconds": 25.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "ひとつ ふたつ",
+        "harmony": true,
+        "start_seconds": 30.2
+      },
+      {
+        "voice": "tsun",
+        "lyric": "よるが ひらく",
+        "harmony": true,
+        "start_seconds": 35.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "つきまで とどけ",
+        "harmony": true,
+        "start_seconds": 40.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "ふたりの こえ",
+        "harmony": true,
+        "start_seconds": 45.2
+      },
+      {
+        "voice": "tsun",
+        "lyric": "あしたも うたおう",
+        "harmony": true,
+        "start_seconds": 50.2
+      },
+      {
+        "voice": "mame",
+        "lyric": "またね またね",
+        "harmony": true,
+        "start_seconds": 55.2
+      }
+    ],
+    "output": {
+      "seconds": 60.0,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -3.11
+    }
+  }
+}

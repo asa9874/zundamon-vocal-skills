@@ -1,0 +1,26 @@
+{
+  "lyric": "ひとりの こえが みんなの うたに",
+  "tempo": 116,
+  "harmony_start_beat": 4,
+  "chords": [{"beat":0,"tones":[7,11,2]},{"beat":4,"tones":[2,6,9]},{"beat":8,"tones":[4,7,11]},{"beat":12,"tones":[0,4,7]}],
+  "notes": [
+    {"kana":"ひ", "midi":62, "beats":0.5},
+    {"kana":"と", "midi":64, "beats":0.5},
+    {"kana":"り", "midi":67, "beats":0.5},
+    {"kana":"の", "midi":67, "beats":0.5},
+    {"kana":"こ", "midi":69, "beats":0.5},
+    {"kana":"え", "midi":67, "beats":0.5},
+    {"kana":"が", "midi":66, "beats":1},
+    {"kana":"み", "midi":66, "beats":0.5},
+    {"kana":"ん", "midi":66, "beats":0.5},
+    {"kana":"な", "midi":69, "beats":1},
+    {"kana":"の", "midi":66, "beats":1.5},
+    {"kana":"", "midi":null, "beats":0.5},
+    {"kana":"う", "midi":67, "beats":1},
+    {"kana":"た", "midi":71, "beats":1},
+    {"kana":"に", "midi":67, "beats":2},
+    {"kana":"う", "midi":64, "beats":1},
+    {"kana":"た", "midi":67, "beats":1},
+    {"kana":"に", "midi":67, "beats":2}
+  ]
+}
