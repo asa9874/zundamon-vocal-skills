@@ -1,6 +1,6 @@
 # 즌다몽 노래 FX
 
-[원본·효과 비교](../README.ko.md#노래-fx) · [대화 FX](../zundamon-vocal-effects/README.md#일반-대화) · [Codex Skill](SKILL.md)
+[English](README.en.md) · [원본·효과 비교](../README.ko.md#노래-fx) · [대화 FX](../zundamon-vocal-effects/README.md#일반-대화) · [Codex Skill](SKILL.md)
 
 | 구분 | 모드 | 어울리는 상황 | 입력 |
 | --- | --- | --- | --- |

@@ -1,6 +1,6 @@
 # 보컬 믹싱 시작하기
 
-[프로젝트 홈](../README.ko.md) · [믹싱 샘플](../mixing-demos/README.md) · [Codex Skill](SKILL.md)
+[English](README.en.md) · [프로젝트 홈](../README.ko.md) · [믹싱 샘플](../mixing-demos/README.md) · [Codex Skill](SKILL.md)
 
 드라이 보컬을 받아 음량 편차와 치찰음을 다듬고, 멜로디에 맞춰 리버브와 딜레이를 붙인다. 악보가 있으면 음표 길이와 밀도를 참고한다. 반주가 있으면 보컬과 반주를 같은 타임라인에 배치한 비교 음원도 만든다.
 

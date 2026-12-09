@@ -1,6 +1,6 @@
 # 샘플 모음
 
-[프로젝트 홈](../README.ko.md) · [English home](../README.md)
+[English](README.en.md) · [프로젝트 홈](../README.ko.md) · [English home](../README.md)
 
 [노멀·츤츤 1분 음원](#노멀츤츤-1분-음원) · [보컬 믹싱](#보컬-믹싱) · [보컬 FX](#보컬-fx) · [이전 가창 실험](#가창-조교)
 

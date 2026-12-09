@@ -1,6 +1,6 @@
 # 즌다몽 보컬 믹싱 비교
 
-[보컬 믹싱 샘플](../samples/README.md#보컬-믹싱) · [보컬 믹싱 사용 가이드](../zundamon-vocal-mixing/README.md)
+[English](README.en.md) · [보컬 믹싱 샘플](../samples/README.md#보컬-믹싱) · [보컬 믹싱 사용 가이드](../zundamon-vocal-mixing/README.md)
 
 ## 비교 듣기
 

@@ -1,6 +1,6 @@
 # 즌다몽 보컬 FX 테스트
 
-[FX 샘플 모음](../samples/README.md#보컬-fx) · [FX 카탈로그와 사용법](../zundamon-vocal-effects/README.md) · [개별 샘플](#개별-샘플)
+[English](README.en.md) · [FX 샘플 모음](../samples/README.md#보컬-fx) · [FX 카탈로그와 사용법](../zundamon-vocal-effects/README.md) · [개별 샘플](#개별-샘플)
 
 ## 일반 대화
 

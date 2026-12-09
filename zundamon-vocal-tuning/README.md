@@ -1,6 +1,6 @@
 # 이전 가창 실험 재현
 
-[프로젝트 홈](../README.ko.md) · [가창 실험 자료](../samples/README.md#가창-조교)
+[English](README.en.md) · [프로젝트 홈](../README.ko.md) · [가창 실험 자료](../samples/README.md#가창-조교)
 
 이 문서는 이전 가창 실험의 재현 절차를 기록한다. 엔진 연결 코드와 악보 파서는 노래 FX와 노멀·츤츤 음원 합성에서도 사용한다.
 

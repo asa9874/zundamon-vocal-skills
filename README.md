@@ -1,6 +1,6 @@
 # Zundamon Vocal Skills
 
-[한국어](README.ko.md) · [Sample library](samples/README.md) · [MIT License](LICENSE) · [Audio terms and credits](docs/LICENSES.md#english)
+[한국어](README.ko.md) · [Sample library](samples/README.en.md) · [MIT License](LICENSE) · [Audio terms and credits](docs/LICENSES.md#english)
 
 Make Japanese dialogue and singing with local VOICEVOX, mix a dry vocal, and add dialogue or musical effects.
 
@@ -15,7 +15,7 @@ Mame (ノーマル) and Tsun (ツンツン) are two characters played by separat
 | The moon-viewing station's door mishap | [Dialogue MP3](zundamon-duo-demos/dialogue.mp3) | Radio, muffled door, walkie-talkie, PA and other effects follow the action. |
 | To the Moon | [A cappella duet MP3](zundamon-duo-demos/duet-acapella.mp3) | Alternating lines lead to a two-part refrain. |
 
-[Script, song and cue times](zundamon-duo-demos/README.md)
+[Script, song and cue times](zundamon-duo-demos/README.en.md)
 
 ## Voice transformation and effects MP3s
 
@@ -54,21 +54,21 @@ Compare 18 dialogue pairs and 5 singing pairs. Each row uses the same VOICEVOX p
 | Space and rhythm | Phrase-end delay throw | 「よるを こえて、きみに とどけ」 | [Original MP3](vocal-fx-demos/singing/delay-throw/original.mp3) | [Effect MP3](vocal-fx-demos/singing/delay-throw/effect.mp3) | Only the ends of the phrases repeat at dotted-eighth intervals. |
 | Space and rhythm | Vocal plate | 「ゆきの あした、ひかりが さす」 | [Original MP3](vocal-fx-demos/singing/plate/original.mp3) | [Effect MP3](vocal-fx-demos/singing/plate/effect.mp3) | A diffuse stereo tail opens behind the sustained notes. |
 
-[Dialogue recipes and verification](vocal-fx-demos/README.md#일반-대화) · [Singing design and measurements](zundamon-singing-effects/references/research.md)
+[Dialogue recipes and verification](vocal-fx-demos/README.en.md#dialogue) · [Singing design and measurements](zundamon-singing-effects/references/research.md)
 
 ## Guides
 
 | Task | Input | Guide |
 | --- | --- | --- |
-| Vocal mixing | Vocal WAV, optional score and backing | [Get started with vocal mixing](zundamon-vocal-mixing/README.md) · [Dry, Clean and Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
-| Dialogue FX | Dialogue WAV | [Dialogue effects and controls](zundamon-vocal-effects/README.md#일반-대화) · [Dialogue FX skill](zundamon-dialogue-effects/SKILL.md) |
-| Singing FX | Sung WAV, score and chords as needed | [Singing effects and controls](zundamon-singing-effects/README.md) · [Singing FX skill](zundamon-singing-effects/SKILL.md) |
+| Vocal mixing | Vocal WAV, optional score and backing | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Dry, Clean and Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
+| Dialogue FX | Dialogue WAV | [Dialogue effects and controls](zundamon-vocal-effects/README.en.md#dialogue) · [Dialogue FX skill](zundamon-dialogue-effects/SKILL.md) |
+| Singing FX | Sung WAV, score and chords as needed | [Singing effects and controls](zundamon-singing-effects/README.en.md) · [Singing FX skill](zundamon-singing-effects/SKILL.md) |
 
 ## First run
 
 1. Pick a task above and use the setup notes and example command in its guide.
 2. To use the workflow from Codex, open the `SKILL.md` linked from that guide.
-3. Compare the output WAVs or MP3. The [sample library](samples/README.md) links to duo recordings, effects and mix stems.
+3. Compare the output WAVs or MP3. The sample library links to duo recordings, effects and mix stems. [Sample library](samples/README.en.md)
 
 The guides link to their implementation and verification notes.
 
