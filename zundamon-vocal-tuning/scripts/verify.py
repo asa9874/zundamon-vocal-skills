@@ -113,10 +113,73 @@ def verify_catalog(out):
     return report
 
 
+def verify_human_catalog(out):
+    report = {}
+    for source in read_json(ROOT / 'assets' / 'scores.json'):
+        slug = source['id']
+        folder = out / slug
+        data = read_json(folder / 'analysis.json')
+        frame_rate = data['engine']['frame_rate']
+        original = read_json(folder / 'original.query.json')
+        score = read_json(folder / 'engine-score.json')
+        performed = read_json(folder / 'human-engine-score.json')
+        guide = read_json(folder / 'human-guide.query.json')
+        require(compile_score(source, frame_rate) == score, f'{slug}: original score changed')
+        starts_before = starts_after = 0
+        for left, right in zip(score['notes'], performed['notes'], strict=True):
+            require(all(left[key] == right[key] for key in ('id', 'lyric', 'key')),
+                    f'{slug}: timing changed a score event')
+            if left['key'] is None:
+                require(starts_before == starts_after and left['frame_length'] == right['frame_length'],
+                        f'{slug}: a rest moved')
+            require(right['frame_length'] >= 3, f'{slug}: a note became too short')
+            require(abs(starts_after - starts_before) <= round(.044 * frame_rate),
+                    f'{slug}: an onset exceeded its timing bound')
+            starts_before += left['frame_length']
+            starts_after += right['frame_length']
+        require(starts_before == starts_after, f'{slug}: overall duration changed')
+        original_order, performed_order = [
+            [(part['phoneme'], part.get('note_id')) for part in query['phonemes']]
+            for query in (original, guide)
+        ]
+        require(original_order == performed_order, f'{slug}: syllable changed')
+        protected = np.ones(len(guide['f0']), dtype=bool)
+        for part, start, end in phoneme_spans(guide):
+            if part['phoneme'] in VOWELS:
+                protected[start:end] = False
+        root_rate, dry = read_wav((folder / 'original.wav').read_bytes())
+        require(root_rate == data['sample_rate'], f'{slug}: sample rate differs')
+        base_report = waveform_metrics(dry, root_rate, original, score, frame_rate)
+        pairings = ([(name, f'Human {name}') for name in PROFILES] if slug == 'shared'
+                    else [('Tuned', 'Human')])
+        report[slug] = {}
+        for standard_name, human_name in pairings:
+            variant = data['versions'][human_name]
+            metrics, _ = verify_file(folder, guide, variant, performed,
+                                     (frame_rate, root_rate), base_report, protected)
+            require(abs(metrics['matched_rms_delta_db']) <= .10, f'{slug}: rms matching drift')
+            require(metrics['max_query_change_cents'] <= 105.01, f'{slug}: outside human pitch bound')
+            standard = data['versions'][standard_name]['edits']['pitch_rms_cents']
+            edits = variant['edits']
+            require(edits['pitch_rms_cents'] > standard and edits['timing_movements'],
+                    f'{slug}: fixture is missing a stronger pitch or timing edit')
+            report[slug][human_name] = {**metrics, 'standard_pitch_rms_cents': round(standard, 3),
+                                        'human_pitch_rms_cents': round(edits['pitch_rms_cents'], 3),
+                                        'moved_boundaries': len(edits['timing_movements']),
+                                        'late_vibrato_notes': edits['late_vibrato_notes']}
+    return report
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('samples', type=Path)
+    parser.add_argument('--humanize', action='store_true', help='Verify the Human comparison catalog')
     args = parser.parse_args()
+    if args.humanize:
+        report = verify_human_catalog(args.samples)
+        write_json(args.samples / 'verification.json', report)
+        print(f'Verified {sum(len(profiles) for profiles in report.values())} Human performances')
+        return
     report = verify_catalog(args.samples)
     write_json(args.samples / 'verification.json', report)
     print(f'Verified {len(report) - 2} mood pairs, {len(PROFILES)} shared-score variations and both compilations')

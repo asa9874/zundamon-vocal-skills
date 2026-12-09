@@ -21,3 +21,5 @@ Choose by delivery and articulation. A slow track can need decisive accents, and
 | Vocaloid | Tighter center on sustained vowels and intentional late modulation. |
 
 The renderer uses the note's phrase position, local interval, beat alignment, relative peak, duration and linked vowel. `--strength 0` bypasses the edit. Try `0.65` for a restrained delivery. The source score keeps its timing at the engine's frame resolution.
+
+With `--humanize`, the renderer chooses a focal note and draws a stronger dynamic arc around it. It adds a pitch connection from the previous note, advances or delays eligible interior note boundaries by up to about 44 ms, and adds gradual late vibrato to eligible vowels on the focus and cadence notes. Short notes limit the available timing shift. Score keys, kana and rest positions are kept. If any note requests preservation, the existing timing is used for the whole score, and the chosen note also keeps its original vowel contours. Compare the Human take with the level-matched standard take before choosing it for a production.

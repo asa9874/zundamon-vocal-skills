@@ -83,6 +83,79 @@ def phrases(score, rate):
     return groups
 
 
+def phrase_focus(phrase, rate):
+    """Choose one stressed note by register, sustain and position in the line."""
+    return max(range(len(phrase)), key=lambda i: (
+        phrase[i][0]['key'] + 4 * min(.65, phrase[i][0]['frame_length'] / rate)
+        + .8 * i / max(1, len(phrase) - 1)
+    ))
+
+
+def human_timing(score, document, rate, strength):
+    """Move internal boundaries while preserving phrase and rest positions."""
+    if not strength or any(note.get('preserve') for note in document['notes']):
+        return score, []
+    performed = {note['id']: dict(note) for note in score['notes']}
+    movements = []
+    for phrase in phrases(score, rate):
+        focus = phrase_focus(phrase, rate)
+        for i in range(1, len(phrase)):
+            before, after = phrase[i - 1][0], phrase[i][0]
+            rise = after['key'] - before['key']
+            if i == len(phrase) - 1 and after['frame_length'] / rate >= .42:
+                seconds = -.042  # open the cadence vowel slightly early
+            elif i - 1 == focus:
+                seconds = .046
+            elif i == focus and rise >= 2:
+                seconds = .024
+            else:
+                seconds = -.023 if rise >= 1 else .014
+            short = min(before['frame_length'], after['frame_length'])
+            bound = min(round(.044 * rate), int(short * .13))
+            frames = int(np.clip(round(seconds * strength * rate), -bound, bound))
+            if not frames:
+                continue
+            performed[before['id']]['frame_length'] += frames
+            performed[after['id']]['frame_length'] -= frames
+            movements.append({'before_note': after['id'], 'frames': frames,
+                              'milliseconds': round(1000 * frames / rate, 2)})
+    return {**score, 'notes': list(performed.values())}, movements
+
+
+def expressive_vowel(x, time, leap, index, focus, last, length, vowel, profile):
+    """Shape a connected vowel, a phrase crest and a late voiced release."""
+    first = index == 0
+    accent = index == focus
+    distance = index - focus
+    centered = (length - 1) / max(1, length)
+    entry = .11 if time[-1] > .4 else .18
+    turn = -52 if first else float(np.clip(-leap * 25, -95, 80))
+    pitch = turn * lobe(x, entry, .11 if accent else .13)
+    if accent:
+        pitch += (21 if leap >= 0 else -14) * lobe(x, .31, .16)
+    if last:
+        pitch -= 55 * smoothstep((x - .68) / .26)
+
+    # Follow one breath arc through the line. Hold back the intervening short notes.
+    emphasis = 3.6 if accent else -1.8 + 1.7 * np.exp(-abs(distance) * .7)
+    crest = .46 if accent else .35
+    volume = emphasis * lobe(x, crest, .31)
+    if first and not accent:
+        volume -= 1.1 * lobe(x, .18, .19)
+    if last:
+        volume -= (3.6 + centered) * smoothstep((x - .56) / .37)
+
+    vibrato_used = (last or accent) and time[-1] >= .49
+    if vibrato_used:
+        start = max(.26, time[-1] * (.50 if last else .56))
+        phase_time = np.maximum(time - start, 0)
+        depth = (28 + .30 * profile.vibrato) * (.83 if vowel in {'i', 'u'} else 1)
+        envelope = smoothstep(phase_time / .16) * (1 - smoothstep((x - .93) / .07))
+        phase = 2 * np.pi * ((profile.hz - .22) * phase_time + .37 * phase_time ** 2)
+        pitch += depth * envelope * np.sin(phase)
+    return pitch, volume, vibrato_used
+
+
 def gestures(kind, features, x):
     """Choose gesture placement and shape according to musical role."""
     first, last, leap, peak, on_beat, ordinal, progress = features
@@ -111,7 +184,7 @@ def gestures(kind, features, x):
     return (.73 if picked else .3) * lobe(x, .26, .16), (.8 if peak else .4) * np.sin(np.pi * x)
 
 
-def tune(score, document, query, rate, name, strength, *, pilot=False):
+def tune(score, document, query, rate, name, strength, *, pilot=False, human=False):
     profile = PROFILES[name]
     f0 = np.asarray(query['f0'], dtype=float)
     volume = np.asarray(query['volume'], dtype=float)
@@ -128,8 +201,13 @@ def tune(score, document, query, rate, name, strength, *, pilot=False):
     eligible = np.zeros_like(f0)
     center_notes = []
     edited_notes = []
+    vibrato_notes = set()
+    focus_notes = []
     for phrase in phrases(score, rate):
         peak_key = max(n['key'] for n, _ in phrase)
+        focus = phrase_focus(phrase, rate) if human else None
+        if human:
+            focus_notes.append(phrase[focus][0]['id'])
         for index, (note, onset) in enumerate(phrase):
             mapping = document['notes'][int(note['id'])]
             if mapping.get('preserve', False):
@@ -164,6 +242,12 @@ def tune(score, document, query, rate, name, strength, *, pilot=False):
                 release = smoothstep((x - .63) / .24)
                 if last:
                     cents += profile.tail * release
+                if human:
+                    pitch, power, vibrato_used = expressive_vowel(x, time, leap, index, focus, last,
+                                                                  len(phrase), phoneme, profile)
+                    cents = .62 * cents + pitch
+                    if vibrato_used and strength:
+                        vibrato_notes.add(note['id'])
                 if not pilot:
                     # Keep the note body near its guide while allowing entry and exit gestures.
                     body_bias = float(np.median(cents[body]))
@@ -174,13 +258,15 @@ def tune(score, document, query, rate, name, strength, *, pilot=False):
                 if profile.articulation == 'lock':
                     residual = 1200 * np.log2(np.maximum(base, 1e-9) / target) - error
                     cents -= .18 * np.clip(residual, -30, 30) * lobe(x, .53, .21)
-                if pilot or (time[-1] >= .42 and (last or peak or profile.articulation == 'float')):
+                if pilot or (not human and time[-1] >= .42 and (last or peak or profile.articulation == 'float')):
                     start_vib = .07 if pilot else max(.20, time[-1] * (.46 if last else .55))
                     vib = smoothstep((time - start_vib) / .12) * (1 - smoothstep((x - .87) / .13))
                     cents += profile.vibrato * vib * np.sin(2 * np.pi * profile.hz * (time - start_vib))
                 db = profile.swell * energy - (profile.fade if last else profile.fade * .24) * release
                 if profile.articulation in {'bloom', 'legato', 'float', 'lift'}:
                     db += .65 * features[-1] * np.sin(np.pi * x)
+                if human:
+                    db = .70 * db + power
                 # Protect narrow and unvoiced intervals. A shorter edge keeps fast attacks usable.
                 edge = .012 if pilot else min(.035, time[-1] * .25)
                 mask = smoothstep(time / edge) * smoothstep((time[-1] - time) / edge)
@@ -192,8 +278,9 @@ def tune(score, document, query, rate, name, strength, *, pilot=False):
                     mask *= smoothstep((voice_energy / reference_energy - .18) / .22)
                 sensitive = .80 if phoneme in {'i', 'u'} and not pilot else 1.0
                 amount = strength * sensitive * (1.75 if pilot else 1.0)
-                pitch_change[start:stop] = mask * np.clip(amount * cents, -115 if pilot else -65, 115 if pilot else 65)
-                gain_db[start:stop] = mask * np.clip(amount * db, -7 if pilot else -4.5, 7 if pilot else 4.5)
+                pitch_limit, gain_limit = (105, 7) if human else ((115, 7) if pilot else (65, 4.5))
+                pitch_change[start:stop] = mask * np.clip(amount * cents, -pitch_limit, pitch_limit)
+                gain_db[start:stop] = mask * np.clip(amount * db, -gain_limit, gain_limit)
                 eligible[start:stop] = mask * min(1, abs(strength))
                 note_changed |= bool(np.any(mask > 0) and strength > 0)
             if note_changed:
@@ -202,6 +289,8 @@ def tune(score, document, query, rate, name, strength, *, pilot=False):
                'articulation': profile.articulation, 'strength': strength,
                'max_cents': float(np.max(np.abs(pitch_change))),
                'max_envelope_db': float(np.max(np.abs(gain_db)))}
+    if human:
+        changes.update({'phrase_focus_notes': focus_notes, 'late_vibrato_notes': sorted(vibrato_notes, key=int)})
     return f0 * np.exp2(pitch_change / 1200), gain_db, eligible, changes
 
 

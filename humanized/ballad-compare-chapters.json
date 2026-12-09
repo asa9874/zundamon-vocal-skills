@@ -1,0 +1,17 @@
+[
+  {
+    "seconds": 0.0,
+    "sample": "09-ballad",
+    "version": "original"
+  },
+  {
+    "seconds": 7.347,
+    "sample": "09-ballad",
+    "version": "tuned"
+  },
+  {
+    "seconds": 14.695,
+    "sample": "09-ballad",
+    "version": "human"
+  }
+]

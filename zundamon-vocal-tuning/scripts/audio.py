@@ -64,8 +64,9 @@ def active_samples(samples, rate, query, frame_rate):
     return np.concatenate(groups)
 
 
-def match_levels(recordings, rate, query, frame_rate):
-    rms_values = [rms(active_samples(samples, rate, query, frame_rate)) for samples in recordings]
+def match_levels(recordings, rate, queries, frame_rate):
+    rms_values = [rms(active_samples(samples, rate, query, frame_rate))
+                  for samples, query in zip(recordings, queries, strict=True)]
     if min(rms_values) < 0.0001:
         raise ValueError('VOICEVOX returned a silent or almost silent recording')
     # Match to the original where all versions have headroom. Never amplify the raw original.

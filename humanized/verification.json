@@ -1,0 +1,594 @@
+{
+  "01-natural": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -6.855,
+      "median_abs_center_cents": 11.71,
+      "median_center_spread_cents": 18.57,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 5.49,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 83.04,
+      "standard_pitch_rms_cents": 4.527,
+      "human_pitch_rms_cents": 21.253,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "4",
+        "11"
+      ]
+    }
+  },
+  "02-kawaii": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.824,
+      "median_abs_center_cents": 7.62,
+      "median_center_spread_cents": 23.66,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 1.23,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 80.07,
+      "standard_pitch_rms_cents": 9.506,
+      "human_pitch_rms_cents": 20.716,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "12"
+      ]
+    }
+  },
+  "03-lazy": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -8.3,
+      "median_abs_center_cents": 7.98,
+      "median_center_spread_cents": 15.38,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 3.06,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 84.9,
+      "standard_pitch_rms_cents": 10.674,
+      "human_pitch_rms_cents": 21.529,
+      "moved_boundaries": 11,
+      "late_vibrato_notes": [
+        "0",
+        "6",
+        "13"
+      ]
+    }
+  },
+  "04-cozy": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.039,
+      "median_abs_center_cents": 5.71,
+      "median_center_spread_cents": 18.67,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 1.87,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 64.97,
+      "standard_pitch_rms_cents": 7.917,
+      "human_pitch_rms_cents": 20.487,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "4",
+        "12"
+      ]
+    }
+  },
+  "05-happy": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.453,
+      "median_abs_center_cents": 12.13,
+      "median_center_spread_cents": 27.27,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 3.7,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 67.16,
+      "standard_pitch_rms_cents": 7.728,
+      "human_pitch_rms_cents": 20.729,
+      "moved_boundaries": 11,
+      "late_vibrato_notes": [
+        "6",
+        "11",
+        "13"
+      ]
+    }
+  },
+  "06-energetic": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.098,
+      "median_abs_center_cents": 10.16,
+      "median_center_spread_cents": 20.04,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 0.72,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 87.13,
+      "standard_pitch_rms_cents": 9.104,
+      "human_pitch_rms_cents": 22.159,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "12"
+      ]
+    }
+  },
+  "07-emotional": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.345,
+      "median_abs_center_cents": 8.2,
+      "median_center_spread_cents": 20.77,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 4.6,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 11.828,
+      "human_pitch_rms_cents": 24.3,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "12"
+      ]
+    }
+  },
+  "08-sad": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.61,
+      "median_abs_center_cents": 11.48,
+      "median_center_spread_cents": 20.19,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.78,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 11.935,
+      "human_pitch_rms_cents": 23.664,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "12"
+      ]
+    }
+  },
+  "09-ballad": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -2.305,
+      "median_abs_center_cents": 8.46,
+      "median_center_spread_cents": 27.75,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 7.37,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 97.07,
+      "standard_pitch_rms_cents": 13.176,
+      "human_pitch_rms_cents": 23.201,
+      "moved_boundaries": 11,
+      "late_vibrato_notes": [
+        "5",
+        "13"
+      ]
+    }
+  },
+  "10-dreamy": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.076,
+      "median_abs_center_cents": 7.27,
+      "median_center_spread_cents": 34.35,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 4.4,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 92.07,
+      "standard_pitch_rms_cents": 9.313,
+      "human_pitch_rms_cents": 27.665,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "12"
+      ]
+    }
+  },
+  "11-dramatic": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -3.413,
+      "median_abs_center_cents": 8.93,
+      "median_center_spread_cents": 30.13,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 3.41,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 18.646,
+      "human_pitch_rms_cents": 35.625,
+      "moved_boundaries": 10,
+      "late_vibrato_notes": [
+        "5",
+        "11",
+        "12"
+      ]
+    }
+  },
+  "12-playful": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -3.687,
+      "median_abs_center_cents": 9.38,
+      "median_center_spread_cents": 26.02,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 3.84,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 15.251,
+      "human_pitch_rms_cents": 36.338,
+      "moved_boundaries": 11,
+      "late_vibrato_notes": [
+        "6",
+        "13"
+      ]
+    }
+  },
+  "13-anime-pop": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -6.125,
+      "median_abs_center_cents": 10.78,
+      "median_center_spread_cents": 15.81,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.79,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 97.16,
+      "standard_pitch_rms_cents": 11.137,
+      "human_pitch_rms_cents": 22.727,
+      "moved_boundaries": 11,
+      "late_vibrato_notes": [
+        "5",
+        "11",
+        "13"
+      ]
+    }
+  },
+  "14-denpa": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -3.775,
+      "median_abs_center_cents": 13.71,
+      "median_center_spread_cents": 24.36,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 4.11,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 86.84,
+      "standard_pitch_rms_cents": 11.687,
+      "human_pitch_rms_cents": 24.528,
+      "moved_boundaries": 13,
+      "late_vibrato_notes": [
+        "6",
+        "15"
+      ]
+    }
+  },
+  "15-vocaloid": {
+    "Human": {
+      "duration": 6.99733,
+      "peak_dbfs": -6.845,
+      "median_abs_center_cents": 4.06,
+      "median_center_spread_cents": 12.43,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 3.05,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 80.96,
+      "standard_pitch_rms_cents": 7.702,
+      "human_pitch_rms_cents": 22.296,
+      "moved_boundaries": 12,
+      "late_vibrato_notes": [
+        "5",
+        "14"
+      ]
+    }
+  },
+  "shared": {
+    "Human Natural": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.256,
+      "median_abs_center_cents": 7.07,
+      "median_center_spread_cents": 22.1,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.9,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 5.585,
+      "human_pitch_rms_cents": 28.89,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Kawaii": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.296,
+      "median_abs_center_cents": 10.26,
+      "median_center_spread_cents": 18.27,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.56,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 94.42,
+      "standard_pitch_rms_cents": 10.43,
+      "human_pitch_rms_cents": 26.463,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Lazy": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.523,
+      "median_abs_center_cents": 9.84,
+      "median_center_spread_cents": 36.82,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 4.25,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 13.007,
+      "human_pitch_rms_cents": 32.515,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Cozy": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.657,
+      "median_abs_center_cents": 9.59,
+      "median_center_spread_cents": 39.41,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.76,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 9.668,
+      "human_pitch_rms_cents": 31.318,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Happy": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.456,
+      "median_abs_center_cents": 9.56,
+      "median_center_spread_cents": 19.08,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 1.87,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 94.61,
+      "standard_pitch_rms_cents": 6.779,
+      "human_pitch_rms_cents": 26.613,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Energetic": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.154,
+      "median_abs_center_cents": 9.93,
+      "median_center_spread_cents": 19.48,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.82,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 93.79,
+      "standard_pitch_rms_cents": 9.783,
+      "human_pitch_rms_cents": 26.713,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Emotional": {
+      "duration": 6.99733,
+      "peak_dbfs": -6.112,
+      "median_abs_center_cents": 7.16,
+      "median_center_spread_cents": 36.4,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.39,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 15.281,
+      "human_pitch_rms_cents": 33.19,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Sad": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.431,
+      "median_abs_center_cents": 7.82,
+      "median_center_spread_cents": 28.33,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.5,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 11.276,
+      "human_pitch_rms_cents": 31.68,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Ballad": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.685,
+      "median_abs_center_cents": 9.78,
+      "median_center_spread_cents": 42.53,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.16,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 15.849,
+      "human_pitch_rms_cents": 33.226,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Dreamy": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.674,
+      "median_abs_center_cents": 9.79,
+      "median_center_spread_cents": 40.11,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 1.25,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 9.965,
+      "human_pitch_rms_cents": 31.167,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Dramatic": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.772,
+      "median_abs_center_cents": 9.44,
+      "median_center_spread_cents": 37.26,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.13,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 16.759,
+      "human_pitch_rms_cents": 33.468,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Playful": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.924,
+      "median_abs_center_cents": 9.53,
+      "median_center_spread_cents": 36.65,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.85,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 15.993,
+      "human_pitch_rms_cents": 32.903,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Anime Pop": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.89,
+      "median_abs_center_cents": 10.96,
+      "median_center_spread_cents": 41.36,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 1.8,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 105.0,
+      "standard_pitch_rms_cents": 12.012,
+      "human_pitch_rms_cents": 31.079,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Denpa": {
+      "duration": 6.99733,
+      "peak_dbfs": -4.365,
+      "median_abs_center_cents": 8.79,
+      "median_center_spread_cents": 18.5,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.47,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 92.49,
+      "standard_pitch_rms_cents": 12.778,
+      "human_pitch_rms_cents": 25.186,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    },
+    "Human Vocaloid": {
+      "duration": 6.99733,
+      "peak_dbfs": -5.007,
+      "median_abs_center_cents": 7.45,
+      "median_center_spread_cents": 33.87,
+      "mostly_untracked_vowels": 0,
+      "quiet_vowel_windows": 0,
+      "median_absolute_centroid_shift_percent": 2.64,
+      "matched_rms_delta_db": 0.0,
+      "max_query_change_cents": 101.95,
+      "standard_pitch_rms_cents": 8.773,
+      "human_pitch_rms_cents": 27.456,
+      "moved_boundaries": 9,
+      "late_vibrato_notes": [
+        "5",
+        "10",
+        "11"
+      ]
+    }
+  }
+}

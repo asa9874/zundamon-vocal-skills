@@ -1,0 +1,16 @@
+{
+  "version": "0.26.2",
+  "style": {
+    "name": "ノーマル",
+    "id": 3003,
+    "type": "frame_decode"
+  },
+  "teacher": {
+    "name": "ノーマル",
+    "id": 6000,
+    "type": "sing"
+  },
+  "teacher_character": "波音リツ",
+  "frame_rate": 93.75,
+  "can_predict_volume": true
+}

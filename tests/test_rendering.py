@@ -9,7 +9,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'zundamon-vocal-tuning' / 'scripts'))
 
 from score import compile_score, midi_bytes
-from tuning import hz, tune, tuned_query
+from tuning import human_timing, hz, tune, tuned_query
 
 
 class SingingContract(unittest.TestCase):
@@ -47,6 +47,28 @@ class SingingContract(unittest.TestCase):
     def test_zero_strength_uses_entire_guide(self):
         f0, db, mask, _ = tune(self.score, self.source, self.base, self.rate, 'Denpa', 0)
         self.assertEqual(tuned_query(self.base, f0, db, mask), self.base)
+
+    def test_human_timing_moves_boundary_without_moving_rests_or_reading(self):
+        doc = copy.deepcopy(self.source)
+        del doc['notes'][1]['preserve']
+        performed, moves = human_timing(self.score, doc, self.rate, 1)
+        self.assertEqual(len(moves), 1)
+        self.assertLessEqual(abs(moves[0]['milliseconds']), 44)
+        self.assertEqual(performed['notes'][0], self.score['notes'][0])
+        self.assertEqual(performed['notes'][-1], self.score['notes'][-1])
+        self.assertEqual(sum(n['frame_length'] for n in performed['notes']),
+                         sum(n['frame_length'] for n in self.score['notes']))
+        self.assertEqual([n['lyric'] for n in performed['notes']], ['', 'きゃ', 'あ', ''])
+
+    def test_humanize_respects_protected_note_and_closes_vibrato(self):
+        self.assertEqual(human_timing(self.score, self.source, self.rate, 1), (self.score, []))
+        source = copy.deepcopy(self.source)
+        del source['notes'][1]['preserve']
+        f0, db, mask, edits = tune(self.score, source, self.base, self.rate, 'Natural', 1, human=True)
+        modified = tuned_query(self.base, f0, db, mask)
+        self.assertEqual(edits['late_vibrato_notes'], ['1'])
+        self.assertEqual(modified['f0'][123:], self.base['f0'][123:])
+        self.assertEqual(modified['volume'][:31], self.base['volume'][:31])
 
     def test_catalog_is_valid_with_engine_frame_rate(self):
         path = Path(__file__).resolve().parents[1] / 'zundamon-vocal-tuning' / 'assets' / 'scores.json'

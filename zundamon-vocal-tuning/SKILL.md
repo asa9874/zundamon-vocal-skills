@@ -17,4 +17,6 @@ Use the installed VOICEVOX Engine on loopback. Zundamon is the output voice. The
 
    If the editor is closed, pass the installed engine path as `--engine-exe` and supply a free loopback port with `--engine`. The renderer stops the process it starts.
 
+   For a request for stronger, singer-like phrasing, add `--humanize`. It renders a third take with more connected vowel entries, one focal note per phrase, late vibrato, and small shifts of internal note boundaries. The source score, lyrics, total duration and rest positions remain available in the original timeline. Use a separate output folder for comparisons.
+
 4. Inspect `analysis.json` and compare the audio at matched level. Read [Verification and interpretation](references/verification.md) when deciding whether an edit helped or checking an outlying note. Deliver the chosen dry WAV, requested format, source score and recorded changes. Credit `VOICEVOX:ずんだもん` when sharing rendered vocals.

@@ -20,10 +20,13 @@ class Engine:
         self.base_url = base_url.rstrip('/')
         self.opener = build_opener(ProxyHandler({}))
 
-    def request(self, endpoint, payload=None, *, style=None, timeout=120):
+    def request(self, endpoint, payload=None, *, style=None, params=None, timeout=120):
         url = self.base_url + '/' + endpoint
+        query = dict(params or {})
         if style is not None:
-            url += '?' + urlencode({'speaker': style})
+            query['speaker'] = style
+        if query:
+            url += '?' + urlencode(query)
         body = None if payload is None else json.dumps(payload, allow_nan=False).encode()
         request = Request(url, data=body, headers={'Content-Type': 'application/json'})
         try:
@@ -31,7 +34,7 @@ class Engine:
                 data = response.read()
         except HTTPError as error:
             raise ValueError(f'{endpoint}: HTTP {error.code}: {error.read().decode()}') from error
-        return data if endpoint == 'frame_synthesis' else json.loads(data)
+        return data if endpoint in {'frame_synthesis', 'synthesis'} else json.loads(data)
 
     def inspect(self, decoder_style=None, teacher_style=None):
         manifest = self.request('engine_manifest')

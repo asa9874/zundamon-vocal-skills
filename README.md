@@ -8,6 +8,8 @@ A Codex Agent Skill for tuning dry Japanese singing with the installed VOICEVOX 
 
 ## Listen
 
+- **Stronger human phrasing** · Hear Original, Tuned and Human in sequence. [Natural](humanized/natural-compare.mp3) · [Ballad](humanized/ballad-compare.mp3) · [Full comparison](humanized/README.md)
+
 - **15 mood pairs** · [MP3 compilation](samples/before-after.mp3) · [WAV](samples/before-after.wav) · [Chapter times](samples/before-after-chapters.json)
 - **Shared score** · [MP3 compilation](samples/shared-comparison.mp3) · [WAV](samples/shared-comparison.wav) · [Chapter times](samples/shared-comparison-chapters.json) · [Shared Original](samples/shared/original.mp3)
 

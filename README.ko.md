@@ -8,6 +8,10 @@
 
 ## 음원
 
+- **제작 사례 기반 조교** · 음절별 피치와 실제 낭독 자음을 적용한 두 구절. [비교와 조사 기록](producer-study/README.md)
+
+- **강한 조교 비교** · 같은 악보를 기본 → 기존 조교 → 새 조교 순서로 청취. [Natural](humanized/natural-compare.mp3) · [Ballad](humanized/ballad-compare.mp3) · [전체 목록](humanized/README.md)
+
 - **15가지 분위기 조교 전후 모음** · [MP3](samples/before-after.mp3) · [WAV](samples/before-after.wav) · [구간표](samples/before-after-chapters.json)
 - **공통 가사·멜로디 비교 모음** · [MP3](samples/shared-comparison.mp3) · [WAV](samples/shared-comparison.wav) · [구간표](samples/shared-comparison-chapters.json) · [공통 Original](samples/shared/original.mp3)
 
