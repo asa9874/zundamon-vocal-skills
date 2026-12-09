@@ -1,0 +1,34 @@
+[
+  {
+    "seconds": 0.0,
+    "name": "dry"
+  },
+  {
+    "seconds": 2.89,
+    "name": "cartoon-wobble"
+  },
+  {
+    "seconds": 5.78,
+    "name": "tape"
+  },
+  {
+    "seconds": 8.67,
+    "name": "broken-signal"
+  },
+  {
+    "seconds": 11.56,
+    "name": "vinyl-stop"
+  },
+  {
+    "seconds": 14.5136,
+    "name": "freeze"
+  },
+  {
+    "seconds": 18.6036,
+    "name": "reverse-voice"
+  },
+  {
+    "seconds": 21.4936,
+    "name": "ghost"
+  }
+]

@@ -8,6 +8,8 @@
 
 ## 음원
 
+- **즌다몽 보컬 FX 29종** · [효과별 느낌과 활용표](zundamon-vocal-effects/README.md) · [영상용 대사](vocal-fx-demos/video-preview.mp3) · [재미용 가창](vocal-fx-demos/fun-preview.mp3)
+
 - **제작 사례 기반 조교** · 음절별 피치와 실제 낭독 자음을 적용한 두 구절. [비교와 조사 기록](producer-study/README.md)
 
 - **강한 조교 비교** · 같은 악보를 기본 → 기존 조교 → 새 조교 순서로 청취. [Natural](humanized/natural-compare.mp3) · [Ballad](humanized/ballad-compare.mp3) · [전체 목록](humanized/README.md)

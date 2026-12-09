@@ -1,0 +1,357 @@
+{
+  "credit": "VOICEVOX:ずんだもん",
+  "source": "studio.wav",
+  "bpm": 107.14,
+  "bpm_source": "score",
+  "level_lufs": -19,
+  "versions": {
+    "dry": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -5.91,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -180.0
+    },
+    "radio": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -14.18,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "radio"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 1.67
+    },
+    "bitcrush": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.56,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "bitcrush"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -0.84
+    },
+    "giant": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -6.87,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "giant"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.33
+    },
+    "chipmunk": {
+      "integrated_lufs": -19.01,
+      "true_peak_dbtp": -7.15,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "chipmunk"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.38
+    },
+    "formant": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -7.19,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "formant"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.23
+    },
+    "octaves": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.8,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "octaves"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -0.77
+    },
+    "chorus": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -5.37,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "chorus"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -0.19
+    },
+    "vocoder": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -3.41,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "vocoder"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.68
+    },
+    "ring": {
+      "integrated_lufs": -19.09,
+      "true_peak_dbtp": -1.73,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "ring"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.37
+    },
+    "ping-pong": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.68,
+      "duration": 8.6774,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "ping-pong"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -0.84
+    },
+    "hall": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -6.99,
+      "duration": 10.2093,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "hall"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.08
+    },
+    "reverse": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -6.34,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "reverse"
+      ],
+      "region_seconds": [
+        3.43,
+        4.1
+      ],
+      "difference_rms_relative_to_dry_db": -5.87
+    },
+    "stutter": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.47,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "stutter"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -0.54
+    },
+    "walkie": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -12.39,
+      "duration": 7.1873,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "walkie"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 1.72
+    },
+    "pa-speaker": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -8.69,
+      "duration": 7.6983,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "pa-speaker"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.24
+    },
+    "behind-door": {
+      "integrated_lufs": -19.01,
+      "true_peak_dbtp": -7.25,
+      "duration": 7.0363,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "behind-door"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 4.59
+    },
+    "underwater": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -7.3,
+      "duration": 7.0843,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "underwater"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.62
+    },
+    "helmet": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.49,
+      "duration": 7.0673,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "helmet"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -3.58
+    },
+    "whisper": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -4.99,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "whisper"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.56
+    },
+    "ghost": {
+      "integrated_lufs": -19.01,
+      "true_peak_dbtp": -7.64,
+      "duration": 8.7523,
+      "original_offset_seconds": 1.7549791666666668,
+      "recipe": [
+        "ghost"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.3
+    },
+    "announcer": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -17.58,
+      "duration": 7.0593,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "announcer"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.02
+    },
+    "censor": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -5.89,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "censor"
+      ],
+      "region_seconds": [
+        0.61,
+        1.04
+      ],
+      "difference_rms_relative_to_dry_db": -9.61
+    },
+    "tape": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -14.76,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "tape"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.94
+    },
+    "broken-signal": {
+      "integrated_lufs": -19.01,
+      "true_peak_dbtp": -4.39,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "broken-signal"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -2.95
+    },
+    "cartoon-wobble": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -5.91,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "cartoon-wobble"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.06
+    },
+    "auto-pan": {
+      "integrated_lufs": -19.07,
+      "true_peak_dbtp": -2.99,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "auto-pan"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -4.7
+    },
+    "vinyl-stop": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -5.86,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "vinyl-stop"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -7.13
+    },
+    "freeze": {
+      "integrated_lufs": -18.99,
+      "true_peak_dbtp": -4.95,
+      "duration": 8.04,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "freeze"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": -12.78
+    },
+    "reverse-voice": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -5.83,
+      "duration": 6.9973,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "reverse-voice"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 3.07
+    },
+    "radio-echo": {
+      "integrated_lufs": -19.0,
+      "true_peak_dbtp": -9.57,
+      "duration": 8.6774,
+      "original_offset_seconds": 0.0,
+      "recipe": [
+        "radio",
+        "bitcrush:bits=6,mix=.46",
+        "ping-pong:mix=.57"
+      ],
+      "region_seconds": null,
+      "difference_rms_relative_to_dry_db": 2.94
+    }
+  },
+  "video_preview_source": "scene-voice.wav"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "seconds": 0.0,
+    "name": "dry"
+  },
+  {
+    "seconds": 3.9853,
+    "name": "walkie"
+  },
+  {
+    "seconds": 8.1607,
+    "name": "pa-speaker"
+  },
+  {
+    "seconds": 12.847,
+    "name": "behind-door"
+  },
+  {
+    "seconds": 16.8713,
+    "name": "underwater"
+  },
+  {
+    "seconds": 20.9436,
+    "name": "helmet"
+  },
+  {
+    "seconds": 24.999,
+    "name": "whisper"
+  },
+  {
+    "seconds": 28.9843,
+    "name": "announcer"
+  },
+  {
+    "seconds": 33.0316,
+    "name": "censor"
+  }
+]

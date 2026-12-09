@@ -8,6 +8,8 @@ A Codex Agent Skill for tuning dry Japanese singing with the installed VOICEVOX 
 
 ## Listen
 
+- **29 Zundamon vocal effects** · [Effect catalog and use cases](zundamon-vocal-effects/README.md) · [Dialogue effects](vocal-fx-demos/video-preview.mp3) · [Playful singing effects](vocal-fx-demos/fun-preview.mp3)
+
 - **Stronger human phrasing** · Hear Original, Tuned and Human in sequence. [Natural](humanized/natural-compare.mp3) · [Ballad](humanized/ballad-compare.mp3) · [Full comparison](humanized/README.md)
 
 - **15 mood pairs** · [MP3 compilation](samples/before-after.mp3) · [WAV](samples/before-after.wav) · [Chapter times](samples/before-after-chapters.json)

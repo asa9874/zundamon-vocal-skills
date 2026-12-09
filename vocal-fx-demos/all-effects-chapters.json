@@ -1,0 +1,126 @@
+[
+  {
+    "seconds": 0.0,
+    "name": "dry"
+  },
+  {
+    "seconds": 7.3773,
+    "name": "radio"
+  },
+  {
+    "seconds": 14.7547,
+    "name": "bitcrush"
+  },
+  {
+    "seconds": 22.132,
+    "name": "giant"
+  },
+  {
+    "seconds": 29.5093,
+    "name": "chipmunk"
+  },
+  {
+    "seconds": 36.8867,
+    "name": "formant"
+  },
+  {
+    "seconds": 44.264,
+    "name": "octaves"
+  },
+  {
+    "seconds": 51.6413,
+    "name": "chorus"
+  },
+  {
+    "seconds": 59.0187,
+    "name": "vocoder"
+  },
+  {
+    "seconds": 66.396,
+    "name": "ring"
+  },
+  {
+    "seconds": 73.7733,
+    "name": "ping-pong"
+  },
+  {
+    "seconds": 82.8307,
+    "name": "hall"
+  },
+  {
+    "seconds": 93.4201,
+    "name": "reverse"
+  },
+  {
+    "seconds": 100.7974,
+    "name": "stutter"
+  },
+  {
+    "seconds": 108.1747,
+    "name": "walkie"
+  },
+  {
+    "seconds": 115.7421,
+    "name": "pa-speaker"
+  },
+  {
+    "seconds": 123.8204,
+    "name": "behind-door"
+  },
+  {
+    "seconds": 131.2367,
+    "name": "underwater"
+  },
+  {
+    "seconds": 138.701,
+    "name": "helmet"
+  },
+  {
+    "seconds": 146.1484,
+    "name": "whisper"
+  },
+  {
+    "seconds": 153.5257,
+    "name": "ghost"
+  },
+  {
+    "seconds": 162.658,
+    "name": "announcer"
+  },
+  {
+    "seconds": 170.0973,
+    "name": "censor"
+  },
+  {
+    "seconds": 177.4747,
+    "name": "tape"
+  },
+  {
+    "seconds": 184.852,
+    "name": "broken-signal"
+  },
+  {
+    "seconds": 192.2293,
+    "name": "cartoon-wobble"
+  },
+  {
+    "seconds": 199.6067,
+    "name": "auto-pan"
+  },
+  {
+    "seconds": 206.984,
+    "name": "vinyl-stop"
+  },
+  {
+    "seconds": 214.3613,
+    "name": "freeze"
+  },
+  {
+    "seconds": 222.7813,
+    "name": "reverse-voice"
+  },
+  {
+    "seconds": 230.1587,
+    "name": "radio-echo"
+  }
+]

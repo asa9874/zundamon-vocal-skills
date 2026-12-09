@@ -1,0 +1,26 @@
+[
+  {
+    "seconds": 0.0,
+    "name": "dry"
+  },
+  {
+    "seconds": 3.27,
+    "name": "giant"
+  },
+  {
+    "seconds": 6.54,
+    "name": "chipmunk"
+  },
+  {
+    "seconds": 9.81,
+    "name": "vocoder"
+  },
+  {
+    "seconds": 13.08,
+    "name": "radio"
+  },
+  {
+    "seconds": 16.35,
+    "name": "stutter"
+  }
+]
