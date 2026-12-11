@@ -1,0 +1,376 @@
+{
+  "base": {},
+  "phonemes": {
+    "pcenter": "vowel_on_grid",
+    "notes": {
+      "9": {
+        "consonant_delta_frames": 2,
+        "reason": "Give the opening /k/ a clearer attack"
+      },
+      "18": {
+        "consonant_delta_frames": 1,
+        "reason": "Preserve the vowel anchor on the hook pickup"
+      },
+      "29": {
+        "consonant_delta_frames": 1,
+        "reason": "Define the onset of ほどける"
+      }
+    }
+  },
+  "articulation": {
+    "notes": {
+      "2": {
+        "release_ratio": 0.67,
+        "reason": "Separate the repeated G and mark the pickup"
+      },
+      "5": {
+        "release_ratio": 0.64,
+        "reason": "Lighten the center of the phrase"
+      },
+      "12": {
+        "release_ratio": 0.66,
+        "reason": "Give the leap room before the answer"
+      },
+      "22": {
+        "release_ratio": 0.72,
+        "reason": "Release the short high response"
+      }
+    }
+  },
+  "phrasing": {
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "breath_ms": 445,
+        "reason": "Leave space after the first thought"
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "breath_ms": 395,
+        "reason": "Clear the end of the hook before the final line"
+      }
+    ]
+  },
+  "dynamics": {
+    "phrases": [
+      {
+        "first": "9",
+        "last": "15",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.43,
+            2.8
+          ],
+          [
+            1,
+            -2.5
+          ]
+        ],
+        "reason": "Build through the climb, then settle into the next pickup"
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.6,
+            3.9
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "reason": "Crest in the last phrase and taper the held ending"
+      }
+    ],
+    "notes": {
+      "2": {
+        "accent_db": 3.2,
+        "reason": "Accent the first stable arrival"
+      },
+      "6": {
+        "accent_db": -2.4,
+        "reason": "Keep the penultimate mora light"
+      },
+      "21": {
+        "accent_db": 3.8,
+        "reason": "Let the melodic peak carry the word"
+      }
+    }
+  },
+  "microtiming": {
+    "phrases": [
+      {
+        "first": "18",
+        "last": "24",
+        "offset_ms": 75,
+        "entry_notes": 3,
+        "reason": "Lay back at the hook entry, then recover the written pulse"
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "offset_ms": -34,
+        "entry_notes": 2,
+        "reason": "Let the final line lead into the resolution"
+      }
+    ],
+    "notes": {
+      "12": {
+        "offset_ms": -27,
+        "reason": "Anticipate the upper answer over the backbeat"
+      }
+    }
+  },
+  "timing-and-phrasing": {
+    "pcenter": "vowel_on_grid",
+    "notes": {
+      "9": {
+        "consonant_delta_frames": 2,
+        "reason": "Give the opening /k/ a clearer attack"
+      },
+      "18": {
+        "consonant_delta_frames": 1,
+        "reason": "Preserve the vowel anchor on the hook pickup"
+      },
+      "29": {
+        "consonant_delta_frames": 1,
+        "reason": "Define the onset of ほどける"
+      },
+      "2": {
+        "release_ratio": 0.67,
+        "reason": "Separate the repeated G and mark the pickup"
+      },
+      "5": {
+        "release_ratio": 0.64,
+        "reason": "Lighten the center of the phrase"
+      },
+      "12": {
+        "release_ratio": 0.66,
+        "reason": "Give the leap room before the answer"
+      },
+      "22": {
+        "release_ratio": 0.72,
+        "reason": "Release the short high response"
+      }
+    },
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "breath_ms": 445,
+        "reason": "Leave space after the first thought"
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "breath_ms": 395,
+        "reason": "Clear the end of the hook before the final line"
+      }
+    ]
+  },
+  "with-dynamics": {
+    "pcenter": "vowel_on_grid",
+    "notes": {
+      "9": {
+        "consonant_delta_frames": 2,
+        "reason": "Give the opening /k/ a clearer attack"
+      },
+      "18": {
+        "consonant_delta_frames": 1,
+        "reason": "Preserve the vowel anchor on the hook pickup"
+      },
+      "29": {
+        "consonant_delta_frames": 1,
+        "reason": "Define the onset of ほどける"
+      },
+      "2": {
+        "release_ratio": 0.67,
+        "reason": "Accent the first stable arrival",
+        "accent_db": 3.2
+      },
+      "5": {
+        "release_ratio": 0.64,
+        "reason": "Lighten the center of the phrase"
+      },
+      "12": {
+        "release_ratio": 0.66,
+        "reason": "Give the leap room before the answer"
+      },
+      "22": {
+        "release_ratio": 0.72,
+        "reason": "Release the short high response"
+      },
+      "6": {
+        "accent_db": -2.4,
+        "reason": "Keep the penultimate mora light"
+      },
+      "21": {
+        "accent_db": 3.8,
+        "reason": "Let the melodic peak carry the word"
+      }
+    },
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "breath_ms": 445,
+        "reason": "Leave space after the first thought"
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "breath_ms": 395,
+        "reason": "Clear the end of the hook before the final line"
+      },
+      {
+        "first": "9",
+        "last": "15",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.43,
+            2.8
+          ],
+          [
+            1,
+            -2.5
+          ]
+        ],
+        "reason": "Build through the climb, then settle into the next pickup"
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.6,
+            3.9
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "reason": "Crest in the last phrase and taper the held ending"
+      }
+    ]
+  },
+  "all": {
+    "pcenter": "vowel_on_grid",
+    "notes": {
+      "9": {
+        "consonant_delta_frames": 2,
+        "reason": "Give the opening /k/ a clearer attack"
+      },
+      "18": {
+        "consonant_delta_frames": 1,
+        "reason": "Preserve the vowel anchor on the hook pickup"
+      },
+      "29": {
+        "consonant_delta_frames": 1,
+        "reason": "Define the onset of ほどける"
+      },
+      "2": {
+        "release_ratio": 0.67,
+        "reason": "Accent the first stable arrival",
+        "accent_db": 3.2
+      },
+      "5": {
+        "release_ratio": 0.64,
+        "reason": "Lighten the center of the phrase"
+      },
+      "12": {
+        "release_ratio": 0.66,
+        "reason": "Anticipate the upper answer over the backbeat",
+        "offset_ms": -27
+      },
+      "22": {
+        "release_ratio": 0.72,
+        "reason": "Release the short high response"
+      },
+      "6": {
+        "accent_db": -2.4,
+        "reason": "Keep the penultimate mora light"
+      },
+      "21": {
+        "accent_db": 3.8,
+        "reason": "Let the melodic peak carry the word"
+      }
+    },
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "breath_ms": 445,
+        "reason": "Leave space after the first thought"
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "breath_ms": 395,
+        "reason": "Lay back at the hook entry, then recover the written pulse",
+        "offset_ms": 75,
+        "entry_notes": 3
+      },
+      {
+        "first": "9",
+        "last": "15",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.43,
+            2.8
+          ],
+          [
+            1,
+            -2.5
+          ]
+        ],
+        "reason": "Build through the climb, then settle into the next pickup"
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "gain_curve": [
+          [
+            0,
+            -2
+          ],
+          [
+            0.6,
+            3.9
+          ],
+          [
+            1,
+            -3.6
+          ]
+        ],
+        "reason": "Let the final line lead into the resolution",
+        "offset_ms": -34,
+        "entry_notes": 2
+      }
+    ]
+  }
+}

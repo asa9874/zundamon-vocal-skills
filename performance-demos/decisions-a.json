@@ -1,0 +1,44 @@
+{
+  "j-pop": {
+    "profile": "Happy",
+    "strength": 1.08,
+    "humanize": true,
+    "reason": "明るいアップビートからフックへ自然に勢いを増し、最後の解決音を爽やかに伸ばすため。"
+  },
+  "anime-pop": {
+    "profile": "Anime Pop",
+    "strength": 1.18,
+    "humanize": true,
+    "reason": "近い語り口の冒頭から高音の頂点へ段階的に開き、最終カデンツを力強く着地させるため。"
+  },
+  "denpa": {
+    "profile": "Denpa",
+    "strength": 1.28,
+    "humanize": true,
+    "reason": "促音を明瞭に保ちながら短いパルスを弾ませ、最終回答を追加小節まで遊び心たっぷりに届けるため。"
+  },
+  "ballad": {
+    "profile": "Emotional",
+    "strength": 0.9,
+    "humanize": true,
+    "reason": "「あかり」の母音を滑らかにつなぎ、第二フレーズ後の長い余白を生かした脆く親密な歌唱にするため。"
+  },
+  "j-rock": {
+    "profile": "Energetic",
+    "strength": 1.32,
+    "humanize": true,
+    "reason": "硬いバックビートに鋭く乗り、上昇句の熱量を高めて最後の持続音をカットまで押し切るため。"
+  },
+  "jazz": {
+    "profile": "Playful",
+    "strength": 0.88,
+    "humanize": false,
+    "reason": "譜面に記された三連基準のスウィング位置を動かさず、軽い会話調のニュアンスだけを与えるため。"
+  },
+  "rnb": {
+    "profile": "Cozy",
+    "strength": 0.82,
+    "humanize": true,
+    "reason": "シンコペーションのポケットに柔らかく沈み込み、高音からAへ戻る終句を息混じりにほどくため。"
+  }
+}

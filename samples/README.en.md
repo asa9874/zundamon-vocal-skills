@@ -12,6 +12,8 @@
 
 Find scores, comparisons and rendering instructions in the [research report (Korean)](../docs/RESEARCH.ko.md). For English, see [reproducing the experiments](../zundamon-vocal-tuning/README.en.md), [expressive tuning](../humanized/README.en.md) and [the production case study](../producer-study/README.en.md).
 
+Compare the new performance skill against the existing workflow with seven genre studies and melody MIDI files. [Vocal performance comparisons](../performance-demos/README.en.md)
+
 ## Vocal mixing
 
 Hear the same performance dry, Clean and Bloom, or compare the automatic mixes for Ballad and Denpa. [Dry → Clean → Bloom MP3](../mixing-demos/dry-clean-bloom.mp3)

@@ -12,6 +12,8 @@
 
 이전 가창 실험의 악보, 비교 결과와 재현 절차는 [연구 보고서](../docs/RESEARCH.ko.md)에 있다. [강한 조교 실험](../humanized/README.md) · [제작 사례 실험](../producer-study/README.md)
 
+새 가창 연출 스킬을 기존 방식과 비교한 장르별 음원과 MIDI를 들을 수 있다. [가창 연출 비교](../performance-demos/README.md)
+
 ## 보컬 믹싱
 
 같은 보컬의 드라이, Clean, Bloom을 이어서 듣거나 발라드·Denpa의 자동 믹싱을 비교할 수 있다. [드라이 → Clean → Bloom MP3](../mixing-demos/dry-clean-bloom.mp3)

@@ -4,7 +4,11 @@
 
 Make Japanese dialogue and singing with local VOICEVOX, mix a dry vocal, and add dialogue or musical effects.
 
-[Normal and Tsun Tsun duo MP3s](#normal-and-tsun-tsun-duo-mp3s) · [Voice transformation and effects MP3s](#voice-transformation-and-effects-mp3s) · [Guides](#guides)
+[Vocal performance comparisons](#vocal-performance-comparisons) · [Duo MP3s](#normal-and-tsun-tsun-duo-mp3s) · [Dialogue and singing FX](#voice-transformation-and-effects-mp3s) · [Guides](#guides)
+
+## Vocal performance comparisons
+
+The vocal performance skill lets an agent direct consonant and vowel timing, releases, phrase breaks, accents and groove from a score and its musical context. Hear the same seven original songs with and without the skill, dry and with identical backing. [28 A/B MP3s, MIDI and feature comparisons](performance-demos/README.en.md) · [Verification](performance-demos/results.md)
 
 ## Normal and Tsun Tsun duo MP3s
 
@@ -60,6 +64,7 @@ Compare 18 dialogue pairs and 5 singing pairs. Each row uses the same VOICEVOX p
 
 | Task | Input | Guide |
 | --- | --- | --- |
+| Singing performance | Mora-aligned score and optional backing | [Vocal performance skill](zundamon-vocal-performance/SKILL.md) · [Performance plan and commands](zundamon-vocal-performance/references/parameters.md) |
 | Vocal mixing | Vocal WAV, optional score and backing | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Dry, Clean and Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
 | Dialogue FX | Dialogue WAV | [Dialogue effects and controls](zundamon-vocal-effects/README.en.md#dialogue) · [Dialogue FX skill](zundamon-dialogue-effects/SKILL.md) |
 | Singing FX | Sung WAV, score and chords as needed | [Singing effects and controls](zundamon-singing-effects/README.en.md) · [Singing FX skill](zundamon-singing-effects/SKILL.md) |

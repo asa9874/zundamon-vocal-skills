@@ -1,0 +1,20 @@
+{
+  "execution": {
+    "a": {
+      "model_requested": "gpt-5.6-sol",
+      "tool_calls": 0,
+      "completion_sha256": "b6422077e2385a0849842490c52bedf23e6ce31f2f2c3b3b1a521aed55d72340"
+    },
+    "b": {
+      "model_requested": "gpt-5.6-sol",
+      "tool_calls": 0,
+      "completion_sha256": "5f2c58a4d4324405e4af160c1cdd60c9c0007315c3c8d29ee76124b3847e9e8b"
+    }
+  },
+  "distinct_ephemeral_threads": true,
+  "basic_prompt": "Direct the seven short Japanese Zundamon performances. Use the provided score, lyric, beat positions, arrangement and workflow. Choose delivery independently for each song from its musical context, preserving pitches, score, lyrics, BPM and voice. Return a single valid JSON object with exactly the seven song slugs as keys and the prescribed object per song. Output JSON only. Use only the material in this message and do not call tools or inspect other files.",
+  "reasoning_effort": "medium",
+  "context_a": "Existing profile names, strength and humanized workflow. No new references or controls.",
+  "context_b": "Performance Skill workflow with condensed direction, observed engine timing, labeled evidence, and JSON controls.",
+  "shared_inputs": "The same authored charts, labels, phrase divisions, kana, tempo and backing brief."
+}

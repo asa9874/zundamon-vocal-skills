@@ -1,0 +1,247 @@
+{
+  "title": "窓をあけて",
+  "genre": "J-POP",
+  "tempo": 128,
+  "meter": [
+    4,
+    4
+  ],
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 64,
+      "kana": "ま",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "ど",
+      "beats": 0.75
+    },
+    {
+      "midi": 67,
+      "kana": "を",
+      "beats": 0.75
+    },
+    {
+      "midi": 69,
+      "kana": "あ",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "け",
+      "beats": 1
+    },
+    {
+      "midi": 62,
+      "kana": "た",
+      "beats": 0.75
+    },
+    {
+      "midi": 67,
+      "kana": "ら",
+      "beats": 2.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.75
+    },
+    {
+      "midi": 64,
+      "kana": "か",
+      "beats": 0.75
+    },
+    {
+      "midi": 67,
+      "kana": "ぜ",
+      "beats": 0.75
+    },
+    {
+      "midi": 69,
+      "kana": "が",
+      "beats": 1
+    },
+    {
+      "midi": 72,
+      "kana": "は",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "し",
+      "beats": 1
+    },
+    {
+      "midi": 67,
+      "kana": "る",
+      "beats": 0.75
+    },
+    {
+      "midi": 65,
+      "kana": "よ",
+      "beats": 2.25
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 1.0
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "き",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "み",
+      "beats": 0.75
+    },
+    {
+      "midi": 72,
+      "kana": "の",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "こ",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "え",
+      "beats": 1
+    },
+    {
+      "midi": 69,
+      "kana": "ま",
+      "beats": 0.75
+    },
+    {
+      "midi": 65,
+      "kana": "で",
+      "beats": 2.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "あ",
+      "beats": 0.5
+    },
+    {
+      "midi": 71,
+      "kana": "お",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "に",
+      "beats": 0.75
+    },
+    {
+      "midi": 72,
+      "kana": "ほ",
+      "beats": 0.75
+    },
+    {
+      "midi": 71,
+      "kana": "ど",
+      "beats": 0.75
+    },
+    {
+      "midi": 67,
+      "kana": "け",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "る",
+      "beats": 3.25
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.75
+    }
+  ],
+  "lyrics": [
+    "窓をあけたら",
+    "風が走るよ",
+    "君の声まで",
+    "青にほどける"
+  ],
+  "phrases": [
+    {
+      "text": "窓をあけたら",
+      "first": "1",
+      "last": "7",
+      "notes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "text": "風が走るよ",
+      "first": "9",
+      "last": "15",
+      "notes": [
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "text": "君の声まで",
+      "first": "18",
+      "last": "24",
+      "notes": [
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24"
+      ]
+    },
+    {
+      "text": "青にほどける",
+      "first": "26",
+      "last": "32",
+      "notes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ]
+    }
+  ]
+}

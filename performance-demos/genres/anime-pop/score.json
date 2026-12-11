@@ -1,0 +1,236 @@
+{
+  "title": "空の境界線",
+  "genre": "Anime Pop",
+  "tempo": 132,
+  "meter": [
+    4,
+    4
+  ],
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 64,
+      "kana": "ま",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "だ",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "し",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "ら",
+      "beats": 1
+    },
+    {
+      "midi": 71,
+      "kana": "な",
+      "beats": 1.5
+    },
+    {
+      "midi": 69,
+      "kana": "い",
+      "beats": 3
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 1
+    },
+    {
+      "midi": 67,
+      "kana": "そ",
+      "beats": 0.75
+    },
+    {
+      "midi": 72,
+      "kana": "ら",
+      "beats": 0.75
+    },
+    {
+      "midi": 72,
+      "kana": "の",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "む",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "こ",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "う",
+      "beats": 1
+    },
+    {
+      "midi": 71,
+      "kana": "へ",
+      "beats": 3
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 1
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "つ",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "ば",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "さ",
+      "beats": 0.75
+    },
+    {
+      "midi": 76,
+      "kana": "を",
+      "beats": 0.5
+    },
+    {
+      "midi": 77,
+      "kana": "ひ",
+      "beats": 1
+    },
+    {
+      "midi": 79,
+      "kana": "ら",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "け",
+      "beats": 2.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "あ",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "し",
+      "beats": 0.5
+    },
+    {
+      "midi": 81,
+      "kana": "た",
+      "beats": 1
+    },
+    {
+      "midi": 79,
+      "kana": "を",
+      "beats": 0.75
+    },
+    {
+      "midi": 76,
+      "kana": "こ",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "え",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "て",
+      "beats": 3.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    }
+  ],
+  "lyrics": [
+    "まだ知らない",
+    "空の向こうへ",
+    "翼をひらけ",
+    "あしたを越えて"
+  ],
+  "phrases": [
+    {
+      "text": "まだ知らない",
+      "first": "0",
+      "last": "5",
+      "notes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "text": "空の向こうへ",
+      "first": "7",
+      "last": "13",
+      "notes": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "text": "翼をひらけ",
+      "first": "16",
+      "last": "22",
+      "notes": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22"
+      ]
+    },
+    {
+      "text": "あしたを越えて",
+      "first": "24",
+      "last": "30",
+      "notes": [
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ]
+    }
+  ]
+}

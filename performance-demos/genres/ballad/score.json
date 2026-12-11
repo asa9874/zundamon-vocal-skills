@@ -1,0 +1,170 @@
+{
+  "title": "灯りを置いて",
+  "genre": "Ballad",
+  "tempo": 82,
+  "meter": [
+    4,
+    4
+  ],
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 64,
+      "kana": "あ",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "か",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "り",
+      "beats": 1.25
+    },
+    {
+      "midi": 67,
+      "kana": "を",
+      "beats": 0.75
+    },
+    {
+      "midi": 64,
+      "kana": "お",
+      "beats": 0.5
+    },
+    {
+      "midi": 65,
+      "kana": "い",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "て",
+      "beats": 2.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 1.25
+    },
+    {
+      "midi": 67,
+      "kana": "よ",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "る",
+      "beats": 0.75
+    },
+    {
+      "midi": 72,
+      "kana": "が",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "と",
+      "beats": 1.25
+    },
+    {
+      "midi": 72,
+      "kana": "け",
+      "beats": 0.75
+    },
+    {
+      "midi": 71,
+      "kana": "て",
+      "beats": 0.75
+    },
+    {
+      "midi": 67,
+      "kana": "く",
+      "beats": 1.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 1.75
+    },
+    {
+      "midi": 64,
+      "kana": "ま",
+      "beats": 0.5
+    },
+    {
+      "midi": 67,
+      "kana": "た",
+      "beats": 0.5
+    },
+    {
+      "midi": 71,
+      "kana": "あ",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "し",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "た",
+      "beats": 1.6
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.4
+    }
+  ],
+  "lyrics": [
+    "灯りを置いて",
+    "夜がとけてく",
+    "また明日"
+  ],
+  "phrases": [
+    {
+      "text": "灯りを置いて",
+      "first": "0",
+      "last": "6",
+      "notes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "text": "夜がとけてく",
+      "first": "8",
+      "last": "14",
+      "notes": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    {
+      "text": "また明日",
+      "first": "16",
+      "last": "20",
+      "notes": [
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    }
+  ]
+}
