@@ -1,0 +1,595 @@
+{
+  "version": 1,
+  "title": "Electric Piano",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "electric-piano",
+      "role": "instrument",
+      "instrument": "electric-piano"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 0.0,
+      "duration_beats": 0.8,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0001",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 0.027,
+      "duration_beats": 0.8,
+      "velocity": 0.5419999999999999
+    },
+    {
+      "id": "vi-0002",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 0.054,
+      "duration_beats": 0.8,
+      "velocity": 0.5139999999999999
+    },
+    {
+      "id": "vi-0003",
+      "track": "electric-piano",
+      "midi": 71,
+      "start_beat": 0.081,
+      "duration_beats": 0.8,
+      "velocity": 0.48599999999999993
+    },
+    {
+      "id": "vi-0004",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 1.5,
+      "duration_beats": 0.52,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0005",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 1.527,
+      "duration_beats": 0.52,
+      "velocity": 0.692
+    },
+    {
+      "id": "vi-0006",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 1.554,
+      "duration_beats": 0.52,
+      "velocity": 0.6639999999999999
+    },
+    {
+      "id": "vi-0007",
+      "track": "electric-piano",
+      "midi": 71,
+      "start_beat": 1.581,
+      "duration_beats": 0.52,
+      "velocity": 0.636
+    },
+    {
+      "id": "vi-0008",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 2.75,
+      "duration_beats": 0.92,
+      "velocity": 0.83
+    },
+    {
+      "id": "vi-0009",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 2.777,
+      "duration_beats": 0.92,
+      "velocity": 0.8019999999999999
+    },
+    {
+      "id": "vi-0010",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 2.804,
+      "duration_beats": 0.92,
+      "velocity": 0.7739999999999999
+    },
+    {
+      "id": "vi-0011",
+      "track": "electric-piano",
+      "midi": 71,
+      "start_beat": 2.831,
+      "duration_beats": 0.92,
+      "velocity": 0.746
+    },
+    {
+      "id": "vi-0012",
+      "track": "electric-piano",
+      "midi": 53,
+      "start_beat": 4.0,
+      "duration_beats": 0.8,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0013",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 4.027,
+      "duration_beats": 0.8,
+      "velocity": 0.5419999999999999
+    },
+    {
+      "id": "vi-0014",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 4.054,
+      "duration_beats": 0.8,
+      "velocity": 0.5139999999999999
+    },
+    {
+      "id": "vi-0015",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 4.081,
+      "duration_beats": 0.8,
+      "velocity": 0.48599999999999993
+    },
+    {
+      "id": "vi-0016",
+      "track": "electric-piano",
+      "midi": 53,
+      "start_beat": 5.5,
+      "duration_beats": 0.52,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0017",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 5.527,
+      "duration_beats": 0.52,
+      "velocity": 0.692
+    },
+    {
+      "id": "vi-0018",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 5.554,
+      "duration_beats": 0.52,
+      "velocity": 0.6639999999999999
+    },
+    {
+      "id": "vi-0019",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 5.581,
+      "duration_beats": 0.52,
+      "velocity": 0.636
+    },
+    {
+      "id": "vi-0020",
+      "track": "electric-piano",
+      "midi": 53,
+      "start_beat": 6.75,
+      "duration_beats": 0.92,
+      "velocity": 0.83
+    },
+    {
+      "id": "vi-0021",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 6.777,
+      "duration_beats": 0.92,
+      "velocity": 0.8019999999999999
+    },
+    {
+      "id": "vi-0022",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 6.804,
+      "duration_beats": 0.92,
+      "velocity": 0.7739999999999999
+    },
+    {
+      "id": "vi-0023",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 6.831,
+      "duration_beats": 0.92,
+      "velocity": 0.746
+    },
+    {
+      "id": "vi-0024",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 8.0,
+      "duration_beats": 0.8,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0025",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 8.027,
+      "duration_beats": 0.8,
+      "velocity": 0.5419999999999999
+    },
+    {
+      "id": "vi-0026",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 8.054,
+      "duration_beats": 0.8,
+      "velocity": 0.5139999999999999
+    },
+    {
+      "id": "vi-0027",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 8.081,
+      "duration_beats": 0.8,
+      "velocity": 0.48599999999999993
+    },
+    {
+      "id": "vi-0028",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 9.5,
+      "duration_beats": 0.52,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0029",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 9.527,
+      "duration_beats": 0.52,
+      "velocity": 0.692
+    },
+    {
+      "id": "vi-0030",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 9.554,
+      "duration_beats": 0.52,
+      "velocity": 0.6639999999999999
+    },
+    {
+      "id": "vi-0031",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 9.581,
+      "duration_beats": 0.52,
+      "velocity": 0.636
+    },
+    {
+      "id": "vi-0032",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 10.75,
+      "duration_beats": 0.92,
+      "velocity": 0.83
+    },
+    {
+      "id": "vi-0033",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 10.777,
+      "duration_beats": 0.92,
+      "velocity": 0.8019999999999999
+    },
+    {
+      "id": "vi-0034",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 10.804,
+      "duration_beats": 0.92,
+      "velocity": 0.7739999999999999
+    },
+    {
+      "id": "vi-0035",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 10.831,
+      "duration_beats": 0.92,
+      "velocity": 0.746
+    },
+    {
+      "id": "vi-0036",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 12.0,
+      "duration_beats": 0.8,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0037",
+      "track": "electric-piano",
+      "midi": 59,
+      "start_beat": 12.027,
+      "duration_beats": 0.8,
+      "velocity": 0.5419999999999999
+    },
+    {
+      "id": "vi-0038",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 12.054,
+      "duration_beats": 0.8,
+      "velocity": 0.5139999999999999
+    },
+    {
+      "id": "vi-0039",
+      "track": "electric-piano",
+      "midi": 67,
+      "start_beat": 12.081,
+      "duration_beats": 0.8,
+      "velocity": 0.48599999999999993
+    },
+    {
+      "id": "vi-0040",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 13.5,
+      "duration_beats": 0.52,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0041",
+      "track": "electric-piano",
+      "midi": 59,
+      "start_beat": 13.527,
+      "duration_beats": 0.52,
+      "velocity": 0.692
+    },
+    {
+      "id": "vi-0042",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 13.554,
+      "duration_beats": 0.52,
+      "velocity": 0.6639999999999999
+    },
+    {
+      "id": "vi-0043",
+      "track": "electric-piano",
+      "midi": 67,
+      "start_beat": 13.581,
+      "duration_beats": 0.52,
+      "velocity": 0.636
+    },
+    {
+      "id": "vi-0044",
+      "track": "electric-piano",
+      "midi": 55,
+      "start_beat": 14.75,
+      "duration_beats": 0.92,
+      "velocity": 0.83
+    },
+    {
+      "id": "vi-0045",
+      "track": "electric-piano",
+      "midi": 59,
+      "start_beat": 14.777,
+      "duration_beats": 0.92,
+      "velocity": 0.8019999999999999
+    },
+    {
+      "id": "vi-0046",
+      "track": "electric-piano",
+      "midi": 62,
+      "start_beat": 14.804,
+      "duration_beats": 0.92,
+      "velocity": 0.7739999999999999
+    },
+    {
+      "id": "vi-0047",
+      "track": "electric-piano",
+      "midi": 67,
+      "start_beat": 14.831,
+      "duration_beats": 0.92,
+      "velocity": 0.746
+    },
+    {
+      "id": "vi-0048",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 16.0,
+      "duration_beats": 0.8,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0049",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 16.027,
+      "duration_beats": 0.8,
+      "velocity": 0.5419999999999999
+    },
+    {
+      "id": "vi-0050",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 16.054,
+      "duration_beats": 0.8,
+      "velocity": 0.5139999999999999
+    },
+    {
+      "id": "vi-0051",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 16.081,
+      "duration_beats": 0.8,
+      "velocity": 0.48599999999999993
+    },
+    {
+      "id": "vi-0052",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 17.5,
+      "duration_beats": 0.52,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0053",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 17.527,
+      "duration_beats": 0.52,
+      "velocity": 0.692
+    },
+    {
+      "id": "vi-0054",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 17.554,
+      "duration_beats": 0.52,
+      "velocity": 0.6639999999999999
+    },
+    {
+      "id": "vi-0055",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 17.581,
+      "duration_beats": 0.52,
+      "velocity": 0.636
+    },
+    {
+      "id": "vi-0056",
+      "track": "electric-piano",
+      "midi": 57,
+      "start_beat": 18.75,
+      "duration_beats": 0.92,
+      "velocity": 0.83
+    },
+    {
+      "id": "vi-0057",
+      "track": "electric-piano",
+      "midi": 60,
+      "start_beat": 18.777,
+      "duration_beats": 0.92,
+      "velocity": 0.8019999999999999
+    },
+    {
+      "id": "vi-0058",
+      "track": "electric-piano",
+      "midi": 64,
+      "start_beat": 18.804,
+      "duration_beats": 0.92,
+      "velocity": 0.7739999999999999
+    },
+    {
+      "id": "vi-0059",
+      "track": "electric-piano",
+      "midi": 69,
+      "start_beat": 18.831,
+      "duration_beats": 0.92,
+      "velocity": 0.746
+    }
+  ],
+  "instrument_controls": [
+    {
+      "track": "electric-piano",
+      "beat": 0.1,
+      "type": "cc",
+      "cc": 64,
+      "value": 127
+    },
+    {
+      "track": "electric-piano",
+      "beat": 3.89,
+      "type": "cc",
+      "cc": 64,
+      "value": 0
+    },
+    {
+      "track": "electric-piano",
+      "beat": 4.04,
+      "type": "cc",
+      "cc": 64,
+      "value": 127
+    },
+    {
+      "track": "electric-piano",
+      "beat": 7.83,
+      "type": "cc",
+      "cc": 64,
+      "value": 0
+    },
+    {
+      "track": "electric-piano",
+      "beat": 8.04,
+      "type": "cc",
+      "cc": 64,
+      "value": 127
+    },
+    {
+      "track": "electric-piano",
+      "beat": 11.829999999999998,
+      "type": "cc",
+      "cc": 64,
+      "value": 0
+    },
+    {
+      "track": "electric-piano",
+      "beat": 12.04,
+      "type": "cc",
+      "cc": 64,
+      "value": 127
+    },
+    {
+      "track": "electric-piano",
+      "beat": 15.829999999999998,
+      "type": "cc",
+      "cc": 64,
+      "value": 0
+    },
+    {
+      "track": "electric-piano",
+      "beat": 16.04,
+      "type": "cc",
+      "cc": 64,
+      "value": 127
+    },
+    {
+      "track": "electric-piano",
+      "beat": 19.83,
+      "type": "cc",
+      "cc": 64,
+      "value": 0
+    },
+    {
+      "track": "electric-piano",
+      "beat": 0.05,
+      "type": "cc",
+      "cc": 11,
+      "value": 85
+    },
+    {
+      "track": "electric-piano",
+      "beat": 7.96,
+      "type": "cc",
+      "cc": 11,
+      "value": 114
+    }
+  ]
+}

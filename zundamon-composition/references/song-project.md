@@ -21,6 +21,8 @@ The JSON Schema describes the fields. Run the validator to check references betw
 
 Optional accompaniment `patch` choices for the built-in audition are `piano`, `ep`, `strings`, `bell`, `pulse`, `chip`, `drive-guitar`, `clean-guitar`, `sub`, `picked-bass` and `round-bass`. `gain` sets an audition fader. The renderer plays the authored MIDI pitches, durations and velocities. MIDI can be imported into a DAW and assigned its own instruments. The MusicXML lead sheet includes the lead notes, rests, kana labels, chords, meter, tempo, and sections. Full accompaniment events are in the arrangement MIDI and Song Project.
 
+For sampled and VST3 accompaniment, select a catalog `instrument` on each backing track and render from the same Song Project. Pass the aligned WAV to `render_song.py --backing PATH` to combine it with the existing VOICEVOX vocal pipeline. [Virtual instruments and control events](../../virtual-instruments/README.en.md)
+
 ## Commands
 
 Run from the repository root with Python and NumPy/SciPy installed. For these commands, replace `song.json` with your project or the [example project](example-project.json).

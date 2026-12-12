@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "title": "Glockenspiel",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "glockenspiel",
+      "role": "instrument",
+      "instrument": "glockenspiel"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "glockenspiel",
+      "midi": 69,
+      "start_beat": 0.25,
+      "duration_beats": 0.28,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0001",
+      "track": "glockenspiel",
+      "midi": 72,
+      "start_beat": 1.25,
+      "duration_beats": 0.28,
+      "velocity": 0.625
+    },
+    {
+      "id": "vi-0002",
+      "track": "glockenspiel",
+      "midi": 76,
+      "start_beat": 2.05,
+      "duration_beats": 0.28,
+      "velocity": 0.6799999999999999
+    },
+    {
+      "id": "vi-0003",
+      "track": "glockenspiel",
+      "midi": 83,
+      "start_beat": 2.87,
+      "duration_beats": 0.28,
+      "velocity": 0.735
+    },
+    {
+      "id": "vi-0004",
+      "track": "glockenspiel",
+      "midi": 69,
+      "start_beat": 3.62,
+      "duration_beats": 0.28,
+      "velocity": 0.7899999999999999
+    },
+    {
+      "id": "vi-0005",
+      "track": "glockenspiel",
+      "midi": 72,
+      "start_beat": 4.25,
+      "duration_beats": 0.28,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0006",
+      "track": "glockenspiel",
+      "midi": 76,
+      "start_beat": 5.25,
+      "duration_beats": 0.28,
+      "velocity": 0.625
+    },
+    {
+      "id": "vi-0007",
+      "track": "glockenspiel",
+      "midi": 81,
+      "start_beat": 6.05,
+      "duration_beats": 0.28,
+      "velocity": 0.6799999999999999
+    },
+    {
+      "id": "vi-0008",
+      "track": "glockenspiel",
+      "midi": 65,
+      "start_beat": 6.87,
+      "duration_beats": 0.28,
+      "velocity": 0.735
+    },
+    {
+      "id": "vi-0009",
+      "track": "glockenspiel",
+      "midi": 72,
+      "start_beat": 7.62,
+      "duration_beats": 0.28,
+      "velocity": 0.7899999999999999
+    },
+    {
+      "id": "vi-0010",
+      "track": "glockenspiel",
+      "midi": 76,
+      "start_beat": 8.25,
+      "duration_beats": 0.28,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0011",
+      "track": "glockenspiel",
+      "midi": 81,
+      "start_beat": 9.25,
+      "duration_beats": 0.28,
+      "velocity": 0.625
+    },
+    {
+      "id": "vi-0012",
+      "track": "glockenspiel",
+      "midi": 67,
+      "start_beat": 10.05,
+      "duration_beats": 0.28,
+      "velocity": 0.6799999999999999
+    },
+    {
+      "id": "vi-0013",
+      "track": "glockenspiel",
+      "midi": 74,
+      "start_beat": 10.870000000000001,
+      "duration_beats": 0.28,
+      "velocity": 0.735
+    },
+    {
+      "id": "vi-0014",
+      "track": "glockenspiel",
+      "midi": 76,
+      "start_beat": 11.620000000000001,
+      "duration_beats": 0.28,
+      "velocity": 0.7899999999999999
+    },
+    {
+      "id": "vi-0015",
+      "track": "glockenspiel",
+      "midi": 79,
+      "start_beat": 12.25,
+      "duration_beats": 0.28,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0016",
+      "track": "glockenspiel",
+      "midi": 67,
+      "start_beat": 13.25,
+      "duration_beats": 0.28,
+      "velocity": 0.625
+    },
+    {
+      "id": "vi-0017",
+      "track": "glockenspiel",
+      "midi": 71,
+      "start_beat": 14.05,
+      "duration_beats": 0.28,
+      "velocity": 0.6799999999999999
+    },
+    {
+      "id": "vi-0018",
+      "track": "glockenspiel",
+      "midi": 74,
+      "start_beat": 14.870000000000001,
+      "duration_beats": 0.28,
+      "velocity": 0.735
+    },
+    {
+      "id": "vi-0019",
+      "track": "glockenspiel",
+      "midi": 79,
+      "start_beat": 15.620000000000001,
+      "duration_beats": 0.28,
+      "velocity": 0.7899999999999999
+    },
+    {
+      "id": "vi-0020",
+      "track": "glockenspiel",
+      "midi": 69,
+      "start_beat": 16.25,
+      "duration_beats": 0.28,
+      "velocity": 0.57
+    },
+    {
+      "id": "vi-0021",
+      "track": "glockenspiel",
+      "midi": 72,
+      "start_beat": 17.25,
+      "duration_beats": 0.28,
+      "velocity": 0.625
+    },
+    {
+      "id": "vi-0022",
+      "track": "glockenspiel",
+      "midi": 76,
+      "start_beat": 18.05,
+      "duration_beats": 0.28,
+      "velocity": 0.6799999999999999
+    },
+    {
+      "id": "vi-0023",
+      "track": "glockenspiel",
+      "midi": 81,
+      "start_beat": 18.87,
+      "duration_beats": 0.28,
+      "velocity": 0.735
+    },
+    {
+      "id": "vi-0024",
+      "track": "glockenspiel",
+      "midi": 69,
+      "start_beat": 19.62,
+      "duration_beats": 0.28,
+      "velocity": 0.7899999999999999
+    }
+  ],
+  "instrument_controls": []
+}

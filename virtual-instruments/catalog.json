@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "tools": {
+    "sf2": ".assets/fluid/fluidsynth-v2.6.3-win10-x64-cpp11/bin/libfluidsynth-3.dll",
+    "sfz": ".assets/sfizz/bin/Release/sfizz.dll"
+  },
+  "aliases": {
+    "piano": "grand-piano",
+    "ep": "electric-piano",
+    "strings": "strings",
+    "bell": "glockenspiel",
+    "pulse": "synth-pluck",
+    "chip": "synth-lead",
+    "drive-guitar": "gm-overdrive",
+    "clean-guitar": "electric-guitar",
+    "sub": "gm-synth-bass",
+    "picked-bass": "gm-electric-bass",
+    "round-bass": "gm-electric-bass",
+    "drums": "gm-standard-drums"
+  },
+  "instruments": {
+    "grand-piano": {
+      "name": "Salamander Yamaha C5 Grand",
+      "backend": "sfz", "source": "Salamander Grand Piano / FreePats",
+      "asset": ".assets/piano/SalamanderGrandPiano-SFZ+FLAC-V3+20200602/SalamanderGrandPiano-V3+20200602.sfz",
+      "program": 0, "range": [21, 108], "cc": [64],
+      "tone": "Stereo sampled Yamaha C5. Sixteen velocity layers, pedal and release samples.",
+      "playing": "Voiced chords, arpeggios, velocity and CC64 sustain."
+    },
+    "electric-piano": {
+      "name": "Tine Electric Piano",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 4,
+      "range": [28, 103], "cc": [7, 10, 11, 64], "pitch_bend": true,
+      "tone": "Warm tine attack with the velocity response of the GeneralUser preset.",
+      "playing": "Offbeat chords, rolled voicings and held notes."
+    },
+    "acoustic-guitar": {
+      "name": "FreePats Spanish Classical Guitar",
+      "backend": "sfz", "source": "FreePats Spanish Classical Guitar",
+      "asset": ".assets/nylon/SpanishClassicalGuitar-SFZ+FLAC-20190618/SpanishClassicalGuitar-20190618.sfz",
+      "program": 24, "range": [40, 81], "pitch_bend": true,
+      "tone": "Sampled nylon-string guitar.",
+      "playing": "Author individual guitar pitches and small strum offsets or arpeggios. This patch maps regular plucks."
+    },
+    "electric-guitar": {
+      "name": "FSBS Clean Bridge Electric Guitar",
+      "backend": "sfz", "source": "FreePats FSBS Electric Guitar Clean",
+      "asset": ".assets/electric-guitar/EGuitarFSBS-clean SFZ+FLAC-20260807/EGuitarFSBS-clean bridge 20260807.sfz",
+      "program": 27, "range": [40, 88], "pitch_bend": true,
+      "tone": "Sampled Fender bridge pickup with the library's clean amp processing.",
+      "playing": "Picked notes, authored chord strums and pitch bends."
+    },
+    "electric-bass": {
+      "name": "Picked Bass YR",
+      "backend": "sfz", "source": "FreePats Bass Guitar YR",
+      "asset": ".assets/bass/PickedBassYR SFZ+FLAC-20190930/PickedBassYR 20190930.sfz",
+      "program": 34, "range": [26, 46], "pitch_bend": true,
+      "tone": "Picked electric bass with a defined attack.",
+      "playing": "Write individual short or long bass notes and monophonic fills. Choose the GM fingered preset if you need notes outside the sampled mapping."
+    },
+    "acoustic-drums": {
+      "name": "AVL Black Pearl 4pc",
+      "backend": "sf2", "source": "Glen MacArthur / x42 AVL Drumkits",
+      "asset": ".assets/Black_Pearl_4_LV2.sf2", "bank": 0, "program": 0, "drum_kit": true,
+      "range": [35, 82], "keys": [36, 37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 53, 55, 57, 59],
+      "cc": [7, 10, 11], "tone": "Multivelocity sampled acoustic kit.",
+      "playing": "Trigger distinct drum keys and vary velocities. Closely spaced hits use the kit's hi-hat and cymbal groups."
+    },
+    "electronic-drums": {
+      "name": "GeneralUser Electronic",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 128, "program": 24, "drum_kit": true,
+      "range": [35, 81], "cc": [7, 10, 11],
+      "tone": "Electronic kit with program 24 on the GS percussion bank.",
+      "playing": "Use GM percussion pitches. Build sequenced grooves, fills and accents."
+    },
+    "violin": {
+      "name": "VPO Solo Violin Performance",
+      "backend": "sfz", "source": "Virtual Playing Orchestra 3.3",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/1st-violin-SOLO-PERF-KS-C2.sfz",
+      "program": 40, "range": [55, 91], "cc": [1],
+      "articulations": {"sustain": 36, "tremolo": 37, "staccato": 40, "pizzicato": 41},
+      "tone": "Solo violin with performance dynamics and four switching articulations.",
+      "playing": "CC1 changes volume. Keys select a recorded articulation, held until the next switch."
+    },
+    "cello": {
+      "name": "VPO Solo Cello Performance",
+      "backend": "sfz", "source": "Virtual Playing Orchestra 3.3",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/cello-SOLO-PERF-KS-C6.sfz",
+      "program": 42, "range": [36, 72], "cc": [1],
+      "articulations": {"sustain": 84, "staccato": 88, "pizzicato": 89},
+      "tone": "Solo cello with separate bow and pizzicato articulations.",
+      "playing": "CC1 shapes long notes. Use the high keyswitch range above the playing range."
+    },
+    "strings": {
+      "name": "VPO Orchestral String Sections",
+      "backend": "sfz", "source": "Virtual Playing Orchestra 3.3",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/all-strings-SEC-PERF-panned.sfz",
+      "program": 48, "range": [36, 91], "cc": [1],
+      "articulations": {"sustain": null},
+      "tone": "Performance string sections with built-in orchestral panning.",
+      "playing": "Inversions and sustained chord voices. CC1 controls performance dynamics."
+    },
+    "flute": {
+      "name": "VPO Solo Flute Performance",
+      "backend": "sfz", "source": "Virtual Playing Orchestra 3.3",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Woodwinds/flute-SOLO-PERF-KS-C2.sfz",
+      "program": 73, "range": [60, 91], "cc": [1],
+      "articulations": {"sustain": 36, "staccato": 40},
+      "tone": "Sampled solo flute with sustained and short attacks.",
+      "playing": "Room for breaths, short pickups and a CC1 swell."
+    },
+    "trumpet": {
+      "name": "VPO Solo Trumpet Performance",
+      "backend": "sfz", "source": "Virtual Playing Orchestra 3.3",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Brass/trumpet-SOLO-PERF-KS-C2.sfz",
+      "program": 56, "range": [54, 82], "cc": [1],
+      "articulations": {"sustain": 36, "staccato": 40},
+      "tone": "Solo brass sample with performance and staccato attacks.",
+      "playing": "Use short accents or a CC1 swell on held tones."
+    },
+    "synth-lead": {
+      "name": "Surge XT Edge Lead",
+      "backend": "vst", "source": "Surge XT 1.3.4 / authored settings",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "program": 81, "range": [36, 96], "pitch_bend": true, "cc": [1, 64],
+      "parameters": ["A Filter 1 Cutoff", "A Osc 1 Shape", "Global Volume"],
+      "settings": {"A Filter 1 Type": 0.025, "A Filter 1 Cutoff": 0.70, "A Filter 1 Resonance": 0.24,
+                   "A Osc 1 Shape": 0.68, "A Osc 1 Unison Voices": 0.086,
+                   "A Amp EG Attack": 0.08, "A Amp EG Sustain": 0.70, "A Amp EG Release": 0.33},
+      "tone": "Bright detuned lead with a resonant filter and an automatable cutoff.",
+      "playing": "Melodic phrases, short bends and cutoff movement. Modulation destinations depend on the patch."
+    },
+    "synth-pad": {
+      "name": "Surge XT Soft Horizon Pad",
+      "backend": "vst", "source": "Surge XT 1.3.4 / authored settings",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "program": 89, "range": [36, 90], "pitch_bend": true, "cc": [1, 64],
+      "parameters": ["A Filter 1 Cutoff", "A Osc 1 Shape", "Global Volume"],
+      "settings": {"A Filter 1 Type": 0.025, "A Filter 1 Cutoff": 0.58, "A Filter 1 Resonance": 0.11,
+                   "A Osc 1 Shape": 0.57, "A Osc 1 Unison Detune": 0.16, "A Osc 1 Unison Voices": 0.22,
+                   "A Amp EG Attack": 0.48, "A Amp EG Decay": 0.66, "A Amp EG Sustain": 0.68, "A Amp EG Release": 0.63},
+      "tone": "Soft polysynth pad with unison and a slower envelope.",
+      "playing": "Hold roomy voicings, open the filter across phrase boundaries, leave a longer release tail."
+    },
+    "synth-pluck": {
+      "name": "Surge XT Glass Pluck",
+      "backend": "vst", "source": "Surge XT 1.3.4 / authored settings",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "program": 80, "range": [36, 96], "pitch_bend": true, "cc": [1, 64],
+      "parameters": ["A Filter 1 Cutoff", "A Osc 1 Shape", "Global Volume"],
+      "settings": {"A Filter 1 Type": 0.025, "A Filter 1 Cutoff": 0.73, "A Filter 1 Resonance": 0.35,
+                   "A Osc 1 Shape": 0.94, "A Amp EG Attack": 0.025, "A Amp EG Decay": 0.36,
+                   "A Amp EG Sustain": 0.045, "A Amp EG Release": 0.30},
+      "tone": "Short resonant synth envelopes with an articulated transient.",
+      "playing": "Broken chords, offbeats, filter changes and accented repeats."
+    },
+    "hand-percussion": {
+      "name": "GeneralUser Latin and Hand Percussion",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 128, "program": 0, "drum_kit": true,
+      "range": [54, 81], "cc": [7, 10, 11],
+      "tone": "Selected GM bongo, conga, shaker and auxiliary percussion samples.",
+      "playing": "Combine lower open hits with higher ghost accents and stick patterns."
+    },
+    "transition-fx": {
+      "name": "GeneralUser Reverse Cymbal",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 119,
+      "range": [48, 84], "cc": [7, 10, 11], "pitch_bend": true,
+      "tone": "Pitched reverse cymbal swell.",
+      "playing": "Place a swell before a transition and vary the pitch and note length."
+    },
+    "gm-standard-drums": {
+      "name": "GeneralUser Standard Kit",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 128, "program": 0, "drum_kit": true,
+      "range": [27, 87], "cc": [7, 10, 11],
+      "tone": "Standard GM kit and auxiliary percussion."
+    },
+    "glockenspiel": {
+      "name": "GeneralUser Glockenspiel",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 9,
+      "range": [55, 100], "cc": [7, 10, 11], "pitch_bend": true,
+      "tone": "Short bright metal mallet notes."
+    },
+    "gm-overdrive": {
+      "name": "GeneralUser Overdrive Guitar",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 29,
+      "range": [40, 88], "cc": [1, 7, 10, 11], "pitch_bend": true,
+      "tone": "Driven GM electric guitar."
+    },
+    "gm-electric-bass": {
+      "name": "GeneralUser Fingered Electric Bass",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 33,
+      "range": [24, 69], "cc": [7, 10, 11], "pitch_bend": true,
+      "tone": "Full-range GM electric bass with a fingered attack."
+    },
+    "gm-synth-bass": {
+      "name": "GeneralUser Synth Bass 1",
+      "backend": "sf2", "source": "GeneralUser GS 2.0.3",
+      "asset": ".assets/GeneralUser-GS.sf2", "bank": 0, "program": 38,
+      "range": [24, 72], "cc": [1, 7, 10, 11], "pitch_bend": true,
+      "tone": "Rounded electric sub bass."
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "title": "Synth Lead",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "synth-lead",
+      "role": "instrument",
+      "instrument": "synth-lead"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "synth-lead",
+      "midi": 69,
+      "start_beat": 0.16,
+      "duration_beats": 0.69,
+      "velocity": 0.67
+    },
+    {
+      "id": "vi-0001",
+      "track": "synth-lead",
+      "midi": 72,
+      "start_beat": 1,
+      "duration_beats": 0.48,
+      "velocity": 0.7200000000000001
+    },
+    {
+      "id": "vi-0002",
+      "track": "synth-lead",
+      "midi": 76,
+      "start_beat": 1.64,
+      "duration_beats": 0.92,
+      "velocity": 0.77
+    },
+    {
+      "id": "vi-0003",
+      "track": "synth-lead",
+      "midi": 74,
+      "start_beat": 3.14,
+      "duration_beats": 0.72,
+      "velocity": 0.8200000000000001
+    },
+    {
+      "id": "vi-0004",
+      "track": "synth-lead",
+      "midi": 72,
+      "start_beat": 4.0,
+      "duration_beats": 0.46,
+      "velocity": 0.67
+    },
+    {
+      "id": "vi-0005",
+      "track": "synth-lead",
+      "midi": 76,
+      "start_beat": 4.66,
+      "duration_beats": 0.53,
+      "velocity": 0.7200000000000001
+    },
+    {
+      "id": "vi-0006",
+      "track": "synth-lead",
+      "midi": 79,
+      "start_beat": 5.4,
+      "duration_beats": 1.44,
+      "velocity": 0.77
+    },
+    {
+      "id": "vi-0007",
+      "track": "synth-lead",
+      "midi": 76,
+      "start_beat": 7.25,
+      "duration_beats": 0.52,
+      "velocity": 0.8200000000000001
+    },
+    {
+      "id": "vi-0008",
+      "track": "synth-lead",
+      "midi": 74,
+      "start_beat": 8.18,
+      "duration_beats": 0.62,
+      "velocity": 0.67
+    },
+    {
+      "id": "vi-0009",
+      "track": "synth-lead",
+      "midi": 72,
+      "start_beat": 9.0,
+      "duration_beats": 0.52,
+      "velocity": 0.7200000000000001
+    },
+    {
+      "id": "vi-0010",
+      "track": "synth-lead",
+      "midi": 69,
+      "start_beat": 10.0,
+      "duration_beats": 1.47,
+      "velocity": 0.77
+    },
+    {
+      "id": "vi-0011",
+      "track": "synth-lead",
+      "midi": 71,
+      "start_beat": 12.04,
+      "duration_beats": 0.51,
+      "velocity": 0.8200000000000001
+    },
+    {
+      "id": "vi-0012",
+      "track": "synth-lead",
+      "midi": 74,
+      "start_beat": 12.76,
+      "duration_beats": 0.57,
+      "velocity": 0.67
+    },
+    {
+      "id": "vi-0013",
+      "track": "synth-lead",
+      "midi": 77,
+      "start_beat": 13.56,
+      "duration_beats": 0.68,
+      "velocity": 0.7200000000000001
+    },
+    {
+      "id": "vi-0014",
+      "track": "synth-lead",
+      "midi": 79,
+      "start_beat": 14.5,
+      "duration_beats": 1.05,
+      "velocity": 0.77
+    },
+    {
+      "id": "vi-0015",
+      "track": "synth-lead",
+      "midi": 81,
+      "start_beat": 16.2,
+      "duration_beats": 0.95,
+      "velocity": 0.8200000000000001
+    },
+    {
+      "id": "vi-0016",
+      "track": "synth-lead",
+      "midi": 76,
+      "start_beat": 17.46,
+      "duration_beats": 0.46,
+      "velocity": 0.67
+    },
+    {
+      "id": "vi-0017",
+      "track": "synth-lead",
+      "midi": 69,
+      "start_beat": 18.09,
+      "duration_beats": 1.47,
+      "velocity": 0.7200000000000001
+    }
+  ],
+  "instrument_controls": [
+    {
+      "track": "synth-lead",
+      "beat": 0,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.54
+    },
+    {
+      "track": "synth-lead",
+      "beat": 6,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.79
+    },
+    {
+      "track": "synth-lead",
+      "beat": 11,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.57
+    },
+    {
+      "track": "synth-lead",
+      "beat": 16,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.79
+    },
+    {
+      "track": "synth-lead",
+      "beat": 20,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.55
+    },
+    {
+      "track": "synth-lead",
+      "beat": 5.45,
+      "type": "bend",
+      "value": 0
+    },
+    {
+      "track": "synth-lead",
+      "beat": 5.64,
+      "type": "bend",
+      "value": 3200
+    },
+    {
+      "track": "synth-lead",
+      "beat": 6.02,
+      "type": "bend",
+      "value": 1400
+    },
+    {
+      "track": "synth-lead",
+      "beat": 6.31,
+      "type": "bend",
+      "value": 0
+    },
+    {
+      "track": "synth-lead",
+      "beat": 16.21,
+      "type": "bend",
+      "value": -3600
+    },
+    {
+      "track": "synth-lead",
+      "beat": 16.54,
+      "type": "bend",
+      "value": 0
+    }
+  ]
+}

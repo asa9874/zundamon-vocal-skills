@@ -1,0 +1,46 @@
+{
+  "title": "Gm Standard Drums",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -27.56,
+    "true_peak_dbtp": -9.91
+  },
+  "stems": {
+    "gm-standard-drums": {
+      "instrument": "gm-standard-drums",
+      "backend": "sf2",
+      "name": "GeneralUser Standard Kit",
+      "asset": ".assets/GeneralUser-GS.sf2",
+      "source": "GeneralUser GS 2.0.3",
+      "notes": 73,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -9.909,
+      "raw_rms_dbfs": -30.229,
+      "unique_scheduled_onsets": 51,
+      "first_expected_sample": 11520,
+      "first_active_sample": 11540,
+      "first_onset_delta_ms": 0.417,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

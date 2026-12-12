@@ -12,4 +12,6 @@ Choose a musical premise from the brief and agree on what can move. In melody-fi
 3. Write the actual note, chord and instrumental events in the [Song Project](references/song-project.md). Give the lyric writer the held notes, phrase endings and changing meters. Send a completed alignment to vocal-performance, followed by any singing-effects and vocal-mixing.
 4. Use `python zundamon-composition/scripts/song_project.py analyze song.json` to inspect register, durations, pulse placement, chord interaction, motif recurrences and section contrast. Use `export` for arrangement MIDI and `voicevox` for the existing score interface. Audition with the lead and backing. Structural analysis supports decisions about the music.
 
+For sampled or VST3 accompaniment, choose each track's `instrument` from the [catalog](../virtual-instruments/catalog.json), then follow the [rendering guide](../virtual-instruments/README.en.md) to export aligned stems and pass the backing to the VOICEVOX song renderer.
+
 Read [Hooks and groove](references/hooks-and-groove.md) for options when the topline stalls, [Harmony and form](references/harmony-and-form.md) for sectional/arrangement decisions, and [Evidence](references/evidence.md) for what the studies measured.

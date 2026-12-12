@@ -103,15 +103,19 @@ def remaster_from_stems(folder, target):
     return reading
 
 
-def render_project(project, run, folder, target=-17):
+def render_project(project, run, folder, target=-17, *, backing_path=None):
     info = run.info
     score, mapping = voicevox(project, run.rate)
+    accompaniment = backing_audio(project) if backing_path is None else load_audio(backing_path, RATE, 2)
     compiled = compile_score(score, run.rate)
+    planned_seconds = sum(row['frame_length'] for row in compiled['notes']) / run.rate
+    if backing_path is not None and abs(len(accompaniment) / RATE - planned_seconds) > .12:
+        raise ValueError('Backing and VOICEVOX score lengths differ by more than 120 ms. Export the same timeline.')
     plan = review_plan(score)
     query, delivery = apply_plan(native_query(run, compiled), score, compiled, run.rate, plan)
     dry_stereo = synthesize(run, query)
     dry = dry_stereo[:, 0]
-    backing = constant_loudness(backing_audio(project), -24.)
+    backing = constant_loudness(accompaniment, -24.)
     song, mixes, effect = premaster(dry, backing, score)
 
     folder.mkdir(parents=True, exist_ok=True)
@@ -133,6 +137,11 @@ def render_project(project, run, folder, target=-17):
               'effect': effect, 'plate_return_gain': .28, 'mix_profile': 'clean (lead insert only)',
               'lead_target_lufs': -23, 'backing_target_lufs': -24,
               'artifact_sha256': {name: file_hash(folder / name) for name in ('mix.mp3', 'lead-dry.flac', 'backing.flac')}}
+    if backing_path is not None:
+        report['backing_source'] = {'file': backing_path.name, 'sha256': file_hash(backing_path),
+                                    'seconds': round(len(accompaniment) / RATE, 5),
+                                    'voicevox_first_beat_seconds': compiled['notes'][0]['frame_length'] / run.rate,
+                                    'authored_first_beat_seconds': score['leading_seconds']}
     write_json(folder / 'render.json', report)
     return report
 
@@ -140,15 +149,21 @@ def render_project(project, run, folder, target=-17):
 def main():
     parser = command_parser(__doc__)
     parser.add_argument('project', type=Path)
+    parser.add_argument('--backing', type=Path, help='Optional aligned WAV or other FFmpeg-supported instrumental')
     parser.add_argument('--target-lufs', type=float, default=-17)
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     project = read_project(args.project)
     if args.project.resolve() == (args.out / 'project.json').resolve():
         parser.error('Use a separate output folder')
+    if args.backing and args.backing.resolve() in {
+        (args.out / name).resolve() for name in ('backing.flac', 'mix.mp3', 'lead-dry.flac')
+    }:
+        parser.error('Use a separate output folder for renders that load an existing backing')
     with engine_session(args.engine, args.engine_exe, args.out / 'engine.log') as engine:
         info = engine.inspect(args.style, args.teacher)
-        render_project(project, Render(engine, info, args.out / '.voicevox-cache'), args.out, args.target_lufs)
+        render_project(project, Render(engine, info, args.out / '.voicevox-cache'), args.out, args.target_lufs,
+                       backing_path=args.backing)
 
 
 if __name__ == '__main__':

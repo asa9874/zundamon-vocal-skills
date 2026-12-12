@@ -8,8 +8,8 @@
     "title": { "$ref": "#/$defs/id" },
     "end_beat": { "type": "number", "minimum": 0.01, "maximum": 100000 },
     "ppq": { "type": "integer", "minimum": 24, "maximum": 32767, "default": 480 },
-    "leading_seconds": { "type": "number", "exclusiveMinimum": 0, "default": 0.24 },
-    "trailing_seconds": { "type": "number", "exclusiveMinimum": 0, "default": 0.18 },
+    "leading_seconds": { "type": "number", "minimum": 0, "default": 0.24 },
+    "trailing_seconds": { "type": "number", "minimum": 0, "default": 0.18 },
     "tempo_map": {
       "type": "array", "minItems": 1,
       "items": {
@@ -34,7 +34,10 @@
         "type": "object", "required": ["id", "role"],
         "properties": {
           "id": { "$ref": "#/$defs/id" }, "role": { "$ref": "#/$defs/id" },
-          "program": { "$ref": "#/$defs/midi" }, "pan": { "type": "number", "minimum": -1, "maximum": 1 }
+          "program": { "$ref": "#/$defs/midi" }, "pan": { "type": "number", "minimum": -1, "maximum": 1 },
+          "instrument": { "$ref": "#/$defs/id", "description": "Virtual instrument catalog ID" },
+          "gain_db": { "type": "number", "minimum": -90, "maximum": 24 },
+          "latency_ms": { "type": "number", "minimum": 0, "maximum": 2000 }
         }
       }
     },
@@ -59,8 +62,43 @@
           "id": { "$ref": "#/$defs/id" }, "track": { "$ref": "#/$defs/id" },
           "phrase_id": { "$ref": "#/$defs/id" }, "start_beat": { "$ref": "#/$defs/beat" },
           "duration_beats": { "$ref": "#/$defs/duration" }, "midi": { "$ref": "#/$defs/midi" },
-          "velocity": { "type": "number", "minimum": 0.001, "maximum": 1 }
+          "velocity": { "type": "number", "minimum": 0.001, "maximum": 1 },
+          "articulation": { "$ref": "#/$defs/id", "description": "Articulation name supported by the track instrument" }
         }
+      }
+    },
+    "instrument_controls": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["track", "beat", "type"],
+        "properties": {
+          "track": { "$ref": "#/$defs/id" },
+          "beat": { "$ref": "#/$defs/beat" }
+        },
+        "oneOf": [
+          {
+            "required": ["cc", "value"],
+            "properties": {
+              "type": { "const": "cc" }, "cc": { "type": "integer", "minimum": 0, "maximum": 119 },
+              "value": { "$ref": "#/$defs/midi" }
+            }
+          },
+          {
+            "required": ["value"],
+            "properties": { "type": { "const": "bend" }, "value": { "type": "integer", "minimum": -8192, "maximum": 8191 } }
+          },
+          {
+            "required": ["midi"],
+            "properties": { "type": { "const": "keyswitch" }, "midi": { "$ref": "#/$defs/midi" } }
+          },
+          {
+            "required": ["parameter", "value"],
+            "properties": {
+              "type": { "const": "parameter" }, "parameter": { "$ref": "#/$defs/id" },
+              "value": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        ]
       }
     },
     "lyrics": {

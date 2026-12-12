@@ -1,0 +1,46 @@
+{
+  "title": "Gm Overdrive",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -27.19,
+    "true_peak_dbtp": -13.32
+  },
+  "stems": {
+    "gm-overdrive": {
+      "instrument": "gm-overdrive",
+      "backend": "sf2",
+      "name": "GeneralUser Overdrive Guitar",
+      "asset": ".assets/GeneralUser-GS.sf2",
+      "source": "GeneralUser GS 2.0.3",
+      "notes": 60,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 4,
+      "same_pitch_overlaps_resolved": 1,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -13.323,
+      "raw_rms_dbfs": -31.636,
+      "unique_scheduled_onsets": 60,
+      "first_expected_sample": 14187,
+      "first_active_sample": 14255,
+      "first_onset_delta_ms": 1.417,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

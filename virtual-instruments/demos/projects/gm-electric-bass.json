@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "title": "Gm Electric Bass",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "gm-electric-bass",
+      "role": "instrument",
+      "instrument": "gm-electric-bass"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "gm-electric-bass",
+      "midi": 33,
+      "start_beat": 0.0,
+      "duration_beats": 0.6,
+      "velocity": 0.9
+    },
+    {
+      "id": "vi-0001",
+      "track": "gm-electric-bass",
+      "midi": 33,
+      "start_beat": 0.73,
+      "duration_beats": 0.29,
+      "velocity": 0.63
+    },
+    {
+      "id": "vi-0002",
+      "track": "gm-electric-bass",
+      "midi": 40,
+      "start_beat": 1.5,
+      "duration_beats": 0.46,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0003",
+      "track": "gm-electric-bass",
+      "midi": 43,
+      "start_beat": 2.13,
+      "duration_beats": 0.38,
+      "velocity": 0.73
+    },
+    {
+      "id": "vi-0004",
+      "track": "gm-electric-bass",
+      "midi": 36,
+      "start_beat": 3.0,
+      "duration_beats": 0.76,
+      "velocity": 0.82
+    },
+    {
+      "id": "vi-0005",
+      "track": "gm-electric-bass",
+      "midi": 41,
+      "start_beat": 4.0,
+      "duration_beats": 0.6,
+      "velocity": 0.9
+    },
+    {
+      "id": "vi-0006",
+      "track": "gm-electric-bass",
+      "midi": 41,
+      "start_beat": 4.73,
+      "duration_beats": 0.29,
+      "velocity": 0.63
+    },
+    {
+      "id": "vi-0007",
+      "track": "gm-electric-bass",
+      "midi": 45,
+      "start_beat": 5.5,
+      "duration_beats": 0.46,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0008",
+      "track": "gm-electric-bass",
+      "midi": 43,
+      "start_beat": 6.13,
+      "duration_beats": 0.38,
+      "velocity": 0.73
+    },
+    {
+      "id": "vi-0009",
+      "track": "gm-electric-bass",
+      "midi": 40,
+      "start_beat": 7.0,
+      "duration_beats": 0.76,
+      "velocity": 0.82
+    },
+    {
+      "id": "vi-0010",
+      "track": "gm-electric-bass",
+      "midi": 31,
+      "start_beat": 8.0,
+      "duration_beats": 0.6,
+      "velocity": 0.9
+    },
+    {
+      "id": "vi-0011",
+      "track": "gm-electric-bass",
+      "midi": 38,
+      "start_beat": 8.73,
+      "duration_beats": 0.29,
+      "velocity": 0.63
+    },
+    {
+      "id": "vi-0012",
+      "track": "gm-electric-bass",
+      "midi": 40,
+      "start_beat": 9.5,
+      "duration_beats": 0.46,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0013",
+      "track": "gm-electric-bass",
+      "midi": 43,
+      "start_beat": 10.129999999999999,
+      "duration_beats": 0.38,
+      "velocity": 0.73
+    },
+    {
+      "id": "vi-0014",
+      "track": "gm-electric-bass",
+      "midi": 38,
+      "start_beat": 11.0,
+      "duration_beats": 0.76,
+      "velocity": 0.82
+    },
+    {
+      "id": "vi-0015",
+      "track": "gm-electric-bass",
+      "midi": 31,
+      "start_beat": 12.0,
+      "duration_beats": 0.6,
+      "velocity": 0.9
+    },
+    {
+      "id": "vi-0016",
+      "track": "gm-electric-bass",
+      "midi": 35,
+      "start_beat": 12.73,
+      "duration_beats": 0.29,
+      "velocity": 0.63
+    },
+    {
+      "id": "vi-0017",
+      "track": "gm-electric-bass",
+      "midi": 38,
+      "start_beat": 13.5,
+      "duration_beats": 0.46,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0018",
+      "track": "gm-electric-bass",
+      "midi": 41,
+      "start_beat": 14.129999999999999,
+      "duration_beats": 0.38,
+      "velocity": 0.73
+    },
+    {
+      "id": "vi-0019",
+      "track": "gm-electric-bass",
+      "midi": 40,
+      "start_beat": 15.0,
+      "duration_beats": 0.76,
+      "velocity": 0.82
+    },
+    {
+      "id": "vi-0020",
+      "track": "gm-electric-bass",
+      "midi": 33,
+      "start_beat": 16.0,
+      "duration_beats": 0.6,
+      "velocity": 0.9
+    },
+    {
+      "id": "vi-0021",
+      "track": "gm-electric-bass",
+      "midi": 36,
+      "start_beat": 16.73,
+      "duration_beats": 0.29,
+      "velocity": 0.63
+    },
+    {
+      "id": "vi-0022",
+      "track": "gm-electric-bass",
+      "midi": 40,
+      "start_beat": 17.5,
+      "duration_beats": 0.46,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0023",
+      "track": "gm-electric-bass",
+      "midi": 45,
+      "start_beat": 18.13,
+      "duration_beats": 0.38,
+      "velocity": 0.73
+    },
+    {
+      "id": "vi-0024",
+      "track": "gm-electric-bass",
+      "midi": 33,
+      "start_beat": 19.0,
+      "duration_beats": 0.76,
+      "velocity": 0.82
+    }
+  ],
+  "instrument_controls": []
+}

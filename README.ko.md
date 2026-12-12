@@ -69,6 +69,7 @@ LLM이 악보, 일본어 가사와 반주를 읽고 가창 타이밍, 음의 끝
 | 원하는 작업 | 입력 | 사용 안내 |
 | --- | --- | --- |
 | 작곡 | 창작 요구사항, 기존 가사 또는 악보 | [작곡 스킬](zundamon-composition/SKILL.md) · [Song Project와 MIDI](zundamon-composition/references/song-project.md) |
+| 가상악기 반주 | Song Project 또는 MIDI | [설치·렌더링](virtual-instruments/README.md) · [개별 악기·J-POP 데모](virtual-instruments/demos/README.md) |
 | 일본어 작사 | 창작 요구사항 또는 멜로디 | [작사 스킬](zundamon-lyric-writing/SKILL.md) · [모라와 음표 정렬](zundamon-lyric-writing/references/text-setting.md) |
 | 가창 연출 | 모라 단위 가창 악보, 선택적으로 반주 | [가창 연출 스킬](zundamon-vocal-performance/SKILL.md) · [파라미터와 실행 방법](zundamon-vocal-performance/references/parameters.md) |
 | 보컬 믹싱 | 보컬 WAV, 선택적으로 악보·반주·보컬 스템 | [보컬 믹싱 시작하기](zundamon-vocal-mixing/README.md) · [기존 믹스와 새 믹스 비교 MP3](mixing-demos/research/README.md) |

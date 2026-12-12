@@ -1,0 +1,614 @@
+{
+  "version": 1,
+  "title": "Electronic Drums",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "electronic-drums",
+      "role": "drums",
+      "instrument": "electronic-drums"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 0.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0001",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 0.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0002",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 1.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0003",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 1.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0004",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 2.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0005",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 2.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0006",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 3.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0007",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 3.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0008",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 0,
+      "duration_beats": 0.19,
+      "velocity": 0.88
+    },
+    {
+      "id": "vi-0009",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 1.75,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0010",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 2.5,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0011",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 1,
+      "duration_beats": 0.15,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0012",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 3,
+      "duration_beats": 0.15,
+      "velocity": 0.81
+    },
+    {
+      "id": "vi-0013",
+      "track": "electronic-drums",
+      "midi": 49,
+      "start_beat": 0,
+      "duration_beats": 0.18,
+      "velocity": 0.69
+    },
+    {
+      "id": "vi-0014",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 4.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0015",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 4.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0016",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 5.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0017",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 5.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0018",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 6.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0019",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 6.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0020",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 7.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0021",
+      "track": "electronic-drums",
+      "midi": 46,
+      "start_beat": 7.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0022",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 4,
+      "duration_beats": 0.19,
+      "velocity": 0.88
+    },
+    {
+      "id": "vi-0023",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 5.75,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0024",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 6.5,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0025",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 5,
+      "duration_beats": 0.15,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0026",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 7,
+      "duration_beats": 0.15,
+      "velocity": 0.81
+    },
+    {
+      "id": "vi-0027",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 8.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0028",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 8.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0029",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 9.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0030",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 9.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0031",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 10.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0032",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 10.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0033",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 11.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0034",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 11.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0035",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 8,
+      "duration_beats": 0.19,
+      "velocity": 0.88
+    },
+    {
+      "id": "vi-0036",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 9.75,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0037",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 10.5,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0038",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 9,
+      "duration_beats": 0.15,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0039",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 11,
+      "duration_beats": 0.15,
+      "velocity": 0.81
+    },
+    {
+      "id": "vi-0040",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 12.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0041",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 12.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0042",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 13.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0043",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 13.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0044",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 14.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0045",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 14.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0046",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 15.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0047",
+      "track": "electronic-drums",
+      "midi": 46,
+      "start_beat": 15.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0048",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 12,
+      "duration_beats": 0.19,
+      "velocity": 0.88
+    },
+    {
+      "id": "vi-0049",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 13.75,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0050",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 14.5,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0051",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 13,
+      "duration_beats": 0.15,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0052",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 15,
+      "duration_beats": 0.15,
+      "velocity": 0.81
+    },
+    {
+      "id": "vi-0053",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 16.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0054",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 16.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0055",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 17.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0056",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 17.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0057",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 18.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0058",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 18.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0059",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 19.0,
+      "duration_beats": 0.14,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0060",
+      "track": "electronic-drums",
+      "midi": 42,
+      "start_beat": 19.518,
+      "duration_beats": 0.14,
+      "velocity": 0.5
+    },
+    {
+      "id": "vi-0061",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 16,
+      "duration_beats": 0.19,
+      "velocity": 0.88
+    },
+    {
+      "id": "vi-0062",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 17.75,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0063",
+      "track": "electronic-drums",
+      "midi": 36,
+      "start_beat": 18.5,
+      "duration_beats": 0.19,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0064",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 17,
+      "duration_beats": 0.15,
+      "velocity": 0.76
+    },
+    {
+      "id": "vi-0065",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 19,
+      "duration_beats": 0.15,
+      "velocity": 0.81
+    },
+    {
+      "id": "vi-0066",
+      "track": "electronic-drums",
+      "midi": 49,
+      "start_beat": 16,
+      "duration_beats": 0.18,
+      "velocity": 0.69
+    },
+    {
+      "id": "vi-0067",
+      "track": "electronic-drums",
+      "midi": 38,
+      "start_beat": 18.5,
+      "duration_beats": 0.15,
+      "velocity": 0.68
+    },
+    {
+      "id": "vi-0068",
+      "track": "electronic-drums",
+      "midi": 50,
+      "start_beat": 18.735,
+      "duration_beats": 0.15,
+      "velocity": 0.7150000000000001
+    },
+    {
+      "id": "vi-0069",
+      "track": "electronic-drums",
+      "midi": 48,
+      "start_beat": 18.97,
+      "duration_beats": 0.15,
+      "velocity": 0.75
+    },
+    {
+      "id": "vi-0070",
+      "track": "electronic-drums",
+      "midi": 47,
+      "start_beat": 19.205,
+      "duration_beats": 0.15,
+      "velocity": 0.785
+    },
+    {
+      "id": "vi-0071",
+      "track": "electronic-drums",
+      "midi": 45,
+      "start_beat": 19.44,
+      "duration_beats": 0.15,
+      "velocity": 0.8200000000000001
+    },
+    {
+      "id": "vi-0072",
+      "track": "electronic-drums",
+      "midi": 43,
+      "start_beat": 19.675,
+      "duration_beats": 0.15,
+      "velocity": 0.8550000000000001
+    }
+  ],
+  "instrument_controls": []
+}

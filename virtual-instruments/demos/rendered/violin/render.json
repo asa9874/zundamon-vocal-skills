@@ -1,0 +1,48 @@
+{
+  "title": "Violin",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -32.68,
+    "true_peak_dbtp": -22.09
+  },
+  "stems": {
+    "violin": {
+      "instrument": "violin",
+      "backend": "sfz",
+      "name": "VPO Solo Violin Performance",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/1st-violin-SOLO-PERF-KS-C2.sfz",
+      "source": "Virtual Playing Orchestra 3.3",
+      "notes": 12,
+      "keyswitches": 12,
+      "controllers": [
+        1
+      ],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -22.086,
+      "raw_rms_dbfs": -38.189,
+      "unique_scheduled_onsets": 12,
+      "first_expected_sample": 15253,
+      "first_active_sample": 15958,
+      "first_onset_delta_ms": 14.688,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

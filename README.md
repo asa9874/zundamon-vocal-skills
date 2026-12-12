@@ -69,6 +69,7 @@ Compare 18 dialogue pairs and 5 singing pairs. Each row uses the same VOICEVOX p
 | Task | Input | Guide |
 | --- | --- | --- |
 | Composition | Brief, existing lyrics or score | [Composition skill](zundamon-composition/SKILL.md) · [Song Project and MIDI](zundamon-composition/references/song-project.md) |
+| Sampled instruments and VST3 accompaniment | Song Project or MIDI | [Rendering guide](virtual-instruments/README.en.md) · [Instrument and J-POP demos](virtual-instruments/demos/README.md) |
 | Japanese lyric writing | Brief or melody | [Lyric writing skill](zundamon-lyric-writing/SKILL.md) · [Text-setting and morae](zundamon-lyric-writing/references/text-setting.md) |
 | Singing performance | Mora-aligned score and optional backing | [Vocal performance skill](zundamon-vocal-performance/SKILL.md) · [Performance plan and commands](zundamon-vocal-performance/references/parameters.md) |
 | Vocal mixing | Vocal WAV, optional score, backing and supporting stems | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Legacy vs. planned mix MP3s](mixing-demos/research/README.en.md) |
