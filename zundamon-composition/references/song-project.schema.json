@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zundamon Song Project",
+  "type": "object",
+  "required": ["version", "title", "end_beat", "tempo_map", "meter_map", "tracks", "notes"],
+  "properties": {
+    "version": { "const": 1 },
+    "title": { "$ref": "#/$defs/id" },
+    "end_beat": { "type": "number", "minimum": 0.01, "maximum": 100000 },
+    "ppq": { "type": "integer", "minimum": 24, "maximum": 32767, "default": 480 },
+    "leading_seconds": { "type": "number", "exclusiveMinimum": 0, "default": 0.24 },
+    "trailing_seconds": { "type": "number", "exclusiveMinimum": 0, "default": 0.18 },
+    "tempo_map": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["beat", "bpm"],
+        "properties": { "beat": { "$ref": "#/$defs/beat" }, "bpm": { "type": "number", "minimum": 4, "maximum": 600 } }
+      }
+    },
+    "meter_map": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "required": ["beat", "numerator", "denominator"],
+        "properties": {
+          "beat": { "$ref": "#/$defs/beat" },
+          "numerator": { "type": "integer", "minimum": 1, "maximum": 255 },
+          "denominator": { "enum": [1, 2, 4, 8, 16, 32] }
+        }
+      }
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "role"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" }, "role": { "$ref": "#/$defs/id" },
+          "program": { "$ref": "#/$defs/midi" }, "pan": { "type": "number", "minimum": -1, "maximum": 1 }
+        }
+      }
+    },
+    "sections": { "type": "array", "items": { "$ref": "#/$defs/span" } },
+    "phrases": { "type": "array", "items": { "$ref": "#/$defs/span" } },
+    "chords": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "start_beat", "duration_beats", "symbol", "bass_midi"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" }, "start_beat": { "$ref": "#/$defs/beat" },
+          "duration_beats": { "$ref": "#/$defs/duration" }, "symbol": { "type": "string" },
+          "bass_midi": { "$ref": "#/$defs/midi" }, "voicing": { "type": "array", "items": { "$ref": "#/$defs/midi" } }
+        }
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "track", "start_beat", "duration_beats", "midi"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" }, "track": { "$ref": "#/$defs/id" },
+          "phrase_id": { "$ref": "#/$defs/id" }, "start_beat": { "$ref": "#/$defs/beat" },
+          "duration_beats": { "$ref": "#/$defs/duration" }, "midi": { "$ref": "#/$defs/midi" },
+          "velocity": { "type": "number", "minimum": 0.001, "maximum": 1 }
+        }
+      }
+    },
+    "lyrics": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "phrase_id", "ja"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" }, "phrase_id": { "$ref": "#/$defs/id" },
+          "ja": { "type": "string" }, "reading": { "type": "string" }, "ko": { "type": "string" },
+          "accent": { "type": "string", "pattern": "^[HL?]*$" }
+        }
+      }
+    },
+    "alignments": {
+      "type": "array",
+      "items": {
+        "type": "object", "required": ["id", "lyric_id", "note_ids", "mora_indices", "mode"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" }, "lyric_id": { "$ref": "#/$defs/id" },
+          "note_ids": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" } },
+          "mora_indices": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 0 } },
+          "mode": { "enum": ["single", "split", "melisma"] },
+          "subnote_beats": { "type": "array", "minItems": 2, "items": { "$ref": "#/$defs/duration" } }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "minLength": 1 },
+    "beat": { "type": "number", "minimum": 0 },
+    "duration": { "type": "number", "exclusiveMinimum": 0 },
+    "midi": { "type": "integer", "minimum": 0, "maximum": 127 },
+    "span": {
+      "type": "object", "required": ["id", "start_beat", "end_beat"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" }, "start_beat": { "$ref": "#/$defs/beat" },
+        "end_beat": { "$ref": "#/$defs/beat" }, "section_id": { "$ref": "#/$defs/id" }
+      }
+    }
+  }
+}

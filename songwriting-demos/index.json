@@ -1,0 +1,2670 @@
+{
+  "pairs": [
+    {
+      "family": "composition",
+      "slug": "kawaii",
+      "genre": "밝고 귀여운 보컬로이드 팝",
+      "bpm": 128,
+      "base": "tracks/composition/kawaii",
+      "takes": [
+        {
+          "side": "a",
+          "title": "あしたのボタン",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -3.11,
+            "crest_db": 16.73,
+            "active_100ms_rms_p90_minus_p10_db": 9.37,
+            "stereo_correlation": 0.9389,
+            "side_to_mid_rms_db": -15.01,
+            "mono_fold_vs_stereo_rms_db": -0.13,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 140,
+            "range": [
+              62,
+              78
+            ],
+            "tessitura_p05_p50_p95": [
+              62.0,
+              69.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2344,
+              0.3516,
+              0.9375
+            ],
+            "notes_per_second": 1.556,
+            "unoccupied_beat_fraction": 0.266,
+            "onset_subdivision_counts": {
+              "0.0": 78,
+              "0.75": 14,
+              "0.5": 45,
+              "0.25": 3
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 20,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "あしたのボタン",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -3.12,
+            "crest_db": 16.76,
+            "active_100ms_rms_p90_minus_p10_db": 7.77,
+            "stereo_correlation": 0.9119,
+            "side_to_mid_rms_db": -13.36,
+            "mono_fold_vs_stereo_rms_db": -0.2,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 140,
+            "range": [
+              62,
+              78
+            ],
+            "tessitura_p05_p50_p95": [
+              64.0,
+              69.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2344,
+              0.3516,
+              0.9375
+            ],
+            "notes_per_second": 1.556,
+            "unoccupied_beat_fraction": 0.26,
+            "onset_subdivision_counts": {
+              "0.0": 86,
+              "0.5": 54
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 20,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "1e9ac027aa8fa1c4084dd027d66aa4c9f9ea7bc61c7f5573a428787a5ebe69f8",
+      "blind_order": "ba"
+    },
+    {
+      "family": "composition",
+      "slug": "j-pop",
+      "genre": "감성적인 J-POP",
+      "bpm": 112,
+      "base": "tracks/composition/j-pop",
+      "takes": [
+        {
+          "side": "a",
+          "title": "最後の灯り",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.94,
+            "crest_db": 16.63,
+            "active_100ms_rms_p90_minus_p10_db": 6.9,
+            "stereo_correlation": 0.9841,
+            "side_to_mid_rms_db": -20.97,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 148,
+            "range": [
+              55,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              59.0,
+              67.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1339,
+              0.2679,
+              1.0714
+            ],
+            "notes_per_second": 1.644,
+            "unoccupied_beat_fraction": 0.238,
+            "onset_subdivision_counts": {
+              "0.5": 53,
+              "0.75": 14,
+              "0.0": 77,
+              "0.25": 4
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "最後の灯り",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.41,
+            "crest_db": 18.06,
+            "active_100ms_rms_p90_minus_p10_db": 8.73,
+            "stereo_correlation": 0.9855,
+            "side_to_mid_rms_db": -21.35,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 148,
+            "range": [
+              59,
+              79
+            ],
+            "tessitura_p05_p50_p95": [
+              61.35,
+              67.0,
+              75.65
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2679,
+              0.2679,
+              0.8839
+            ],
+            "notes_per_second": 1.644,
+            "unoccupied_beat_fraction": 0.295,
+            "onset_subdivision_counts": {
+              "0.0": 75,
+              "0.5": 73
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "ea58e047894dbf139576cd27b0192043e69985940f8a2d553426a6cce78d98e0",
+      "blind_order": "ba"
+    },
+    {
+      "family": "composition",
+      "slug": "anime",
+      "genre": "애니송",
+      "bpm": 152,
+      "base": "tracks/composition/anime",
+      "takes": [
+        {
+          "side": "a",
+          "title": "ホームの先へ",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -3.72,
+            "crest_db": 16.16,
+            "active_100ms_rms_p90_minus_p10_db": 7.18,
+            "stereo_correlation": 0.9474,
+            "side_to_mid_rms_db": -15.68,
+            "mono_fold_vs_stereo_rms_db": -0.12,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 185,
+            "range": [
+              61,
+              81
+            ],
+            "tessitura_p05_p50_p95": [
+              63.0,
+              73.0,
+              80.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.0987,
+              0.1974,
+              0.7895
+            ],
+            "notes_per_second": 2.092,
+            "unoccupied_beat_fraction": 0.27,
+            "onset_subdivision_counts": {
+              "0.0": 104,
+              "0.75": 13,
+              "0.25": 6,
+              "0.5": 62
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ホームの先へ",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.33,
+            "crest_db": 17.37,
+            "active_100ms_rms_p90_minus_p10_db": 9.13,
+            "stereo_correlation": 0.9293,
+            "side_to_mid_rms_db": -14.34,
+            "mono_fold_vs_stereo_rms_db": -0.16,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 185,
+            "range": [
+              64,
+              80
+            ],
+            "tessitura_p05_p50_p95": [
+              66.0,
+              73.0,
+              78.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1974,
+              0.1974,
+              0.7105
+            ],
+            "notes_per_second": 2.092,
+            "unoccupied_beat_fraction": 0.319,
+            "onset_subdivision_counts": {
+              "0.0": 99,
+              "0.5": 86
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "156315a9ba5f7ccb282a80adb07d06e8eabfb669cdd1d73a5b7bf14b14891724",
+      "blind_order": "ab"
+    },
+    {
+      "family": "composition",
+      "slug": "ballad",
+      "genre": "파워 발라드",
+      "bpm": 80,
+      "base": "tracks/composition/ballad",
+      "takes": [
+        {
+          "side": "a",
+          "title": "朝の茶碗",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.53,
+            "true_peak_dbtp": -2.53,
+            "crest_db": 17.36,
+            "active_100ms_rms_p90_minus_p10_db": 7.75,
+            "stereo_correlation": 0.8515,
+            "side_to_mid_rms_db": -10.96,
+            "mono_fold_vs_stereo_rms_db": -0.34,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 107,
+            "range": [
+              57,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              60.6,
+              70.0,
+              79.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.375,
+              1.5
+            ],
+            "notes_per_second": 1.189,
+            "unoccupied_beat_fraction": 0.246,
+            "onset_subdivision_counts": {
+              "0.5": 35,
+              "0.0": 61,
+              "0.75": 8,
+              "0.25": 3
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 12,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "朝の茶碗",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.54,
+            "true_peak_dbtp": -1.12,
+            "crest_db": 18.56,
+            "active_100ms_rms_p90_minus_p10_db": 7.09,
+            "stereo_correlation": 0.8713,
+            "side_to_mid_rms_db": -11.62,
+            "mono_fold_vs_stereo_rms_db": -0.29,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 107,
+            "range": [
+              57,
+              79
+            ],
+            "tessitura_p05_p50_p95": [
+              60.6,
+              70.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.375,
+              0.375,
+              1.275
+            ],
+            "notes_per_second": 1.189,
+            "unoccupied_beat_fraction": 0.3,
+            "onset_subdivision_counts": {
+              "0.0": 56,
+              "0.5": 51
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 12,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "403edecded7ac1be673a3d206afc97e61a19478e106cf0847282e8b55e23aef4",
+      "blind_order": "ab"
+    },
+    {
+      "family": "composition",
+      "slug": "denpa",
+      "genre": "전파송",
+      "bpm": 160,
+      "base": "tracks/composition/denpa",
+      "takes": [
+        {
+          "side": "a",
+          "title": "ぴょの自販機",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -3.89,
+            "crest_db": 15.86,
+            "active_100ms_rms_p90_minus_p10_db": 10.05,
+            "stereo_correlation": 0.9564,
+            "side_to_mid_rms_db": -16.51,
+            "mono_fold_vs_stereo_rms_db": -0.1,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 184,
+            "range": [
+              64,
+              85
+            ],
+            "tessitura_p05_p50_p95": [
+              65.0,
+              76.0,
+              83.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.0938,
+              0.1875,
+              0.75
+            ],
+            "notes_per_second": 2.044,
+            "unoccupied_beat_fraction": 0.335,
+            "onset_subdivision_counts": {
+              "0.0": 87,
+              "0.75": 17,
+              "0.5": 72,
+              "0.25": 8
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 23,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ぴょの自販機",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.83,
+            "crest_db": 18.17,
+            "active_100ms_rms_p90_minus_p10_db": 12.23,
+            "stereo_correlation": 0.9677,
+            "side_to_mid_rms_db": -17.85,
+            "mono_fold_vs_stereo_rms_db": -0.07,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 184,
+            "range": [
+              67,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              69.0,
+              76.0,
+              80.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.1875,
+              0.5625
+            ],
+            "notes_per_second": 2.044,
+            "unoccupied_beat_fraction": 0.387,
+            "onset_subdivision_counts": {
+              "0.0": 98,
+              "0.5": 86
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 23,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "df3d2a30b451989301523d1bac9792a971c7b62d0a9e59745138f858af8acfe3",
+      "blind_order": "ab"
+    },
+    {
+      "family": "composition",
+      "slug": "rock",
+      "genre": "J-Rock",
+      "bpm": 144,
+      "base": "tracks/composition/rock",
+      "takes": [
+        {
+          "side": "a",
+          "title": "白いドア",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.68,
+            "crest_db": 16.96,
+            "active_100ms_rms_p90_minus_p10_db": 7.25,
+            "stereo_correlation": 0.927,
+            "side_to_mid_rms_db": -14.19,
+            "mono_fold_vs_stereo_rms_db": -0.16,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 177,
+            "range": [
+              57,
+              79
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              71.0,
+              79.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1042,
+              0.2083,
+              0.8333
+            ],
+            "notes_per_second": 1.967,
+            "unoccupied_beat_fraction": 0.289,
+            "onset_subdivision_counts": {
+              "0.0": 87,
+              "0.25": 10,
+              "0.5": 69,
+              "0.75": 11
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 21,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "白いドア",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.66,
+            "crest_db": 17.84,
+            "active_100ms_rms_p90_minus_p10_db": 8.77,
+            "stereo_correlation": 0.9267,
+            "side_to_mid_rms_db": -14.15,
+            "mono_fold_vs_stereo_rms_db": -0.16,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 177,
+            "range": [
+              59,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              64.0,
+              71.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.2083,
+              0.8333
+            ],
+            "notes_per_second": 1.967,
+            "unoccupied_beat_fraction": 0.35,
+            "onset_subdivision_counts": {
+              "0.0": 93,
+              "0.5": 84
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 21,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "d98db92d8d5dc0c57d80b0aa566837dd1871d357e92c26e2e1a18c0ab63600d8",
+      "blind_order": "ab"
+    },
+    {
+      "family": "composition",
+      "slug": "jazz-rnb",
+      "genre": "재즈/R&B",
+      "bpm": 96,
+      "base": "tracks/composition/jazz-rnb",
+      "takes": [
+        {
+          "side": "a",
+          "title": "返事までの間",
+          "seconds": 92.2156,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.43,
+            "crest_db": 17.21,
+            "active_100ms_rms_p90_minus_p10_db": 9.14,
+            "stereo_correlation": 0.9835,
+            "side_to_mid_rms_db": -20.74,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 132,
+            "range": [
+              57,
+              74
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              67.0,
+              72.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.4167,
+              0.8333
+            ],
+            "notes_per_second": 1.467,
+            "unoccupied_beat_fraction": 0.293,
+            "onset_subdivision_counts": {
+              "0.0": 73,
+              "0.333": 39,
+              "0.667": 18,
+              "0.5": 2
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 14,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "返事までの間",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.18,
+            "crest_db": 17.1,
+            "active_100ms_rms_p90_minus_p10_db": 10.57,
+            "stereo_correlation": 0.9831,
+            "side_to_mid_rms_db": -20.55,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 132,
+            "range": [
+              57,
+              72
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              65.0,
+              70.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.4167,
+              0.9792
+            ],
+            "notes_per_second": 1.467,
+            "unoccupied_beat_fraction": 0.389,
+            "onset_subdivision_counts": {
+              "0.667": 45,
+              "0.0": 69,
+              "0.333": 18
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 14,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "382b7681d0bf57bd9c4c2c504ae15a32c747a50f56ed959a7a8e33d31d283538",
+      "blind_order": "ab"
+    },
+    {
+      "family": "lyrics",
+      "slug": "kawaii",
+      "genre": "밝고 귀여운 보컬로이드 팝",
+      "bpm": 128,
+      "base": "tracks/lyrics/kawaii",
+      "takes": [
+        {
+          "side": "a",
+          "title": "明日のぶん",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.45,
+            "crest_db": 17.11,
+            "active_100ms_rms_p90_minus_p10_db": 10.99,
+            "stereo_correlation": 0.9661,
+            "side_to_mid_rms_db": -17.63,
+            "mono_fold_vs_stereo_rms_db": -0.07,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 140,
+            "range": [
+              61,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              63.9,
+              69.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2344,
+              0.4688,
+              0.9375
+            ],
+            "notes_per_second": 1.556,
+            "unoccupied_beat_fraction": 0.268,
+            "onset_subdivision_counts": {
+              "0.0": 87,
+              "0.5": 53
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 20,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "あしたの予約",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.79,
+            "crest_db": 17.79,
+            "active_100ms_rms_p90_minus_p10_db": 10.9,
+            "stereo_correlation": 0.9666,
+            "side_to_mid_rms_db": -17.7,
+            "mono_fold_vs_stereo_rms_db": -0.07,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 140,
+            "range": [
+              61,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              63.9,
+              69.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2344,
+              0.4688,
+              0.9375
+            ],
+            "notes_per_second": 1.556,
+            "unoccupied_beat_fraction": 0.268,
+            "onset_subdivision_counts": {
+              "0.0": 87,
+              "0.5": 53
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 20,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "1e9ac027aa8fa1c4084dd027d66aa4c9f9ea7bc61c7f5573a428787a5ebe69f8",
+      "blind_order": "ab"
+    },
+    {
+      "family": "lyrics",
+      "slug": "j-pop",
+      "genre": "감성적인 J-POP",
+      "bpm": 112,
+      "base": "tracks/lyrics/j-pop",
+      "takes": [
+        {
+          "side": "a",
+          "title": "波の先から",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.61,
+            "crest_db": 16.97,
+            "active_100ms_rms_p90_minus_p10_db": 7.58,
+            "stereo_correlation": 0.9862,
+            "side_to_mid_rms_db": -21.58,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 148,
+            "range": [
+              57,
+              74
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              66.5,
+              71.65
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2679,
+              0.2679,
+              0.8036
+            ],
+            "notes_per_second": 1.644,
+            "unoccupied_beat_fraction": 0.286,
+            "onset_subdivision_counts": {
+              "0.5": 71,
+              "0.0": 77
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "窓の向こうの僕",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.05,
+            "crest_db": 17.57,
+            "active_100ms_rms_p90_minus_p10_db": 7.71,
+            "stereo_correlation": 0.9861,
+            "side_to_mid_rms_db": -21.54,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 148,
+            "range": [
+              57,
+              74
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              66.5,
+              71.65
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2679,
+              0.2679,
+              0.8036
+            ],
+            "notes_per_second": 1.644,
+            "unoccupied_beat_fraction": 0.286,
+            "onset_subdivision_counts": {
+              "0.5": 71,
+              "0.0": 77
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "ea58e047894dbf139576cd27b0192043e69985940f8a2d553426a6cce78d98e0",
+      "blind_order": "ba"
+    },
+    {
+      "family": "lyrics",
+      "slug": "anime",
+      "genre": "애니송",
+      "bpm": 152,
+      "base": "tracks/lyrics/anime",
+      "takes": [
+        {
+          "side": "a",
+          "title": "ふたり分の床",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.07,
+            "crest_db": 17.86,
+            "active_100ms_rms_p90_minus_p10_db": 7.5,
+            "stereo_correlation": 0.9115,
+            "side_to_mid_rms_db": -13.34,
+            "mono_fold_vs_stereo_rms_db": -0.2,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 185,
+            "range": [
+              61,
+              78
+            ],
+            "tessitura_p05_p50_p95": [
+              63.0,
+              69.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1974,
+              0.1974,
+              0.7105
+            ],
+            "notes_per_second": 2.092,
+            "unoccupied_beat_fraction": 0.299,
+            "onset_subdivision_counts": {
+              "0.5": 94,
+              "0.0": 91
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "君の手袋",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.33,
+            "crest_db": 18.53,
+            "active_100ms_rms_p90_minus_p10_db": 7.4,
+            "stereo_correlation": 0.9134,
+            "side_to_mid_rms_db": -13.44,
+            "mono_fold_vs_stereo_rms_db": -0.19,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 185,
+            "range": [
+              61,
+              78
+            ],
+            "tessitura_p05_p50_p95": [
+              63.0,
+              69.0,
+              76.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1974,
+              0.1974,
+              0.7105
+            ],
+            "notes_per_second": 2.092,
+            "unoccupied_beat_fraction": 0.299,
+            "onset_subdivision_counts": {
+              "0.5": 94,
+              "0.0": 91
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "156315a9ba5f7ccb282a80adb07d06e8eabfb669cdd1d73a5b7bf14b14891724",
+      "blind_order": "ba"
+    },
+    {
+      "family": "lyrics",
+      "slug": "ballad",
+      "genre": "파워 발라드",
+      "bpm": 80,
+      "base": "tracks/lyrics/ballad",
+      "takes": [
+        {
+          "side": "a",
+          "title": "湯気ごと",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.88,
+            "true_peak_dbtp": -2.61,
+            "crest_db": 17.73,
+            "active_100ms_rms_p90_minus_p10_db": 7.64,
+            "stereo_correlation": 0.8458,
+            "side_to_mid_rms_db": -10.78,
+            "mono_fold_vs_stereo_rms_db": -0.35,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 107,
+            "range": [
+              57,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              58.0,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.375,
+              0.375,
+              1.125
+            ],
+            "notes_per_second": 1.189,
+            "unoccupied_beat_fraction": 0.283,
+            "onset_subdivision_counts": {
+              "0.0": 54,
+              "0.5": 53
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 12,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "欠けたままの朝",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.88,
+            "true_peak_dbtp": -1.44,
+            "crest_db": 18.96,
+            "active_100ms_rms_p90_minus_p10_db": 7.67,
+            "stereo_correlation": 0.8429,
+            "side_to_mid_rms_db": -10.69,
+            "mono_fold_vs_stereo_rms_db": -0.36,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 107,
+            "range": [
+              57,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              58.0,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.375,
+              0.375,
+              1.125
+            ],
+            "notes_per_second": 1.189,
+            "unoccupied_beat_fraction": 0.283,
+            "onset_subdivision_counts": {
+              "0.0": 54,
+              "0.5": 53
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 12,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "403edecded7ac1be673a3d206afc97e61a19478e106cf0847282e8b55e23aef4",
+      "blind_order": "ba"
+    },
+    {
+      "family": "lyrics",
+      "slug": "denpa",
+      "genre": "전파송",
+      "bpm": 160,
+      "base": "tracks/lyrics/denpa",
+      "takes": [
+        {
+          "side": "a",
+          "title": "罰金まで「ぽ」で",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -16.99,
+            "true_peak_dbtp": -1.94,
+            "crest_db": 17.73,
+            "active_100ms_rms_p90_minus_p10_db": 11.55,
+            "stereo_correlation": 0.9762,
+            "side_to_mid_rms_db": -19.2,
+            "mono_fold_vs_stereo_rms_db": -0.05,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 184,
+            "range": [
+              62,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              62.3,
+              70.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.1875,
+              0.5625
+            ],
+            "notes_per_second": 2.044,
+            "unoccupied_beat_fraction": 0.342,
+            "onset_subdivision_counts": {
+              "0.5": 88,
+              "0.0": 96
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 23,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ぽこはお一人さままで",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -16.99,
+            "true_peak_dbtp": -2.1,
+            "crest_db": 17.52,
+            "active_100ms_rms_p90_minus_p10_db": 11.42,
+            "stereo_correlation": 0.9764,
+            "side_to_mid_rms_db": -19.23,
+            "mono_fold_vs_stereo_rms_db": -0.05,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 184,
+            "range": [
+              62,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              62.3,
+              70.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.1875,
+              0.5625
+            ],
+            "notes_per_second": 2.044,
+            "unoccupied_beat_fraction": 0.342,
+            "onset_subdivision_counts": {
+              "0.5": 88,
+              "0.0": 96
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 23,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "df3d2a30b451989301523d1bac9792a971c7b62d0a9e59745138f858af8acfe3",
+      "blind_order": "ab"
+    },
+    {
+      "family": "lyrics",
+      "slug": "rock",
+      "genre": "J-Rock",
+      "bpm": 144,
+      "base": "tracks/lyrics/rock",
+      "takes": [
+        {
+          "side": "a",
+          "title": "壁を開けろ",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.32,
+            "crest_db": 17.25,
+            "active_100ms_rms_p90_minus_p10_db": 8.72,
+            "stereo_correlation": 0.9045,
+            "side_to_mid_rms_db": -12.97,
+            "mono_fold_vs_stereo_rms_db": -0.21,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 177,
+            "range": [
+              57,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              68.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.2083,
+              0.7083
+            ],
+            "notes_per_second": 1.967,
+            "unoccupied_beat_fraction": 0.294,
+            "onset_subdivision_counts": {
+              "0.5": 87,
+              "0.0": 90
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 21,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "壁ごと持ってけ",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.99,
+            "crest_db": 17.5,
+            "active_100ms_rms_p90_minus_p10_db": 9.26,
+            "stereo_correlation": 0.9058,
+            "side_to_mid_rms_db": -13.04,
+            "mono_fold_vs_stereo_rms_db": -0.21,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 177,
+            "range": [
+              57,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              68.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.2083,
+              0.7083
+            ],
+            "notes_per_second": 1.967,
+            "unoccupied_beat_fraction": 0.294,
+            "onset_subdivision_counts": {
+              "0.5": 87,
+              "0.0": 90
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 21,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "d98db92d8d5dc0c57d80b0aa566837dd1871d357e92c26e2e1a18c0ab63600d8",
+      "blind_order": "ab"
+    },
+    {
+      "family": "lyrics",
+      "slug": "jazz-rnb",
+      "genre": "재즈/R&B",
+      "bpm": 96,
+      "base": "tracks/lyrics/jazz-rnb",
+      "takes": [
+        {
+          "side": "a",
+          "title": "いつもの溜め",
+          "seconds": 92.2156,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.99,
+            "crest_db": 16.47,
+            "active_100ms_rms_p90_minus_p10_db": 8.21,
+            "stereo_correlation": 0.9835,
+            "side_to_mid_rms_db": -20.61,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 132,
+            "range": [
+              57,
+              70
+            ],
+            "tessitura_p05_p50_p95": [
+              57.0,
+              64.0,
+              69.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.3646,
+              0.9271
+            ],
+            "notes_per_second": 1.467,
+            "unoccupied_beat_fraction": 0.368,
+            "onset_subdivision_counts": {
+              "0.5": 35,
+              "0.833": 10,
+              "0.0": 51,
+              "0.167": 8,
+              "0.667": 20,
+              "0.333": 8
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 14,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ふた呼吸あと",
+          "seconds": 92.2156,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.7,
+            "crest_db": 16.79,
+            "active_100ms_rms_p90_minus_p10_db": 7.85,
+            "stereo_correlation": 0.9837,
+            "side_to_mid_rms_db": -20.69,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 132,
+            "range": [
+              57,
+              70
+            ],
+            "tessitura_p05_p50_p95": [
+              57.0,
+              64.0,
+              69.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.3646,
+              0.9271
+            ],
+            "notes_per_second": 1.467,
+            "unoccupied_beat_fraction": 0.368,
+            "onset_subdivision_counts": {
+              "0.5": 35,
+              "0.833": 10,
+              "0.0": 51,
+              "0.167": 8,
+              "0.667": 20,
+              "0.333": 8
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 14,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "382b7681d0bf57bd9c4c2c504ae15a32c747a50f56ed959a7a8e33d31d283538",
+      "blind_order": "ab"
+    },
+    {
+      "family": "integrated",
+      "slug": "kawaii",
+      "genre": "밝고 귀여운 보컬로이드 팝",
+      "bpm": 128,
+      "base": "tracks/integrated/kawaii",
+      "takes": [
+        {
+          "side": "a",
+          "title": "ボタンひとつ",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.61,
+            "crest_db": 16.99,
+            "active_100ms_rms_p90_minus_p10_db": 10.03,
+            "stereo_correlation": 0.9144,
+            "side_to_mid_rms_db": -13.49,
+            "mono_fold_vs_stereo_rms_db": -0.19,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 226,
+            "range": [
+              61,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              64.0,
+              68.0,
+              73.75
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1758,
+              0.2344,
+              0.4688
+            ],
+            "notes_per_second": 2.511,
+            "unoccupied_beat_fraction": 0.221,
+            "onset_subdivision_counts": {
+              "0.0": 120,
+              "0.5": 88,
+              "0.75": 13,
+              "0.25": 5
+            }
+          },
+          "section_count": 10,
+          "lyric_lines": 19,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ボタン一個ぶん",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.66,
+            "crest_db": 17.93,
+            "active_100ms_rms_p90_minus_p10_db": 10.63,
+            "stereo_correlation": 0.9217,
+            "side_to_mid_rms_db": -13.9,
+            "mono_fold_vs_stereo_rms_db": -0.17,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 191,
+            "range": [
+              59,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              62.0,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2344,
+              0.2344,
+              0.4688
+            ],
+            "notes_per_second": 2.122,
+            "unoccupied_beat_fraction": 0.417,
+            "onset_subdivision_counts": {
+              "0.5": 86,
+              "0.0": 105
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 18,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "1e9ac027aa8fa1c4084dd027d66aa4c9f9ea7bc61c7f5573a428787a5ebe69f8",
+      "blind_order": "ba"
+    },
+    {
+      "family": "integrated",
+      "slug": "j-pop",
+      "genre": "감성적인 J-POP",
+      "bpm": 112,
+      "base": "tracks/integrated/j-pop",
+      "takes": [
+        {
+          "side": "a",
+          "title": "波が覚えている",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.18,
+            "true_peak_dbtp": -1.72,
+            "crest_db": 18.08,
+            "active_100ms_rms_p90_minus_p10_db": 7.52,
+            "stereo_correlation": 0.9848,
+            "side_to_mid_rms_db": -21.15,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 212,
+            "range": [
+              55,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              59.0,
+              68.5,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2679,
+              0.2679,
+              0.5357
+            ],
+            "notes_per_second": 2.356,
+            "unoccupied_beat_fraction": 0.208,
+            "onset_subdivision_counts": {
+              "0.5": 84,
+              "0.0": 117,
+              "0.25": 3,
+              "0.75": 8
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "帰りの灯",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.18,
+            "true_peak_dbtp": -1.25,
+            "crest_db": 18.35,
+            "active_100ms_rms_p90_minus_p10_db": 12.23,
+            "stereo_correlation": 0.985,
+            "side_to_mid_rms_db": -21.21,
+            "mono_fold_vs_stereo_rms_db": -0.03,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 171,
+            "range": [
+              57,
+              79
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2679,
+              0.2679,
+              0.5357
+            ],
+            "notes_per_second": 1.9,
+            "unoccupied_beat_fraction": 0.378,
+            "onset_subdivision_counts": {
+              "0.0": 97,
+              "0.5": 74
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 17,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "ea58e047894dbf139576cd27b0192043e69985940f8a2d553426a6cce78d98e0",
+      "blind_order": "ab"
+    },
+    {
+      "family": "integrated",
+      "slug": "anime",
+      "genre": "애니송",
+      "bpm": 152,
+      "base": "tracks/integrated/anime",
+      "takes": [
+        {
+          "side": "a",
+          "title": "一歩で空が落ちる",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.94,
+            "crest_db": 16.82,
+            "active_100ms_rms_p90_minus_p10_db": 6.94,
+            "stereo_correlation": 0.9341,
+            "side_to_mid_rms_db": -14.67,
+            "mono_fold_vs_stereo_rms_db": -0.15,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 270,
+            "range": [
+              59,
+              80
+            ],
+            "tessitura_p05_p50_p95": [
+              64.0,
+              71.0,
+              78.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.0987,
+              0.1974,
+              0.3947
+            ],
+            "notes_per_second": 3.054,
+            "unoccupied_beat_fraction": 0.232,
+            "onset_subdivision_counts": {
+              "0.5": 104,
+              "0.0": 147,
+              "0.75": 9,
+              "0.25": 10
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "途切れたレールから",
+          "seconds": 90.637,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -1.92,
+            "crest_db": 17.48,
+            "active_100ms_rms_p90_minus_p10_db": 10.0,
+            "stereo_correlation": 0.9228,
+            "side_to_mid_rms_db": -13.95,
+            "mono_fold_vs_stereo_rms_db": -0.17,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 223,
+            "range": [
+              64,
+              79
+            ],
+            "tessitura_p05_p50_p95": [
+              66.0,
+              73.0,
+              78.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1974,
+              0.1974,
+              0.3947
+            ],
+            "notes_per_second": 2.522,
+            "unoccupied_beat_fraction": 0.384,
+            "onset_subdivision_counts": {
+              "0.0": 125,
+              "0.5": 98
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "156315a9ba5f7ccb282a80adb07d06e8eabfb669cdd1d73a5b7bf14b14891724",
+      "blind_order": "ba"
+    },
+    {
+      "family": "integrated",
+      "slug": "ballad",
+      "genre": "파워 발라드",
+      "bpm": 80,
+      "base": "tracks/integrated/ballad",
+      "takes": [
+        {
+          "side": "a",
+          "title": "祖母といる朝",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.29,
+            "true_peak_dbtp": -1.95,
+            "crest_db": 17.91,
+            "active_100ms_rms_p90_minus_p10_db": 7.77,
+            "stereo_correlation": 0.8377,
+            "side_to_mid_rms_db": -10.53,
+            "mono_fold_vs_stereo_rms_db": -0.37,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 161,
+            "range": [
+              57,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              69.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.375,
+              0.75
+            ],
+            "notes_per_second": 1.789,
+            "unoccupied_beat_fraction": 0.146,
+            "onset_subdivision_counts": {
+              "0.5": 62,
+              "0.0": 86,
+              "0.75": 12,
+              "0.25": 1
+            }
+          },
+          "section_count": 7,
+          "lyric_lines": 13,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "両手の跡",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.27,
+            "true_peak_dbtp": -1.43,
+            "crest_db": 18.37,
+            "active_100ms_rms_p90_minus_p10_db": 7.88,
+            "stereo_correlation": 0.8942,
+            "side_to_mid_rms_db": -12.53,
+            "mono_fold_vs_stereo_rms_db": -0.24,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 134,
+            "range": [
+              58,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              61.3,
+              70.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.375,
+              0.375,
+              0.75
+            ],
+            "notes_per_second": 1.489,
+            "unoccupied_beat_fraction": 0.325,
+            "onset_subdivision_counts": {
+              "0.0": 76,
+              "0.5": 58
+            }
+          },
+          "section_count": 7,
+          "lyric_lines": 13,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "403edecded7ac1be673a3d206afc97e61a19478e106cf0847282e8b55e23aef4",
+      "blind_order": "ba"
+    },
+    {
+      "family": "integrated",
+      "slug": "denpa",
+      "genre": "전파송",
+      "bpm": 160,
+      "base": "tracks/integrated/denpa",
+      "takes": [
+        {
+          "side": "a",
+          "title": "ぴょで百本",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.61,
+            "crest_db": 17.11,
+            "active_100ms_rms_p90_minus_p10_db": 9.64,
+            "stereo_correlation": 0.9586,
+            "side_to_mid_rms_db": -16.75,
+            "mono_fold_vs_stereo_rms_db": -0.09,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 314,
+            "range": [
+              60,
+              84
+            ],
+            "tessitura_p05_p50_p95": [
+              65.0,
+              73.0,
+              79.34999999999997
+            ],
+            "duration_p10_p50_p90_s": [
+              0.0938,
+              0.1875,
+              0.375
+            ],
+            "notes_per_second": 3.489,
+            "unoccupied_beat_fraction": 0.208,
+            "onset_subdivision_counts": {
+              "0.0": 156,
+              "0.5": 123,
+              "0.75": 17,
+              "0.25": 18
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 24,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "ぬぽ、で買えます",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.38,
+            "crest_db": 17.18,
+            "active_100ms_rms_p90_minus_p10_db": 12.55,
+            "stereo_correlation": 0.9721,
+            "side_to_mid_rms_db": -18.49,
+            "mono_fold_vs_stereo_rms_db": -0.06,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 229,
+            "range": [
+              65,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              69.0,
+              74.0,
+              79.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1875,
+              0.1875,
+              0.375
+            ],
+            "notes_per_second": 2.544,
+            "unoccupied_beat_fraction": 0.423,
+            "onset_subdivision_counts": {
+              "0.0": 133,
+              "0.5": 82,
+              "0.25": 14
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 24,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "df3d2a30b451989301523d1bac9792a971c7b62d0a9e59745138f858af8acfe3",
+      "blind_order": "ba"
+    },
+    {
+      "family": "integrated",
+      "slug": "rock",
+      "genre": "J-Rock",
+      "bpm": 144,
+      "base": "tracks/integrated/rock",
+      "takes": [
+        {
+          "side": "a",
+          "title": "壁にドアを描け",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -16.99,
+            "true_peak_dbtp": -2.77,
+            "crest_db": 16.86,
+            "active_100ms_rms_p90_minus_p10_db": 7.25,
+            "stereo_correlation": 0.93,
+            "side_to_mid_rms_db": -14.38,
+            "mono_fold_vs_stereo_rms_db": -0.16,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 281,
+            "range": [
+              56,
+              82
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              69.0,
+              77.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.1042,
+              0.2083,
+              0.4167
+            ],
+            "notes_per_second": 3.122,
+            "unoccupied_beat_fraction": 0.167,
+            "onset_subdivision_counts": {
+              "0.5": 112,
+              "0.0": 145,
+              "0.75": 16,
+              "0.25": 8
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 23,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "チョークのドア",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.02,
+            "true_peak_dbtp": -1.49,
+            "crest_db": 18.17,
+            "active_100ms_rms_p90_minus_p10_db": 11.73,
+            "stereo_correlation": 0.9247,
+            "side_to_mid_rms_db": -14.04,
+            "mono_fold_vs_stereo_rms_db": -0.17,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 215,
+            "range": [
+              57,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              60.0,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.2083,
+              0.4167
+            ],
+            "notes_per_second": 2.389,
+            "unoccupied_beat_fraction": 0.387,
+            "onset_subdivision_counts": {
+              "0.5": 92,
+              "0.0": 123
+            }
+          },
+          "section_count": 9,
+          "lyric_lines": 22,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "d98db92d8d5dc0c57d80b0aa566837dd1871d357e92c26e2e1a18c0ab63600d8",
+      "blind_order": "ba"
+    },
+    {
+      "family": "integrated",
+      "slug": "jazz-rnb",
+      "genre": "재즈/R&B",
+      "bpm": 96,
+      "base": "tracks/integrated/jazz-rnb",
+      "takes": [
+        {
+          "side": "a",
+          "title": "二拍あいた",
+          "seconds": 92.2156,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.17,
+            "crest_db": 17.45,
+            "active_100ms_rms_p90_minus_p10_db": 7.1,
+            "stereo_correlation": 0.984,
+            "side_to_mid_rms_db": -20.83,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 179,
+            "range": [
+              57,
+              76
+            ],
+            "tessitura_p05_p50_p95": [
+              58.0,
+              65.0,
+              73.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.2083,
+              0.3125,
+              0.625
+            ],
+            "notes_per_second": 1.989,
+            "unoccupied_beat_fraction": 0.181,
+            "onset_subdivision_counts": {
+              "0.333": 22,
+              "0.0": 104,
+              "0.667": 35,
+              "0.5": 17,
+              "0.75": 1
+            }
+          },
+          "section_count": 8,
+          "lyric_lines": 15,
+          "has_lead_sheet": true
+        },
+        {
+          "side": "b",
+          "title": "三拍あけて",
+          "seconds": 92.2263,
+          "mix": {
+            "integrated_lufs": -17.0,
+            "true_peak_dbtp": -2.25,
+            "crest_db": 17.14,
+            "active_100ms_rms_p90_minus_p10_db": 9.48,
+            "stereo_correlation": 0.9835,
+            "side_to_mid_rms_db": -20.66,
+            "mono_fold_vs_stereo_rms_db": -0.04,
+            "clipped_samples": 0
+          },
+          "engine": {
+            "version": "0.26.2",
+            "style": {
+              "name": "ノーマル",
+              "id": 3003,
+              "type": "frame_decode"
+            },
+            "teacher": {
+              "name": "ノーマル",
+              "id": 6000,
+              "type": "sing"
+            },
+            "teacher_character": "波音リツ",
+            "frame_rate": 93.75,
+            "can_predict_volume": true
+          },
+          "lead": {
+            "notes": 138,
+            "range": [
+              58,
+              77
+            ],
+            "tessitura_p05_p50_p95": [
+              61.85,
+              67.0,
+              74.0
+            ],
+            "duration_p10_p50_p90_s": [
+              0.3125,
+              0.3125,
+              0.625
+            ],
+            "notes_per_second": 1.533,
+            "unoccupied_beat_fraction": 0.414,
+            "onset_subdivision_counts": {
+              "0.667": 5,
+              "0.0": 70,
+              "0.5": 63
+            }
+          },
+          "section_count": 7,
+          "lyric_lines": 14,
+          "has_lead_sheet": true
+        }
+      ],
+      "brief_sha256": "382b7681d0bf57bd9c4c2c504ae15a32c747a50f56ed959a7a8e33d31d283538",
+      "blind_order": "ab"
+    }
+  ],
+  "missing": []
+}

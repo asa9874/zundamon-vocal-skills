@@ -1,0 +1,65 @@
+{
+  "engine": {
+    "version": "0.26.2",
+    "style": {
+      "name": "ノーマル",
+      "id": 3003,
+      "type": "frame_decode"
+    },
+    "teacher": {
+      "name": "ノーマル",
+      "id": 6000,
+      "type": "sing"
+    },
+    "teacher_character": "波音リツ",
+    "frame_rate": 93.75,
+    "can_predict_volume": true
+  },
+  "target_lufs": -17,
+  "headroom_bounded_target": -17,
+  "credit": "VOICEVOX:ずんだもん",
+  "seconds": 90.637,
+  "mix": {
+    "integrated_lufs": -17.0,
+    "true_peak_dbtp": -1.92,
+    "crest_db": 17.48,
+    "active_100ms_rms_p90_minus_p10_db": 10.0,
+    "stereo_correlation": 0.9228,
+    "side_to_mid_rms_db": -13.95,
+    "mono_fold_vs_stereo_rms_db": -0.17,
+    "clipped_samples": 0
+  },
+  "performance_limited": [],
+  "lead_processing": {
+    "high_pass_hz": 105.0,
+    "gain_ride_peak_db": 2.7,
+    "dynamic_body_cut_peak_db": 1.49,
+    "dynamic_presence_cut_peak_db": 1.41,
+    "compression_ratio": 2.2,
+    "compressor_threshold_dbfs": -23.83,
+    "compression_peak_db": 3.6,
+    "compressor_release_ms": 78.9,
+    "de_ess_hz": [
+      5100,
+      10000
+    ],
+    "de_ess_peak_db": 4.5,
+    "de_ess_frames_above_0_6_db": 1250,
+    "backing_mid_band_overlap_db": null,
+    "backing_adaptive_presence_db": 0.0
+  },
+  "effect": {
+    "predelay_ms": 56,
+    "design_rt60_seconds": 1.65
+  },
+  "plate_return_gain": 0.28,
+  "mix_profile": "clean (lead insert only)",
+  "lead_target_lufs": -23,
+  "backing_target_lufs": -24,
+  "artifact_sha256": {
+    "mix.mp3": "a8e34a4e0cb6ccef3184cbb39413d34d9134f59ca8950bb9bef3e485334708b2",
+    "lead-dry.flac": "46b08bd5f9d174e3af2709922b3a3a2c04c7e3f6fb61fd1e5ef995947365483d",
+    "backing.flac": "e0e1a7a0be84878601b734e4b8797f59c7a7fc71d93a2f466aaa6e2e4755fc97"
+  },
+  "project_fingerprint": "9e7a22b659dce171de6fa7f6a71ef8e79337041a4f51c2155510b50e80e6d451"
+}

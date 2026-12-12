@@ -4,7 +4,11 @@
 
 Make Japanese dialogue and singing with local VOICEVOX, mix a dry vocal, and add dialogue or musical effects.
 
-[Vocal performance comparisons](#vocal-performance-comparisons) · [Duo MP3s](#normal-and-tsun-tsun-duo-mp3s) · [Dialogue and singing FX](#voice-transformation-and-effects-mp3s) · [Guides](#guides)
+[Songwriting study](songwriting-demos/README.en.md) · [Vocal performance comparisons](#vocal-performance-comparisons) · [Duo MP3s](#normal-and-tsun-tsun-duo-mp3s) · [Dialogue and singing FX](#voice-transformation-and-effects-mp3s) · [Guides](#guides)
+
+## Original songwriting
+
+Compose original melodies and arrangements and write Japanese lyrics, then align the parts for VOICEVOX from a shared Song Project. The composition, lyrics and integrated comparisons use approximately 90-second songs from seven genres. [A/B songs, scores and stems](songwriting-demos/README.en.md)
 
 ## Vocal performance comparisons
 
@@ -64,6 +68,8 @@ Compare 18 dialogue pairs and 5 singing pairs. Each row uses the same VOICEVOX p
 
 | Task | Input | Guide |
 | --- | --- | --- |
+| Composition | Brief, existing lyrics or score | [Composition skill](zundamon-composition/SKILL.md) · [Song Project and MIDI](zundamon-composition/references/song-project.md) |
+| Japanese lyric writing | Brief or melody | [Lyric writing skill](zundamon-lyric-writing/SKILL.md) · [Text-setting and morae](zundamon-lyric-writing/references/text-setting.md) |
 | Singing performance | Mora-aligned score and optional backing | [Vocal performance skill](zundamon-vocal-performance/SKILL.md) · [Performance plan and commands](zundamon-vocal-performance/references/parameters.md) |
 | Vocal mixing | Vocal WAV, optional score, backing and supporting stems | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Legacy vs. planned mix MP3s](mixing-demos/research/README.en.md) |
 | Dialogue FX | Dialogue WAV | [Dialogue effects and controls](zundamon-vocal-effects/README.en.md#dialogue) · [Dialogue FX skill](zundamon-dialogue-effects/SKILL.md) |

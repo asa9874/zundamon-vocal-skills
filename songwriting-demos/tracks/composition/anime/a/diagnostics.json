@@ -1,0 +1,5840 @@
+{
+  "composition": {
+    "title": "ホームの先へ",
+    "seconds": 88.4211,
+    "tempo_map": [
+      {
+        "beat": 0,
+        "bpm": 152
+      }
+    ],
+    "meter_map": [
+      {
+        "beat": 0,
+        "numerator": 4,
+        "denominator": 4
+      }
+    ],
+    "sections": [
+      {
+        "id": "s01",
+        "label": "前奏",
+        "role": "intro",
+        "start_beat": 0,
+        "end_beat": 24,
+        "notes": 0,
+        "range": null,
+        "tessitura_p05_p50_p95": null,
+        "duration_p10_p50_p90_s": null,
+        "notes_per_second": 0.0,
+        "unoccupied_beat_fraction": 1.0,
+        "onset_subdivision_counts": {},
+        "chord_changes": 6,
+        "arrangement_events": {
+          "bass": 48,
+          "keys": 150,
+          "arp": 24,
+          "drums": 60
+        }
+      },
+      {
+        "id": "s02",
+        "label": "Aメロ",
+        "role": "verse",
+        "start_beat": 24,
+        "end_beat": 56,
+        "notes": 35,
+        "range": [
+          61,
+          71
+        ],
+        "tessitura_p05_p50_p95": [
+          63.0,
+          66.0,
+          69.0
+        ],
+        "duration_p10_p50_p90_s": [
+          0.0987,
+          0.1974,
+          0.7105
+        ],
+        "notes_per_second": 2.771,
+        "unoccupied_beat_fraction": 0.109,
+        "onset_subdivision_counts": {
+          "0.0": 18,
+          "0.75": 3,
+          "0.25": 2,
+          "0.5": 12
+        },
+        "chord_changes": 8,
+        "arrangement_events": {
+          "lead": 35,
+          "bass": 48,
+          "keys": 160,
+          "arp": 24,
+          "drums": 64
+        }
+      },
+      {
+        "id": "s03",
+        "label": "Bメロ",
+        "role": "prechorus",
+        "start_beat": 56,
+        "end_beat": 80,
+        "notes": 27,
+        "range": [
+          61,
+          78
+        ],
+        "tessitura_p05_p50_p95": [
+          64.0,
+          73.0,
+          78.0
+        ],
+        "duration_p10_p50_p90_s": [
+          0.0987,
+          0.1974,
+          0.6711
+        ],
+        "notes_per_second": 2.85,
+        "unoccupied_beat_fraction": 0.062,
+        "onset_subdivision_counts": {
+          "0.5": 11,
+          "0.0": 12,
+          "0.75": 2,
+          "0.25": 2
+        },
+        "chord_changes": 6,
+        "arrangement_events": {
+          "lead": 27,
+          "bass": 36,
+          "keys": 120,
+          "arp": 24,
+          "drums": 60
+        }
+      },
+      {
+        "id": "s04",
+        "label": "サビ",
+        "role": "chorus",
+        "start_beat": 80,
+        "end_beat": 112,
+        "notes": 32,
+        "range": [
+          68,
+          81
+        ],
+        "tessitura_p05_p50_p95": [
+          71.0,
+          76.0,
+          80.0
+        ],
+        "duration_p10_p50_p90_s": [
+          0.1974,
+          0.2961,
+          0.7895
+        ],
+        "notes_per_second": 2.533,
+        "unoccupied_beat_fraction": 0.047,
+        "onset_subdivision_counts": {
+          "0.0": 21,
+          "0.5": 9,
+          "0.75": 2
+        },
+        "chord_changes": 8,
+        "arrangement_events": {
+          "lead": 32,
+          "bass": 64,
+          "keys": 200,
+          "arp": 32,
+          "drums": 80
+        }
+      },
+      {
+        "id": "s05",
+        "label": "間奏",
+        "role": "interlude",
+        "start_beat": 112,
+        "end_beat": 128,
+        "notes": 0,
+        "range": null,
+        "tessitura_p05_p50_p95": null,
+        "duration_p10_p50_p90_s": null,
+        "notes_per_second": 0.0,
+        "unoccupied_beat_fraction": 1.0,
+        "onset_subdivision_counts": {},
+        "chord_changes": 4,
+        "arrangement_events": {
+          "bass": 24,
+          "keys": 80,
+          "arp": 12,
+          "drums": 32
+        }
+      },
+      {
+        "id": "s06",
+        "label": "Aメロ",
+        "role": "verse",
+        "start_beat": 128,
+        "end_beat": 152,
+        "notes": 26,
+        "range": [
+          63,
+          78
+        ],
+        "tessitura_p05_p50_p95": [
+          63.0,
+          68.0,
+          77.5
+        ],
+        "duration_p10_p50_p90_s": [
+          0.0987,
+          0.1974,
+          0.6908
+        ],
+        "notes_per_second": 2.744,
+        "unoccupied_beat_fraction": 0.104,
+        "onset_subdivision_counts": {
+          "0.0": 11,
+          "0.5": 10,
+          "0.75": 3,
+          "0.25": 2
+        },
+        "chord_changes": 6,
+        "arrangement_events": {
+          "lead": 26,
+          "bass": 36,
+          "keys": 120,
+          "arp": 18,
+          "drums": 48
+        }
+      },
+      {
+        "id": "s07",
+        "label": "ブリッジ",
+        "role": "bridge",
+        "start_beat": 152,
+        "end_beat": 168,
+        "notes": 17,
+        "range": [
+          61,
+          81
+        ],
+        "tessitura_p05_p50_p95": [
+          63.4,
+          69.0,
+          80.2
+        ],
+        "duration_p10_p50_p90_s": [
+          0.1974,
+          0.3947,
+          0.6711
+        ],
+        "notes_per_second": 2.692,
+        "unoccupied_beat_fraction": 0.031,
+        "onset_subdivision_counts": {
+          "0.5": 5,
+          "0.0": 12
+        },
+        "chord_changes": 4,
+        "arrangement_events": {
+          "lead": 17,
+          "bass": 24,
+          "keys": 80,
+          "arp": 16,
+          "drums": 40
+        }
+      },
+      {
+        "id": "s08",
+        "label": "ラストサビ",
+        "role": "final_chorus",
+        "start_beat": 168,
+        "end_beat": 216,
+        "notes": 48,
+        "range": [
+          68,
+          81
+        ],
+        "tessitura_p05_p50_p95": [
+          71.0,
+          76.0,
+          80.0
+        ],
+        "duration_p10_p50_p90_s": [
+          0.1974,
+          0.2467,
+          0.7895
+        ],
+        "notes_per_second": 2.533,
+        "unoccupied_beat_fraction": 0.062,
+        "onset_subdivision_counts": {
+          "0.0": 30,
+          "0.5": 15,
+          "0.75": 3
+        },
+        "chord_changes": 12,
+        "arrangement_events": {
+          "lead": 48,
+          "bass": 96,
+          "keys": 300,
+          "arp": 48,
+          "drums": 120
+        }
+      },
+      {
+        "id": "s09",
+        "label": "終奏",
+        "role": "outro",
+        "start_beat": 216,
+        "end_beat": 224,
+        "notes": 0,
+        "range": null,
+        "tessitura_p05_p50_p95": null,
+        "duration_p10_p50_p90_s": null,
+        "notes_per_second": 0.0,
+        "unoccupied_beat_fraction": 1.0,
+        "onset_subdivision_counts": {},
+        "chord_changes": 2,
+        "arrangement_events": {
+          "bass": 12,
+          "keys": 40,
+          "arp": 6,
+          "drums": 16
+        }
+      }
+    ],
+    "authored_tonal_center": "E major",
+    "chord_events_per_minute": 38.0,
+    "lead": {
+      "notes": 185,
+      "range": [
+        61,
+        81
+      ],
+      "tessitura_p05_p50_p95": [
+        63.0,
+        73.0,
+        80.0
+      ],
+      "duration_p10_p50_p90_s": [
+        0.0987,
+        0.1974,
+        0.7895
+      ],
+      "notes_per_second": 2.092,
+      "unoccupied_beat_fraction": 0.27,
+      "onset_subdivision_counts": {
+        "0.0": 104,
+        "0.75": 13,
+        "0.25": 6,
+        "0.5": 62
+      }
+    },
+    "highest_note_position": 0.4286,
+    "phrase_entries": [
+      {
+        "id": "s02-01",
+        "start": 24,
+        "first_onset": 25.0
+      },
+      {
+        "id": "s02-02",
+        "start": 32,
+        "first_onset": 32.0
+      },
+      {
+        "id": "s02-03",
+        "start": 40,
+        "first_onset": 41.0
+      },
+      {
+        "id": "s02-04",
+        "start": 48,
+        "first_onset": 48.5
+      },
+      {
+        "id": "s03-01",
+        "start": 56,
+        "first_onset": 56.5
+      },
+      {
+        "id": "s03-02",
+        "start": 64,
+        "first_onset": 64.5
+      },
+      {
+        "id": "s03-03",
+        "start": 72,
+        "first_onset": 72.5
+      },
+      {
+        "id": "s04-01",
+        "start": 80,
+        "first_onset": 80.0
+      },
+      {
+        "id": "s04-02",
+        "start": 88,
+        "first_onset": 88.0
+      },
+      {
+        "id": "s04-03",
+        "start": 96,
+        "first_onset": 96.0
+      },
+      {
+        "id": "s04-04",
+        "start": 104,
+        "first_onset": 104.0
+      },
+      {
+        "id": "s06-01",
+        "start": 128,
+        "first_onset": 128.0
+      },
+      {
+        "id": "s06-02",
+        "start": 136,
+        "first_onset": 137.0
+      },
+      {
+        "id": "s06-03",
+        "start": 144,
+        "first_onset": 144.5
+      },
+      {
+        "id": "s07-01",
+        "start": 152,
+        "first_onset": 152.5
+      },
+      {
+        "id": "s07-02",
+        "start": 160,
+        "first_onset": 160.0
+      },
+      {
+        "id": "s08-01",
+        "start": 168,
+        "first_onset": 168.0
+      },
+      {
+        "id": "s08-02",
+        "start": 176,
+        "first_onset": 176.0
+      },
+      {
+        "id": "s08-03",
+        "start": 184,
+        "first_onset": 184.0
+      },
+      {
+        "id": "s08-04",
+        "start": 192,
+        "first_onset": 192.0
+      },
+      {
+        "id": "s08-05",
+        "start": 200,
+        "first_onset": 200.0
+      },
+      {
+        "id": "s08-06",
+        "start": 208,
+        "first_onset": 208.0
+      }
+    ],
+    "intervals": {
+      "-17": 2,
+      "-12": 1,
+      "-10": 1,
+      "-8": 2,
+      "-4": 3,
+      "-3": 18,
+      "-2": 41,
+      "-1": 18,
+      "0": 12,
+      "1": 9,
+      "2": 27,
+      "3": 28,
+      "4": 14,
+      "5": 7,
+      "12": 1
+    },
+    "pitch_classes": {
+      "0": 3,
+      "1": 16,
+      "2": 5,
+      "3": 18,
+      "4": 51,
+      "6": 40,
+      "8": 27,
+      "9": 14,
+      "11": 11
+    },
+    "motifs": [
+      {
+        "intervals": [
+          0,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "count": 6,
+        "first_notes": [
+          "s02-01-note04",
+          "s02-03-note04",
+          "s03-01-note04",
+          "s03-03-note04",
+          "s06-02-note04",
+          "s06-03-note04"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          2.0,
+          2.0
+        ],
+        "count": 5,
+        "first_notes": [
+          "s03-01-note05",
+          "s03-03-note05",
+          "s04-02-note02",
+          "s06-03-note05",
+          "s08-02-note02"
+        ]
+      },
+      {
+        "intervals": [
+          4,
+          -2,
+          -3,
+          0
+        ],
+        "onset_ratios": [
+          1.0,
+          0.333,
+          2.667,
+          0.333
+        ],
+        "duration_ratios": [
+          1.0,
+          0.333,
+          2.667,
+          0.333,
+          0.333
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note01",
+          "s02-03-note01",
+          "s06-02-note01"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -3,
+          0,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          8.0,
+          1.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          8.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note02",
+          "s02-03-note02",
+          "s06-02-note02"
+        ]
+      },
+      {
+        "intervals": [
+          -3,
+          0,
+          3,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          0.125,
+          0.125,
+          0.25
+        ],
+        "duration_ratios": [
+          1.0,
+          0.125,
+          0.125,
+          0.25,
+          0.25
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note03",
+          "s02-03-note03",
+          "s06-02-note03"
+        ]
+      },
+      {
+        "intervals": [
+          0,
+          3,
+          3,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note04",
+          "s02-03-note04",
+          "s06-02-note04"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          3,
+          -3,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "duration_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          4.0,
+          6.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note05",
+          "s02-03-note05",
+          "s06-02-note05"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          2,
+          3,
+          -1
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-04-note01",
+          "s03-02-note01",
+          "s07-01-note01"
+        ]
+      },
+      {
+        "intervals": [
+          2,
+          3,
+          -1,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-04-note02",
+          "s03-02-note02",
+          "s07-01-note02"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          -1,
+          -2,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-04-note03",
+          "s03-02-note03",
+          "s07-01-note03"
+        ]
+      },
+      {
+        "intervals": [
+          -1,
+          -2,
+          -2,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-04-note04",
+          "s03-02-note04",
+          "s07-01-note04"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -2,
+          2,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-04-note05",
+          "s03-02-note05",
+          "s07-01-note05"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          5,
+          -3,
+          0
+        ],
+        "onset_ratios": [
+          1.0,
+          1.5,
+          4.5,
+          0.5
+        ],
+        "duration_ratios": [
+          1.0,
+          1.5,
+          4.5,
+          0.5,
+          0.5
+        ],
+        "count": 3,
+        "first_notes": [
+          "s03-01-note01",
+          "s03-03-note01",
+          "s06-03-note01"
+        ]
+      },
+      {
+        "intervals": [
+          5,
+          -3,
+          0,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          3.0,
+          0.333,
+          0.333
+        ],
+        "duration_ratios": [
+          1.0,
+          3.0,
+          0.333,
+          0.333,
+          0.667
+        ],
+        "count": 3,
+        "first_notes": [
+          "s03-01-note02",
+          "s03-03-note02",
+          "s06-03-note02"
+        ]
+      },
+      {
+        "intervals": [
+          -3,
+          0,
+          3,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          0.111,
+          0.111,
+          0.222
+        ],
+        "duration_ratios": [
+          1.0,
+          0.111,
+          0.111,
+          0.222,
+          0.222
+        ],
+        "count": 3,
+        "first_notes": [
+          "s03-01-note03",
+          "s03-03-note03",
+          "s06-03-note03"
+        ]
+      },
+      {
+        "intervals": [
+          0,
+          3,
+          2,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s03-01-note04",
+          "s03-03-note04",
+          "s06-03-note04"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          2,
+          -2,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "duration_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          4.0,
+          6.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s03-01-note05",
+          "s03-03-note05",
+          "s06-03-note05"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          5,
+          4,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          0.5,
+          0.5,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          0.5,
+          0.5,
+          2.0,
+          0.5
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-01-note01",
+          "s08-01-note01",
+          "s08-05-note01"
+        ]
+      },
+      {
+        "intervals": [
+          5,
+          4,
+          -2,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          4.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          4.0,
+          1.0,
+          1.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-01-note02",
+          "s08-01-note02",
+          "s08-05-note02"
+        ]
+      },
+      {
+        "intervals": [
+          4,
+          -2,
+          -2,
+          -1
+        ],
+        "onset_ratios": [
+          1.0,
+          4.0,
+          1.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          4.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-01-note03",
+          "s08-01-note03",
+          "s08-05-note03"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -2,
+          -1,
+          -4
+        ],
+        "onset_ratios": [
+          1.0,
+          0.25,
+          0.25,
+          0.25
+        ],
+        "duration_ratios": [
+          1.0,
+          0.25,
+          0.25,
+          0.25,
+          0.75
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-01-note04",
+          "s08-01-note04",
+          "s08-05-note04"
+        ]
+      },
+      {
+        "intervals": [
+          -1,
+          -2,
+          -2,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          0.5,
+          0.5,
+          0.5
+        ],
+        "duration_ratios": [
+          1.0,
+          0.5,
+          0.5,
+          0.5,
+          1.5
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-03-note01",
+          "s07-02-note01",
+          "s08-03-note01"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -2,
+          -3,
+          -1
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          3.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          1.0,
+          3.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-03-note02",
+          "s07-02-note02",
+          "s08-03-note02"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -3,
+          -1,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          3.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          3.0,
+          2.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-03-note03",
+          "s07-02-note03",
+          "s08-03-note03"
+        ]
+      },
+      {
+        "intervals": [
+          -3,
+          -1,
+          2,
+          2
+        ],
+        "onset_ratios": [
+          1.0,
+          3.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          3.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-03-note04",
+          "s07-02-note04",
+          "s08-03-note04"
+        ]
+      },
+      {
+        "intervals": [
+          1,
+          2,
+          -3,
+          1
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          3.0,
+          3.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          3.0,
+          3.0,
+          1.5
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-04-note01",
+          "s08-04-note01",
+          "s08-06-note01"
+        ]
+      },
+      {
+        "intervals": [
+          2,
+          -3,
+          1,
+          4
+        ],
+        "onset_ratios": [
+          1.0,
+          3.0,
+          3.0,
+          1.5
+        ],
+        "duration_ratios": [
+          1.0,
+          3.0,
+          3.0,
+          1.5,
+          0.5
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-04-note02",
+          "s08-04-note02",
+          "s08-06-note02"
+        ]
+      },
+      {
+        "intervals": [
+          -3,
+          1,
+          4,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          0.5,
+          0.167
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          0.5,
+          0.167,
+          0.333
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-04-note03",
+          "s08-04-note03",
+          "s08-06-note03"
+        ]
+      },
+      {
+        "intervals": [
+          1,
+          4,
+          -2,
+          -2
+        ],
+        "onset_ratios": [
+          1.0,
+          0.5,
+          0.167,
+          0.333
+        ],
+        "duration_ratios": [
+          1.0,
+          0.5,
+          0.167,
+          0.333,
+          1.333
+        ],
+        "count": 3,
+        "first_notes": [
+          "s04-04-note04",
+          "s08-04-note04",
+          "s08-06-note04"
+        ]
+      },
+      {
+        "intervals": [
+          4,
+          -2,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          0.333,
+          2.667
+        ],
+        "duration_ratios": [
+          1.0,
+          0.333,
+          2.667,
+          0.333
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note01",
+          "s02-03-note01",
+          "s06-02-note01"
+        ]
+      },
+      {
+        "intervals": [
+          -2,
+          -3,
+          0
+        ],
+        "onset_ratios": [
+          1.0,
+          8.0,
+          1.0
+        ],
+        "duration_ratios": [
+          1.0,
+          8.0,
+          1.0,
+          1.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note02",
+          "s02-03-note02",
+          "s06-02-note02"
+        ]
+      },
+      {
+        "intervals": [
+          -3,
+          0,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          0.125,
+          0.125
+        ],
+        "duration_ratios": [
+          1.0,
+          0.125,
+          0.125,
+          0.25
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note03",
+          "s02-03-note03",
+          "s06-02-note03"
+        ]
+      },
+      {
+        "intervals": [
+          0,
+          3,
+          3
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          2.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note04",
+          "s02-03-note04",
+          "s06-02-note04"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          3,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          2.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          2.0,
+          2.0,
+          4.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note05",
+          "s02-03-note05",
+          "s06-02-note05"
+        ]
+      },
+      {
+        "intervals": [
+          3,
+          -3,
+          -3
+        ],
+        "onset_ratios": [
+          1.0,
+          1.0,
+          2.0
+        ],
+        "duration_ratios": [
+          1.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "count": 3,
+        "first_notes": [
+          "s02-01-note06",
+          "s02-03-note06",
+          "s06-02-note06"
+        ]
+      }
+    ],
+    "harmony": [
+      {
+        "id": "s02-01-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note04",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s02-01-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-01-note09",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note01",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note02",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note03",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note04",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note05",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s02-02-note06",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-02-note07",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s02-02-note08",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note04",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s02-03-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-03-note09",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note01",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note02",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note03",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note04",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note05",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s02-04-note06",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note07",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s02-04-note08",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s02-04-note09",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note01",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note02",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note03",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note04",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note05",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note06",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note07",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note08",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-01-note09",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note01",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note02",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note03",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note04",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note05",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s03-02-note06",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note07",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-02-note08",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s03-02-note09",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note01",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note02",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note03",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note04",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note05",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note06",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note07",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note08",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s03-03-note09",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note04",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s04-01-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-01-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note01",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note02",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note03",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note04",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "possible_neighbor_tone"
+      },
+      {
+        "id": "s04-02-note05",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note06",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note07",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-02-note08",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note01",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note02",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note03",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s04-03-note04",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note05",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note06",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-03-note07",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s04-03-note08",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note01",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note02",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s04-04-note03",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note04",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note05",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note06",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s04-04-note07",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s04-04-note08",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note01",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note02",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note03",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note04",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note05",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s06-01-note06",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-01-note07",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s06-01-note08",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note04",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s06-02-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-02-note09",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note01",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note02",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note03",
+        "symbol": "E/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note04",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note05",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note06",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note07",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note08",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s06-03-note09",
+        "symbol": "F#7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note01",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note02",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note03",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note04",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note05",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s07-01-note06",
+        "symbol": "F#m7",
+        "bass": 42,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note07",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-01-note08",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "unvoiced_tension"
+      },
+      {
+        "id": "s07-01-note09",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note01",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note02",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note03",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s07-02-note04",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note05",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note06",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s07-02-note07",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s07-02-note08",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note04",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-01-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-01-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note01",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note02",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note03",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note04",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "possible_neighbor_tone"
+      },
+      {
+        "id": "s08-02-note05",
+        "symbol": "C#m9",
+        "bass": 37,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note06",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note07",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-02-note08",
+        "symbol": "E7/G#",
+        "bass": 44,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note01",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note02",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note03",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-03-note04",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note05",
+        "symbol": "Amaj9",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note06",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-03-note07",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-03-note08",
+        "symbol": "Am6",
+        "bass": 45,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note01",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note02",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-04-note03",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note04",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note05",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note06",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-04-note07",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-04-note08",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note01",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note02",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note03",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note04",
+        "symbol": "E6/9",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note05",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note06",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-05-note07",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-05-note08",
+        "symbol": "B/D#",
+        "bass": 39,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note01",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note02",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-06-note03",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note04",
+        "symbol": "B7",
+        "bass": 47,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note05",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note06",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      },
+      {
+        "id": "s08-06-note07",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "possible_passing_tone"
+      },
+      {
+        "id": "s08-06-note08",
+        "symbol": "E6",
+        "bass": 40,
+        "roman": null,
+        "relation": "voiced_chord_tone"
+      }
+    ]
+  },
+  "lyrics": {
+    "aligned_moras": 185,
+    "upper_register_p85_midi": 78.0,
+    "manual_accent_vs_melody": {},
+    "phrases": [
+      {
+        "id": "s02-01-lyric",
+        "ja": "浮いたレールの下",
+        "reading": "ういたれえるのした",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s02-02-lyric",
+        "ja": "予鈴だけが鳴る",
+        "reading": "よれいだけがなる",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s02-03-lyric",
+        "ja": "浮いたレールの下",
+        "reading": "ういたれえるのした",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s02-04-lyric",
+        "ja": "赤い靴がすくむ",
+        "reading": "あかいくつがすくむ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s03-01-lyric",
+        "ja": "君が名前を呼ぶ",
+        "reading": "きみがなまえをよぶ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s03-02-lyric",
+        "ja": "赤い靴がすくむ",
+        "reading": "あかいくつがすくむ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s03-03-lyric",
+        "ja": "君が名前を呼ぶ",
+        "reading": "きみがなまえをよぶ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s04-01-lyric",
+        "ja": "合図を待たずに",
+        "reading": "あいずをまたずに",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s04-02-lyric",
+        "ja": "白線をまたぐ",
+        "reading": "はくせんをまたぐ",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s04-03-lyric",
+        "ja": "震えごと伸ばす",
+        "reading": "ふるえごとのばす",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s04-04-lyric",
+        "ja": "この手が届いた",
+        "reading": "このてがとどいた",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s06-01-lyric",
+        "ja": "予鈴だけが鳴る",
+        "reading": "よれいだけがなる",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s06-02-lyric",
+        "ja": "浮いたレールの下",
+        "reading": "ういたれえるのした",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s06-03-lyric",
+        "ja": "君が名前を呼ぶ",
+        "reading": "きみがなまえをよぶ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s07-01-lyric",
+        "ja": "赤い靴がすくむ",
+        "reading": "あかいくつがすくむ",
+        "mora_count": 9,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.85
+      },
+      {
+        "id": "s07-02-lyric",
+        "ja": "震えごと伸ばす",
+        "reading": "ふるえごとのばす",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-01-lyric",
+        "ja": "合図を待たずに",
+        "reading": "あいずをまたずに",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-02-lyric",
+        "ja": "白線をまたぐ",
+        "reading": "はくせんをまたぐ",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-03-lyric",
+        "ja": "震えごと伸ばす",
+        "reading": "ふるえごとのばす",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-04-lyric",
+        "ja": "この手が届いた",
+        "reading": "このてがとどいた",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-05-lyric",
+        "ja": "合図を待たずに",
+        "reading": "あいずをまたずに",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      },
+      {
+        "id": "s08-06-lyric",
+        "ja": "この手が届いた",
+        "reading": "このてがとどいた",
+        "mora_count": 8,
+        "phrase_seconds": 3.1579,
+        "morae_per_phrase_second": 2.533
+      }
+    ],
+    "rows": [
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 0,
+        "mora": "う",
+        "engine_mora": "う",
+        "vowel": "う",
+        "note_id": "s02-01-note01",
+        "midi": 64,
+        "start_beat": 25.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s02-01-note02",
+        "midi": 68,
+        "start_beat": 25.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 2,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s02-01-note03",
+        "midi": 66,
+        "start_beat": 26.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 3,
+        "mora": "れ",
+        "engine_mora": "れ",
+        "vowel": "え",
+        "note_id": "s02-01-note04",
+        "midi": 63,
+        "start_beat": 28.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 4,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s02-01-note05",
+        "midi": 63,
+        "start_beat": 28.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 5,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s02-01-note06",
+        "midi": 66,
+        "start_beat": 28.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 6,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s02-01-note07",
+        "midi": 69,
+        "start_beat": 29.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 7,
+        "mora": "し",
+        "engine_mora": "し",
+        "vowel": "い",
+        "note_id": "s02-01-note08",
+        "midi": 66,
+        "start_beat": 29.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-01-lyric",
+        "index": 8,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s02-01-note09",
+        "midi": 63,
+        "start_beat": 30.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 0,
+        "mora": "よ",
+        "engine_mora": "よ",
+        "vowel": "お",
+        "note_id": "s02-02-note01",
+        "midi": 64,
+        "start_beat": 32.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 1,
+        "mora": "れ",
+        "engine_mora": "れ",
+        "vowel": "え",
+        "note_id": "s02-02-note02",
+        "midi": 64,
+        "start_beat": 32.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 2,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s02-02-note03",
+        "midi": 68,
+        "start_beat": 33.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 3,
+        "mora": "だ",
+        "engine_mora": "だ",
+        "vowel": "あ",
+        "note_id": "s02-02-note04",
+        "midi": 71,
+        "start_beat": 33.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 4,
+        "mora": "け",
+        "engine_mora": "け",
+        "vowel": "え",
+        "note_id": "s02-02-note05",
+        "midi": 69,
+        "start_beat": 34.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 5,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s02-02-note06",
+        "midi": 68,
+        "start_beat": 34.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 6,
+        "mora": "な",
+        "engine_mora": "な",
+        "vowel": "あ",
+        "note_id": "s02-02-note07",
+        "midi": 66,
+        "start_beat": 36.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-02-lyric",
+        "index": 7,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s02-02-note08",
+        "midi": 64,
+        "start_beat": 37.0,
+        "seconds": 0.9868,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 0,
+        "mora": "う",
+        "engine_mora": "う",
+        "vowel": "う",
+        "note_id": "s02-03-note01",
+        "midi": 64,
+        "start_beat": 41.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s02-03-note02",
+        "midi": 68,
+        "start_beat": 41.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 2,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s02-03-note03",
+        "midi": 66,
+        "start_beat": 42.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 3,
+        "mora": "れ",
+        "engine_mora": "れ",
+        "vowel": "え",
+        "note_id": "s02-03-note04",
+        "midi": 63,
+        "start_beat": 44.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 4,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s02-03-note05",
+        "midi": 63,
+        "start_beat": 44.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 5,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s02-03-note06",
+        "midi": 66,
+        "start_beat": 44.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 6,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s02-03-note07",
+        "midi": 69,
+        "start_beat": 45.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 7,
+        "mora": "し",
+        "engine_mora": "し",
+        "vowel": "い",
+        "note_id": "s02-03-note08",
+        "midi": 66,
+        "start_beat": 45.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-03-lyric",
+        "index": 8,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s02-03-note09",
+        "midi": 63,
+        "start_beat": 46.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s02-04-note01",
+        "midi": 61,
+        "start_beat": 48.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 1,
+        "mora": "か",
+        "engine_mora": "か",
+        "vowel": "あ",
+        "note_id": "s02-04-note02",
+        "midi": 64,
+        "start_beat": 49.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 2,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s02-04-note03",
+        "midi": 66,
+        "start_beat": 49.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 3,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s02-04-note04",
+        "midi": 69,
+        "start_beat": 50.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 4,
+        "mora": "つ",
+        "engine_mora": "つ",
+        "vowel": "う",
+        "note_id": "s02-04-note05",
+        "midi": 68,
+        "start_beat": 50.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 5,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s02-04-note06",
+        "midi": 66,
+        "start_beat": 51.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 6,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s02-04-note07",
+        "midi": 64,
+        "start_beat": 52.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 7,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s02-04-note08",
+        "midi": 66,
+        "start_beat": 53.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s02-04-lyric",
+        "index": 8,
+        "mora": "む",
+        "engine_mora": "む",
+        "vowel": "う",
+        "note_id": "s02-04-note09",
+        "midi": 69,
+        "start_beat": 54.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 0,
+        "mora": "き",
+        "engine_mora": "き",
+        "vowel": "い",
+        "note_id": "s03-01-note01",
+        "midi": 68,
+        "start_beat": 56.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 1,
+        "mora": "み",
+        "engine_mora": "み",
+        "vowel": "い",
+        "note_id": "s03-01-note02",
+        "midi": 71,
+        "start_beat": 57.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 2,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s03-01-note03",
+        "midi": 76,
+        "start_beat": 57.75,
+        "seconds": 0.8882,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 3,
+        "mora": "な",
+        "engine_mora": "な",
+        "vowel": "あ",
+        "note_id": "s03-01-note04",
+        "midi": 73,
+        "start_beat": 60.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s03-01-note05",
+        "midi": 73,
+        "start_beat": 60.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 5,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s03-01-note06",
+        "midi": 76,
+        "start_beat": 60.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 6,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s03-01-note07",
+        "midi": 78,
+        "start_beat": 61.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 7,
+        "mora": "よ",
+        "engine_mora": "よ",
+        "vowel": "お",
+        "note_id": "s03-01-note08",
+        "midi": 76,
+        "start_beat": 61.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-01-lyric",
+        "index": 8,
+        "mora": "ぶ",
+        "engine_mora": "ぶ",
+        "vowel": "う",
+        "note_id": "s03-01-note09",
+        "midi": 78,
+        "start_beat": 62.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s03-02-note01",
+        "midi": 61,
+        "start_beat": 64.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 1,
+        "mora": "か",
+        "engine_mora": "か",
+        "vowel": "あ",
+        "note_id": "s03-02-note02",
+        "midi": 64,
+        "start_beat": 65.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 2,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s03-02-note03",
+        "midi": 66,
+        "start_beat": 65.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 3,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s03-02-note04",
+        "midi": 69,
+        "start_beat": 66.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 4,
+        "mora": "つ",
+        "engine_mora": "つ",
+        "vowel": "う",
+        "note_id": "s03-02-note05",
+        "midi": 68,
+        "start_beat": 66.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 5,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s03-02-note06",
+        "midi": 66,
+        "start_beat": 67.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 6,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s03-02-note07",
+        "midi": 64,
+        "start_beat": 68.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 7,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s03-02-note08",
+        "midi": 66,
+        "start_beat": 69.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-02-lyric",
+        "index": 8,
+        "mora": "む",
+        "engine_mora": "む",
+        "vowel": "う",
+        "note_id": "s03-02-note09",
+        "midi": 69,
+        "start_beat": 70.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 0,
+        "mora": "き",
+        "engine_mora": "き",
+        "vowel": "い",
+        "note_id": "s03-03-note01",
+        "midi": 68,
+        "start_beat": 72.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 1,
+        "mora": "み",
+        "engine_mora": "み",
+        "vowel": "い",
+        "note_id": "s03-03-note02",
+        "midi": 71,
+        "start_beat": 73.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 2,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s03-03-note03",
+        "midi": 76,
+        "start_beat": 73.75,
+        "seconds": 0.8882,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 3,
+        "mora": "な",
+        "engine_mora": "な",
+        "vowel": "あ",
+        "note_id": "s03-03-note04",
+        "midi": 73,
+        "start_beat": 76.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s03-03-note05",
+        "midi": 73,
+        "start_beat": 76.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 5,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s03-03-note06",
+        "midi": 76,
+        "start_beat": 76.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 6,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s03-03-note07",
+        "midi": 78,
+        "start_beat": 77.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 7,
+        "mora": "よ",
+        "engine_mora": "よ",
+        "vowel": "お",
+        "note_id": "s03-03-note08",
+        "midi": 76,
+        "start_beat": 77.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s03-03-lyric",
+        "index": 8,
+        "mora": "ぶ",
+        "engine_mora": "ぶ",
+        "vowel": "う",
+        "note_id": "s03-03-note09",
+        "midi": 78,
+        "start_beat": 78.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s04-01-note01",
+        "midi": 68,
+        "start_beat": 80.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s04-01-note02",
+        "midi": 71,
+        "start_beat": 81.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 2,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s04-01-note03",
+        "midi": 76,
+        "start_beat": 81.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 3,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s04-01-note04",
+        "midi": 80,
+        "start_beat": 82.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s04-01-note05",
+        "midi": 78,
+        "start_beat": 84.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 5,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s04-01-note06",
+        "midi": 76,
+        "start_beat": 84.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 6,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s04-01-note07",
+        "midi": 75,
+        "start_beat": 85.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-01-lyric",
+        "index": 7,
+        "mora": "に",
+        "engine_mora": "に",
+        "vowel": "い",
+        "note_id": "s04-01-note08",
+        "midi": 71,
+        "start_beat": 85.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 0,
+        "mora": "は",
+        "engine_mora": "は",
+        "vowel": "あ",
+        "note_id": "s04-02-note01",
+        "midi": 73,
+        "start_beat": 88.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 1,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s04-02-note02",
+        "midi": 73,
+        "start_beat": 88.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 2,
+        "mora": "せ",
+        "engine_mora": "せ",
+        "vowel": "え",
+        "note_id": "s04-02-note03",
+        "midi": 76,
+        "start_beat": 89.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 3,
+        "mora": "ん",
+        "engine_mora": "ん",
+        "vowel": null,
+        "note_id": "s04-02-note04",
+        "midi": 78,
+        "start_beat": 89.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 4,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s04-02-note05",
+        "midi": 76,
+        "start_beat": 90.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 5,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s04-02-note06",
+        "midi": 74,
+        "start_beat": 92.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 6,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s04-02-note07",
+        "midi": 76,
+        "start_beat": 93.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-02-lyric",
+        "index": 7,
+        "mora": "ぐ",
+        "engine_mora": "ぐ",
+        "vowel": "う",
+        "note_id": "s04-02-note08",
+        "midi": 80,
+        "start_beat": 94.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 0,
+        "mora": "ふ",
+        "engine_mora": "ふ",
+        "vowel": "う",
+        "note_id": "s04-03-note01",
+        "midi": 81,
+        "start_beat": 96.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 1,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s04-03-note02",
+        "midi": 80,
+        "start_beat": 97.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 2,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s04-03-note03",
+        "midi": 78,
+        "start_beat": 97.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 3,
+        "mora": "ご",
+        "engine_mora": "ご",
+        "vowel": "お",
+        "note_id": "s04-03-note04",
+        "midi": 76,
+        "start_beat": 98.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s04-03-note05",
+        "midi": 73,
+        "start_beat": 98.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 5,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s04-03-note06",
+        "midi": 72,
+        "start_beat": 100.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 6,
+        "mora": "ば",
+        "engine_mora": "ば",
+        "vowel": "あ",
+        "note_id": "s04-03-note07",
+        "midi": 74,
+        "start_beat": 101.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-03-lyric",
+        "index": 7,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s04-03-note08",
+        "midi": 76,
+        "start_beat": 102.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 0,
+        "mora": "こ",
+        "engine_mora": "こ",
+        "vowel": "お",
+        "note_id": "s04-04-note01",
+        "midi": 75,
+        "start_beat": 104.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 1,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s04-04-note02",
+        "midi": 76,
+        "start_beat": 104.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 2,
+        "mora": "て",
+        "engine_mora": "て",
+        "vowel": "え",
+        "note_id": "s04-04-note03",
+        "midi": 78,
+        "start_beat": 105.0,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 3,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s04-04-note04",
+        "midi": 75,
+        "start_beat": 106.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s04-04-note05",
+        "midi": 76,
+        "start_beat": 108.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 5,
+        "mora": "ど",
+        "engine_mora": "ど",
+        "vowel": "お",
+        "note_id": "s04-04-note06",
+        "midi": 80,
+        "start_beat": 108.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 6,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s04-04-note07",
+        "midi": 78,
+        "start_beat": 109.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s04-04-lyric",
+        "index": 7,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s04-04-note08",
+        "midi": 76,
+        "start_beat": 109.5,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 0,
+        "mora": "よ",
+        "engine_mora": "よ",
+        "vowel": "お",
+        "note_id": "s06-01-note01",
+        "midi": 64,
+        "start_beat": 128.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 1,
+        "mora": "れ",
+        "engine_mora": "れ",
+        "vowel": "え",
+        "note_id": "s06-01-note02",
+        "midi": 64,
+        "start_beat": 128.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 2,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s06-01-note03",
+        "midi": 68,
+        "start_beat": 129.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 3,
+        "mora": "だ",
+        "engine_mora": "だ",
+        "vowel": "あ",
+        "note_id": "s06-01-note04",
+        "midi": 71,
+        "start_beat": 129.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 4,
+        "mora": "け",
+        "engine_mora": "け",
+        "vowel": "え",
+        "note_id": "s06-01-note05",
+        "midi": 69,
+        "start_beat": 130.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 5,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s06-01-note06",
+        "midi": 68,
+        "start_beat": 130.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 6,
+        "mora": "な",
+        "engine_mora": "な",
+        "vowel": "あ",
+        "note_id": "s06-01-note07",
+        "midi": 66,
+        "start_beat": 132.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-01-lyric",
+        "index": 7,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s06-01-note08",
+        "midi": 64,
+        "start_beat": 133.0,
+        "seconds": 0.9868,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 0,
+        "mora": "う",
+        "engine_mora": "う",
+        "vowel": "う",
+        "note_id": "s06-02-note01",
+        "midi": 64,
+        "start_beat": 137.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s06-02-note02",
+        "midi": 68,
+        "start_beat": 137.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 2,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s06-02-note03",
+        "midi": 66,
+        "start_beat": 138.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 3,
+        "mora": "れ",
+        "engine_mora": "れ",
+        "vowel": "え",
+        "note_id": "s06-02-note04",
+        "midi": 63,
+        "start_beat": 140.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 4,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s06-02-note05",
+        "midi": 63,
+        "start_beat": 140.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 5,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s06-02-note06",
+        "midi": 66,
+        "start_beat": 140.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 6,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s06-02-note07",
+        "midi": 69,
+        "start_beat": 141.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 7,
+        "mora": "し",
+        "engine_mora": "し",
+        "vowel": "い",
+        "note_id": "s06-02-note08",
+        "midi": 66,
+        "start_beat": 141.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-02-lyric",
+        "index": 8,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s06-02-note09",
+        "midi": 63,
+        "start_beat": 142.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 0,
+        "mora": "き",
+        "engine_mora": "き",
+        "vowel": "い",
+        "note_id": "s06-03-note01",
+        "midi": 68,
+        "start_beat": 144.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 1,
+        "mora": "み",
+        "engine_mora": "み",
+        "vowel": "い",
+        "note_id": "s06-03-note02",
+        "midi": 71,
+        "start_beat": 145.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 2,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s06-03-note03",
+        "midi": 76,
+        "start_beat": 145.75,
+        "seconds": 0.8882,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 3,
+        "mora": "な",
+        "engine_mora": "な",
+        "vowel": "あ",
+        "note_id": "s06-03-note04",
+        "midi": 73,
+        "start_beat": 148.0,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s06-03-note05",
+        "midi": 73,
+        "start_beat": 148.25,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 5,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s06-03-note06",
+        "midi": 76,
+        "start_beat": 148.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 6,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s06-03-note07",
+        "midi": 78,
+        "start_beat": 149.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 7,
+        "mora": "よ",
+        "engine_mora": "よ",
+        "vowel": "お",
+        "note_id": "s06-03-note08",
+        "midi": 76,
+        "start_beat": 149.5,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s06-03-lyric",
+        "index": 8,
+        "mora": "ぶ",
+        "engine_mora": "ぶ",
+        "vowel": "う",
+        "note_id": "s06-03-note09",
+        "midi": 78,
+        "start_beat": 150.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s07-01-note01",
+        "midi": 61,
+        "start_beat": 152.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 1,
+        "mora": "か",
+        "engine_mora": "か",
+        "vowel": "あ",
+        "note_id": "s07-01-note02",
+        "midi": 64,
+        "start_beat": 153.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 2,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s07-01-note03",
+        "midi": 66,
+        "start_beat": 153.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 3,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s07-01-note04",
+        "midi": 69,
+        "start_beat": 154.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 4,
+        "mora": "つ",
+        "engine_mora": "つ",
+        "vowel": "う",
+        "note_id": "s07-01-note05",
+        "midi": 68,
+        "start_beat": 154.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 5,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s07-01-note06",
+        "midi": 66,
+        "start_beat": 155.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 6,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s07-01-note07",
+        "midi": 64,
+        "start_beat": 156.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 7,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s07-01-note08",
+        "midi": 66,
+        "start_beat": 157.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-01-lyric",
+        "index": 8,
+        "mora": "む",
+        "engine_mora": "む",
+        "vowel": "う",
+        "note_id": "s07-01-note09",
+        "midi": 69,
+        "start_beat": 158.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 0,
+        "mora": "ふ",
+        "engine_mora": "ふ",
+        "vowel": "う",
+        "note_id": "s07-02-note01",
+        "midi": 81,
+        "start_beat": 160.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 1,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s07-02-note02",
+        "midi": 80,
+        "start_beat": 161.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 2,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s07-02-note03",
+        "midi": 78,
+        "start_beat": 161.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 3,
+        "mora": "ご",
+        "engine_mora": "ご",
+        "vowel": "お",
+        "note_id": "s07-02-note04",
+        "midi": 76,
+        "start_beat": 162.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s07-02-note05",
+        "midi": 73,
+        "start_beat": 162.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 5,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s07-02-note06",
+        "midi": 72,
+        "start_beat": 164.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 6,
+        "mora": "ば",
+        "engine_mora": "ば",
+        "vowel": "あ",
+        "note_id": "s07-02-note07",
+        "midi": 74,
+        "start_beat": 165.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s07-02-lyric",
+        "index": 7,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s07-02-note08",
+        "midi": 76,
+        "start_beat": 166.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s08-01-note01",
+        "midi": 68,
+        "start_beat": 168.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s08-01-note02",
+        "midi": 71,
+        "start_beat": 169.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 2,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s08-01-note03",
+        "midi": 76,
+        "start_beat": 169.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 3,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s08-01-note04",
+        "midi": 80,
+        "start_beat": 170.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s08-01-note05",
+        "midi": 78,
+        "start_beat": 172.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 5,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s08-01-note06",
+        "midi": 76,
+        "start_beat": 172.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 6,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s08-01-note07",
+        "midi": 75,
+        "start_beat": 173.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-01-lyric",
+        "index": 7,
+        "mora": "に",
+        "engine_mora": "に",
+        "vowel": "い",
+        "note_id": "s08-01-note08",
+        "midi": 71,
+        "start_beat": 173.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 0,
+        "mora": "は",
+        "engine_mora": "は",
+        "vowel": "あ",
+        "note_id": "s08-02-note01",
+        "midi": 73,
+        "start_beat": 176.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 1,
+        "mora": "く",
+        "engine_mora": "く",
+        "vowel": "う",
+        "note_id": "s08-02-note02",
+        "midi": 73,
+        "start_beat": 176.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 2,
+        "mora": "せ",
+        "engine_mora": "せ",
+        "vowel": "え",
+        "note_id": "s08-02-note03",
+        "midi": 76,
+        "start_beat": 177.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 3,
+        "mora": "ん",
+        "engine_mora": "ん",
+        "vowel": null,
+        "note_id": "s08-02-note04",
+        "midi": 78,
+        "start_beat": 177.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 4,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s08-02-note05",
+        "midi": 76,
+        "start_beat": 178.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 5,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s08-02-note06",
+        "midi": 74,
+        "start_beat": 180.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 6,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s08-02-note07",
+        "midi": 76,
+        "start_beat": 181.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-02-lyric",
+        "index": 7,
+        "mora": "ぐ",
+        "engine_mora": "ぐ",
+        "vowel": "う",
+        "note_id": "s08-02-note08",
+        "midi": 80,
+        "start_beat": 182.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 0,
+        "mora": "ふ",
+        "engine_mora": "ふ",
+        "vowel": "う",
+        "note_id": "s08-03-note01",
+        "midi": 81,
+        "start_beat": 184.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 1,
+        "mora": "る",
+        "engine_mora": "る",
+        "vowel": "う",
+        "note_id": "s08-03-note02",
+        "midi": 80,
+        "start_beat": 185.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 2,
+        "mora": "え",
+        "engine_mora": "え",
+        "vowel": "え",
+        "note_id": "s08-03-note03",
+        "midi": 78,
+        "start_beat": 185.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 3,
+        "mora": "ご",
+        "engine_mora": "ご",
+        "vowel": "お",
+        "note_id": "s08-03-note04",
+        "midi": 76,
+        "start_beat": 186.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s08-03-note05",
+        "midi": 73,
+        "start_beat": 186.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 5,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s08-03-note06",
+        "midi": 72,
+        "start_beat": 188.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 6,
+        "mora": "ば",
+        "engine_mora": "ば",
+        "vowel": "あ",
+        "note_id": "s08-03-note07",
+        "midi": 74,
+        "start_beat": 189.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-03-lyric",
+        "index": 7,
+        "mora": "す",
+        "engine_mora": "す",
+        "vowel": "う",
+        "note_id": "s08-03-note08",
+        "midi": 76,
+        "start_beat": 190.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 0,
+        "mora": "こ",
+        "engine_mora": "こ",
+        "vowel": "お",
+        "note_id": "s08-04-note01",
+        "midi": 75,
+        "start_beat": 192.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 1,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s08-04-note02",
+        "midi": 76,
+        "start_beat": 192.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 2,
+        "mora": "て",
+        "engine_mora": "て",
+        "vowel": "え",
+        "note_id": "s08-04-note03",
+        "midi": 78,
+        "start_beat": 193.0,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 3,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s08-04-note04",
+        "midi": 75,
+        "start_beat": 194.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s08-04-note05",
+        "midi": 76,
+        "start_beat": 196.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 5,
+        "mora": "ど",
+        "engine_mora": "ど",
+        "vowel": "お",
+        "note_id": "s08-04-note06",
+        "midi": 80,
+        "start_beat": 196.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 6,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s08-04-note07",
+        "midi": 78,
+        "start_beat": 197.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-04-lyric",
+        "index": 7,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s08-04-note08",
+        "midi": 76,
+        "start_beat": 197.5,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 0,
+        "mora": "あ",
+        "engine_mora": "あ",
+        "vowel": "あ",
+        "note_id": "s08-05-note01",
+        "midi": 68,
+        "start_beat": 200.0,
+        "seconds": 0.3947,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 1,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s08-05-note02",
+        "midi": 71,
+        "start_beat": 201.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 2,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s08-05-note03",
+        "midi": 76,
+        "start_beat": 201.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 3,
+        "mora": "を",
+        "engine_mora": "を",
+        "vowel": "お",
+        "note_id": "s08-05-note04",
+        "midi": 80,
+        "start_beat": 202.0,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 4,
+        "mora": "ま",
+        "engine_mora": "ま",
+        "vowel": "あ",
+        "note_id": "s08-05-note05",
+        "midi": 78,
+        "start_beat": 204.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 5,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s08-05-note06",
+        "midi": 76,
+        "start_beat": 204.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 6,
+        "mora": "ず",
+        "engine_mora": "ず",
+        "vowel": "う",
+        "note_id": "s08-05-note07",
+        "midi": 75,
+        "start_beat": 205.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-05-lyric",
+        "index": 7,
+        "mora": "に",
+        "engine_mora": "に",
+        "vowel": "い",
+        "note_id": "s08-05-note08",
+        "midi": 71,
+        "start_beat": 205.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 0,
+        "mora": "こ",
+        "engine_mora": "こ",
+        "vowel": "お",
+        "note_id": "s08-06-note01",
+        "midi": 75,
+        "start_beat": 208.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 1,
+        "mora": "の",
+        "engine_mora": "の",
+        "vowel": "お",
+        "note_id": "s08-06-note02",
+        "midi": 76,
+        "start_beat": 208.5,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 2,
+        "mora": "て",
+        "engine_mora": "て",
+        "vowel": "え",
+        "note_id": "s08-06-note03",
+        "midi": 78,
+        "start_beat": 209.0,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 3,
+        "mora": "が",
+        "engine_mora": "が",
+        "vowel": "あ",
+        "note_id": "s08-06-note04",
+        "midi": 75,
+        "start_beat": 210.5,
+        "seconds": 0.5921,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 4,
+        "mora": "と",
+        "engine_mora": "と",
+        "vowel": "お",
+        "note_id": "s08-06-note05",
+        "midi": 76,
+        "start_beat": 212.0,
+        "seconds": 0.2961,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 5,
+        "mora": "ど",
+        "engine_mora": "ど",
+        "vowel": "お",
+        "note_id": "s08-06-note06",
+        "midi": 80,
+        "start_beat": 212.75,
+        "seconds": 0.0987,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 6,
+        "mora": "い",
+        "engine_mora": "い",
+        "vowel": "い",
+        "note_id": "s08-06-note07",
+        "midi": 78,
+        "start_beat": 213.0,
+        "seconds": 0.1974,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": true,
+        "sustained_half_second_or_more": false,
+        "long_special_review": false,
+        "short_mora_review": false
+      },
+      {
+        "lyric_id": "s08-06-lyric",
+        "index": 7,
+        "mora": "た",
+        "engine_mora": "た",
+        "vowel": "あ",
+        "note_id": "s08-06-note08",
+        "midi": 76,
+        "start_beat": 213.5,
+        "seconds": 0.7895,
+        "accent_vs_melody_review": false,
+        "upper_register_in_this_score": false,
+        "sustained_half_second_or_more": true,
+        "long_special_review": false,
+        "short_mora_review": false
+      }
+    ]
+  }
+}
