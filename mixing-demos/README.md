@@ -2,6 +2,8 @@
 
 [English](README.en.md) · [보컬 믹싱 샘플](../samples/README.md#보컬-믹싱) · [보컬 믹싱 사용 가이드](../zundamon-vocal-mixing/README.md)
 
+곡의 전개에 맞춘 믹스 계획과 기존 자동 믹스를 비교하려면 [새 믹싱 데모](research/README.md)에서 장르별 MP3와 효과별 비교를 확인한다.
+
 ## 비교 듣기
 
 드라이 원본 → 선명한 `clean` → 울림이 긴 `bloom` 순서다. 세 버전의 청취 음량은 약 −20 LUFS로 맞췄다.

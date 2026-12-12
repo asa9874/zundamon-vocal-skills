@@ -1,0 +1,128 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "highpass",
+          "hz": 92
+        },
+        "reason": "Clear sub-bass and low rumble before compression."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "bell",
+          "hz": 360,
+          "db": -2.6,
+          "q": 1.1
+        },
+        "reason": "Reduce lower mids."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "bell",
+          "hz": 2750,
+          "db": 4,
+          "q": 0.9
+        },
+        "reason": "Contrast lead presence."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "high_shelf",
+          "hz": 9900,
+          "db": 3.1,
+          "q": 0.7
+        },
+        "reason": "Contrast upper air."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "highpass",
+        "hz": 92,
+        "q": 0.85,
+        "db": 0,
+        "mix": 1
+      }
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "bell",
+        "hz": 360,
+        "q": 1.1,
+        "db": -2.6,
+        "mix": 1
+      }
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "bell",
+        "hz": 2750,
+        "q": 0.9,
+        "db": 4,
+        "mix": 1
+      }
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "high_shelf",
+        "hz": 9900,
+        "q": 0.7,
+        "db": 3.1,
+        "mix": 1
+      }
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 15.4133,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": -2.02,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.75,
+      "crest_db": 15.12,
+      "active_100ms_rms_p90_minus_p10_db": 10.51,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.76,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    },
+    "processed": {
+      "master_trim_db": -4.53,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -8.36,
+      "crest_db": 15.69,
+      "active_100ms_rms_p90_minus_p10_db": 12.6,
+      "stereo_correlation": 0.9988,
+      "side_to_mid_rms_db": -32.07,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    }
+  }
+}

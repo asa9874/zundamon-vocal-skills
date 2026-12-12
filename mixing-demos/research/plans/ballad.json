@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "description": "Three long phrases and more than a second of space between them. Keep the first line close and let selected ends bloom.",
+  "operations": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "highpass",
+        "hz": 71
+      },
+      "reason": "Clear sub-bass and low rumble before compression."
+    },
+    {
+      "type": "ride",
+      "target": "lead",
+      "params": {
+        "strength": 0.22,
+        "range_db": 1.8
+      },
+      "reason": "Support the quiet lines while retaining the original phrase dynamics."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 520,
+        "db": -1.5,
+        "q": 1.25
+      },
+      "reason": "Reduce buildup where the sustained vowel overlaps the arpeggio."
+    },
+    {
+      "type": "compress",
+      "target": "lead",
+      "params": {
+        "threshold_dbfs": -24.5,
+        "ratio": 1.8,
+        "attack_ms": 31,
+        "release_ms": 172,
+        "makeup_db": 1.1,
+        "mix": 0.67
+      },
+      "reason": "Let long notes stay expressive with a slow and gentle compress stage."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "high_shelf",
+        "hz": 9600,
+        "db": 2.4,
+        "q": 0.7
+      },
+      "reason": "Expose the breathy high end of the long notes."
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "params": {
+        "low_hz": 5200,
+        "high_hz": 9500,
+        "threshold_dbfs": -43,
+        "max_cut_db": 2.6,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+    },
+    {
+      "type": "reverb",
+      "target": "lead",
+      "params": {
+        "color": "hall",
+        "decay_s": 2.45,
+        "predelay_ms": 62,
+        "early": 0.15,
+        "damping_hz": 4900,
+        "send": 0.15,
+        "duck_db": 4.8
+      },
+      "reason": "Start close. Press into a soft hall on the long vowels with complete tails in the large gaps.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.065 },
+          { "time_s": 3.25, "value": 0.065 },
+          { "time_s": 4.48, "value": 0.2 },
+          { "time_s": 5.38, "value": 0.13 },
+          { "time_s": 6.2, "value": 0.11 },
+          { "time_s": 9.87, "value": 0.23 },
+          { "time_s": 11.2, "value": 0.17 },
+          { "time_s": 12, "value": 0.17 },
+          { "time_s": 14.02, "value": 0.27 }
+        ]
+      }
+    },
+    {
+      "type": "delay",
+      "target": "lead",
+      "params": {
+        "beats": 1,
+        "style": "pingpong",
+        "send": 0.09,
+        "feedback": 0.37,
+        "taps": 4,
+        "duck_db": 5
+      },
+      "reason": "Use the large gaps after the second phrase and finale for dark, low-in-the-mix quarter-note echoes.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0 },
+          { "time_s": 9.88, "value": 0 },
+          { "time_s": 10.16, "value": 0.195 },
+          { "time_s": 10.59, "value": 0 },
+          { "time_s": 14.03, "value": 0 },
+          { "time_s": 14.37, "value": 0.245 },
+          { "time_s": 14.69, "value": 0 }
+        ]
+      }
+    },
+    {
+      "type": "width",
+      "target": "reverb_return",
+      "params": {
+        "width": 1.35,
+        "above_hz": 260
+      },
+      "reason": "Widen the high tail above the center-focused vocal."
+    }
+  ]
+}

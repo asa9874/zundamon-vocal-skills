@@ -65,7 +65,7 @@ LLM이 악보, 일본어 가사와 반주를 읽고 가창 타이밍, 음의 끝
 | 원하는 작업 | 입력 | 사용 안내 |
 | --- | --- | --- |
 | 가창 연출 | 모라 단위 가창 악보, 선택적으로 반주 | [가창 연출 스킬](zundamon-vocal-performance/SKILL.md) · [파라미터와 실행 방법](zundamon-vocal-performance/references/parameters.md) |
-| 보컬 믹싱 | 보컬 WAV, 선택적으로 악보와 반주 | [보컬 믹싱 시작하기](zundamon-vocal-mixing/README.md) · [원본 → Clean → Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
+| 보컬 믹싱 | 보컬 WAV, 선택적으로 악보·반주·보컬 스템 | [보컬 믹싱 시작하기](zundamon-vocal-mixing/README.md) · [기존 믹스와 새 믹스 비교 MP3](mixing-demos/research/README.md) |
 | 일반 대화 FX | 대사 WAV | [대화 효과와 사용법](zundamon-vocal-effects/README.md#일반-대화) · [대화 FX Skill](zundamon-dialogue-effects/SKILL.md) |
 | 노래 FX | 가창 WAV, 효과에 따라 악보·코드·BPM | [노래 효과와 사용법](zundamon-singing-effects/README.md) · [노래 FX Skill](zundamon-singing-effects/SKILL.md) |
 

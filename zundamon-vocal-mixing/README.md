@@ -2,9 +2,21 @@
 
 [English](README.en.md) · [프로젝트 홈](../README.ko.md) · [믹싱 샘플](../mixing-demos/README.md) · [Codex Skill](SKILL.md)
 
-드라이 보컬을 받아 음량 편차와 치찰음을 다듬고, 멜로디에 맞춰 리버브와 딜레이를 붙인다. 악보가 있으면 음표 길이와 밀도를 참고한다. 반주가 있으면 보컬과 반주를 같은 타임라인에 배치한 비교 음원도 만든다.
+드라이 보컬과 반주를 분석하고, 어떤 대역을 비울지와 어느 프레이즈에서 밀도·거리·폭을 바꿀지 계획한다. 이미 제작한 더블과 하모니는 같은 타임라인에서 별도 스템으로 조절할 수 있다. [기존 믹스와 새 믹스 비교 듣기](../mixing-demos/research/README.md)
 
-## 첫 믹싱
+## 분석하고 믹싱 계획 적용하기
+
+Python 3.11 이상과 FFmpeg가 필요하다. 저장소 루트에서 다음 명령을 실행한다.
+
+```powershell
+python -m pip install -r zundamon-vocal-mixing/requirements.txt
+python zundamon-vocal-mixing/scripts/mix_vocal.py producer-study/renders/shared/studio.wav --score samples/shared/score.json --analyze-only --out mix-inspection
+python zundamon-vocal-mixing/scripts/mix_vocal.py producer-study/renders/shared/studio.wav --score samples/shared/score.json --plan zundamon-vocal-mixing/references/example-mix.json --out planned-mix --compare
+```
+
+반주는 `--backing instrumental.wav`, 기존 더블 등은 `--stem double_l=double-l.wav`로 지정한다. 파일 시작점을 서로 맞춘 뒤 넣는다. 보컬을 사이드체인 키로 지정하면 반주에서 겹치는 대역을 줄일 수 있다. 플레이트·룸·홀, 딜레이, EQ, 컴프레션, 새추레이션, 스테레오 폭을 곡의 큐에 맞춰 선택한다. [계획과 파라미터](references/mix-plan.md) · [상황별 의사결정](references/mix-decisions.md) · [연구 근거](references/research.md)
+
+## 기존 프로파일로 빠르게 믹싱하기
 
 Python 3.11 이상과 FFmpeg가 필요하다. 아래 예제는 저장소 루트에서 실행한다. 반주와 함께 렌더하려면 시작점이 맞는 파일을 `--backing instrumental.wav`로 지정한다.
 
@@ -26,7 +38,7 @@ python zundamon-vocal-mixing/scripts/mix_vocal.py producer-study/renders/shared/
 ## 출력 확인
 
 - `compare.mp3`에서 드라이와 믹싱한 보컬을 같은 음량으로 비교한다.
-- DAW에서 따로 조절할 때는 `lead-clean.wav`, `reverb.wav`, `delay.wav`를 같은 위치에 놓는다.
+- 계획 믹스는 `vocal-bus.wav`, `reverb.wav`, `delay.wav`를 합하면 `vocal-mixed.wav`가 된다. 기존 프로파일은 보컬 버스 대신 `lead-clean.wav`를 사용한다.
 - 완성 보컬은 `vocal-mixed.wav`에 있다. `--backing`을 지정했다면 반주를 포함한 `song-mix.wav`도 나온다.
 
 [출력 파일과 확인 방법](references/mix-decisions.md#outputs-and-checks) · [믹싱 기법과 검증 근거](references/research.md)

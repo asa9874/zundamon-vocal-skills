@@ -155,7 +155,8 @@ def process_lead(vocal, rate, active, info, profile, backing):
     }
 
 
-def stereo_room(rate, length_s, predelay, color):
+def stereo_room(rate, length_s, predelay, color, early=None, reflection_scale=1.,
+                diffusion_s=.078):
     """Decorrelated early reflections and damped diffusion, with unit IR energy."""
     size = round(rate * (length_s + predelay + .015))
     ir = np.zeros((size, 2))
@@ -164,10 +165,17 @@ def stereo_room(rate, length_s, predelay, color):
     rng = np.random.default_rng(7813)
     for channel, taps in enumerate(((.008, .021, .034, .056), (.012, .026, .043, .063))):
         raw = filtered(rng.standard_normal(len(t)), rate, color, 'lowpass')
-        envelope = smoothstep((t - .013) / .078) * np.exp(-np.log(1000) * t / length_s)
+        envelope = smoothstep((t - .013 * reflection_scale) / diffusion_s)
+        envelope *= np.exp(-np.log(1000) * t / length_s)
         ir[start:, channel] = raw * envelope / (np.linalg.norm(raw * envelope) + 1e-12)
+        if early is not None:
+            ir[:, channel] *= np.sqrt(1 - early)
+            normalization = np.linalg.norm([.23, -.16, .13, -.10])
+        else:
+            normalization = 1.
         for delay, amplitude in zip(taps, (.23, -.16, .13, -.10), strict=True):
-            ir[start + round(rate * delay), channel] += amplitude
+            weight = amplitude if early is None else np.sqrt(early) * amplitude / normalization
+            ir[start + round(rate * delay * reflection_scale), channel] += weight
         ir[:, channel] /= np.linalg.norm(ir[:, channel])
     return ir
 

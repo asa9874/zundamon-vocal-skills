@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "description": "Riff-led excerpt. Start close, increase density and plate width over the last two phrases, then throw the cadence.",
+  "operations": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "highpass",
+        "hz": 92
+      },
+      "reason": "Clear sub-bass and low rumble before compression."
+    },
+    {
+      "type": "ride",
+      "target": "lead",
+      "params": {
+        "strength": 0.26,
+        "range_db": 2.2
+      },
+      "reason": "Bring quieter syllables up before peak control."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 380,
+        "db": -2.1,
+        "q": 1.15
+      },
+      "reason": "Open room around the backing's lower guitar harmonics."
+    },
+    {
+      "type": "compress",
+      "target": "lead",
+      "params": {
+        "threshold_dbfs": -28,
+        "ratio": 3,
+        "attack_ms": 18,
+        "release_ms": 98,
+        "makeup_db": 2.6,
+        "mix": 0.84
+      },
+      "reason": "Steady the vowel sustain and leave a longer attack for the riff and consonants."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 2750,
+        "db": 3.5,
+        "q": 0.82
+      },
+      "reason": "Define the upper midrange against riff accents."
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "params": {
+        "low_hz": 5100,
+        "high_hz": 8500,
+        "threshold_dbfs": -42,
+        "max_cut_db": 3.8,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+    },
+    {
+      "type": "saturate",
+      "target": "lead",
+      "params": {
+        "drive_db": 19,
+        "low_hz": 350,
+        "high_hz": 5900,
+        "mix": 0.2,
+        "trim_db": 0.4
+      },
+      "reason": "Add parallel harmonic grit to the strongest lead notes.",
+      "automation": {
+        "mix": [
+          { "time_s": 0, "value": 0.14 },
+          { "time_s": 6.5, "value": 0.14 },
+          { "time_s": 7.1, "value": 0.28 },
+          { "time_s": 9.6, "value": 0.28 },
+          { "time_s": 10.2, "value": 0.47 }
+        ]
+      }
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "backing",
+      "params": {
+        "source": "lead",
+        "low_hz": 275,
+        "high_hz": 820,
+        "threshold_dbfs": -37,
+        "max_cut_db": 3.5,
+        "attack_ms": 8,
+        "release_ms": 125
+      },
+      "reason": "Cut competing lower-mid guitar body while the singer occupies the same band."
+    },
+    {
+      "type": "gain",
+      "target": "lead",
+      "params": {
+        "db": 0
+      },
+      "reason": "Keep the first phrase close and raise the last two phrases with the guitar hook.",
+      "automation": {
+        "db": [
+          { "time_s": 0, "value": -0.75 },
+          { "time_s": 3.4, "value": -0.75 },
+          { "time_s": 3.9, "value": 0 },
+          { "time_s": 9.5, "value": 0 },
+          { "time_s": 10.25, "value": 1.4 },
+          { "time_s": 14.7, "value": 1.4 }
+        ]
+      }
+    },
+    {
+      "type": "reverb",
+      "target": "lead",
+      "params": {
+        "color": "plate",
+        "decay_s": 1.05,
+        "predelay_ms": 43,
+        "damping_hz": 6400,
+        "early": 0.18,
+        "send": 0.17,
+        "duck_db": 4.2
+      },
+      "reason": "Open the plate on the second half. The dry syllables stay in front.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.07 },
+          { "time_s": 6.55, "value": 0.07 },
+          { "time_s": 7.1, "value": 0.17 },
+          { "time_s": 9.85, "value": 0.17 },
+          { "time_s": 10.4, "value": 0.29 }
+        ]
+      }
+    },
+    {
+      "type": "delay",
+      "target": "lead",
+      "params": {
+        "beats": 0.75,
+        "send": 0.09,
+        "feedback": 0.34,
+        "taps": 4,
+        "duck_db": 3.5
+      },
+      "reason": "Throw a dotted eighth off the cadence near 9.7 seconds and the last vowel.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.025 },
+          { "time_s": 9.32, "value": 0.025 },
+          { "time_s": 9.54, "value": 0.36 },
+          { "time_s": 9.75, "value": 0.39 },
+          { "time_s": 9.98, "value": 0 },
+          { "time_s": 14.27, "value": 0 },
+          { "time_s": 14.48, "value": 0.35 },
+          { "time_s": 14.63, "value": 0.35 },
+          { "time_s": 14.83, "value": 0 }
+        ]
+      }
+    },
+    {
+      "type": "width",
+      "target": "reverb_return",
+      "params": {
+        "above_hz": 320,
+        "width": 1.2
+      },
+      "reason": "Open stereo reflections only at the late highlight.",
+      "automation": {
+        "width": [
+          { "time_s": 0, "value": 1 },
+          { "time_s": 9.75, "value": 1 },
+          { "time_s": 10.5, "value": 1.65 }
+        ]
+      }
+    },
+    {
+      "type": "compress",
+      "target": "vocal_bus",
+      "params": {
+        "threshold_dbfs": -28,
+        "ratio": 5,
+        "attack_ms": 12,
+        "release_ms": 87,
+        "max_gr_db": 10,
+        "makeup_db": 4,
+        "mix": 0.26
+      },
+      "reason": "Parallel bus density on louder lead passages.",
+      "automation": {
+        "mix": [
+          { "time_s": 0, "value": 0.14 },
+          { "time_s": 6.75, "value": 0.14 },
+          { "time_s": 7.15, "value": 0.28 },
+          { "time_s": 9.95, "value": 0.28 },
+          { "time_s": 10.5, "value": 0.52 }
+        ]
+      }
+    }
+  ]
+}

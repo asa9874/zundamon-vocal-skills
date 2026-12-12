@@ -2,7 +2,18 @@
 
 [Mixing guide](../README.md) · [Implementation and evidence](research.md)
 
-## Pick a delivery
+## Plan a mix around the song
+
+1. Listen for a specific conflict in the full mix. Compare the same words in solo and with backing. Check whether the issue follows individual morae, louder sections, a particular backing instrument, or a wet return. Use `analysis.json` to find candidate frequency bands and phrase boundaries. Confirm musical sections against the actual recording or score.
+2. Correct first. If the tone requires it, use a conservative high-pass and a narrow or modest broad cut before compression. Try gentle gain riding for unstable syllables. A slower compressor attack can retain mora edges. A second parallel stage or the vocal bus can add density where the song asks for it.
+3. Compare additive and subtractive options. If the lead is bright and still buried, try carving the competing backing band during active words. If the tone lacks air in solo, lift a high shelf and reassess sibilants and fatigue in the mix. If clipped consonants or changes in note articulation already exist in the dry file, revisit vocal-performance.
+4. Design space relative to the next lyric. Start with a filtered, quiet send. Choose pre-delay from how much direct attack should be heard. Use a short room for fast text, space around long notes or section transitions for longer returns, and phrase-ending delay throws where the next line has space. For an intentionally tight final entrance, automate the send down before the entrance and monitor the existing tail under ducking.
+5. For extra width, keep the direct lead centered. Pan and darken independently recorded layers as appropriate. Increase the side component of existing stereo layers or returns. If mono loses the hook or changes the vocal placement, return to the centered signal and reduce the layer or the widening.
+6. Compare at matched integrated loudness. Audition dry, core, and automated versions against the same backing and the same lyric locations. Recheck sibilants after saturation or a shelf, check for pumping after adding a sidechain, and compare the first and last phrase at low playback volume.
+
+Plan format and controls are in [Mix plans](mix-plan.md). Production references and the limits of what was measured are in [Implementation and evidence](research.md).
+
+## Pick a legacy profile
 
 | Request or material | Mode | What to listen for |
 | --- | --- | --- |

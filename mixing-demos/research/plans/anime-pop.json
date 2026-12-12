@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "description": "Added syncopated chord ostinato. Make space around its upper mids and save the longer halo for high phrases.",
+  "operations": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "highpass",
+        "hz": 96
+      },
+      "reason": "Clear sub-bass and low rumble before compression."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 405,
+        "db": -1.2,
+        "q": 1
+      },
+      "reason": "Keep room for bass and kick around the rising melody."
+    },
+    {
+      "type": "compress",
+      "target": "lead",
+      "params": {
+        "threshold_dbfs": -27.5,
+        "ratio": 3.2,
+        "attack_ms": 12,
+        "release_ms": 86,
+        "makeup_db": 2.4,
+        "mix": 0.81
+      },
+      "reason": "Stabilize high sung syllables against the added syncopated synth."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 3070,
+        "db": 2.8,
+        "q": 0.82
+      },
+      "reason": "Lift the consonant and vowel edge in gaps between synth chords."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "high_shelf",
+        "hz": 10100,
+        "db": 2.3,
+        "q": 0.7
+      },
+      "reason": "Raise air above the chord ostinato."
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "params": {
+        "low_hz": 5250,
+        "high_hz": 9200,
+        "threshold_dbfs": -43,
+        "max_cut_db": 4.5,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "backing",
+      "params": {
+        "source": "lead",
+        "low_hz": 950,
+        "high_hz": 3350,
+        "threshold_dbfs": -38,
+        "max_cut_db": 5,
+        "attack_ms": 8,
+        "release_ms": 125
+      },
+      "reason": "Dynamically clear the overlapping ostinato while preserving its offbeat gaps."
+    },
+    {
+      "type": "saturate",
+      "target": "lead",
+      "params": {
+        "drive_db": 17,
+        "low_hz": 380,
+        "high_hz": 6000,
+        "mix": 0.25
+      },
+      "reason": "Blend in denser high vowels for the last phrases.",
+      "automation": {
+        "mix": [
+          { "time_s": 0, "value": 0.22 },
+          { "time_s": 7.2, "value": 0.22 },
+          { "time_s": 7.9, "value": 0.32 },
+          { "time_s": 11, "value": 0.32 },
+          { "time_s": 11.65, "value": 0.48 }
+        ]
+      }
+    },
+    {
+      "type": "reverb",
+      "target": "lead",
+      "params": {
+        "color": "hall",
+        "decay_s": 1.7,
+        "predelay_ms": 52,
+        "early": 0.22,
+        "damping_hz": 5600,
+        "send": 0.16,
+        "duck_db": 6.5
+      },
+      "reason": "Leave a long damped halo as the phrase opens, with stronger clearance under lyrics.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.055 },
+          { "time_s": 7.46, "value": 0.055 },
+          { "time_s": 8.1, "value": 0.17 },
+          { "time_s": 10.9, "value": 0.17 },
+          { "time_s": 11.45, "value": 0.27 }
+        ]
+      }
+    },
+    {
+      "type": "delay",
+      "target": "lead",
+      "params": {
+        "beats": 0.5,
+        "send": 0.08,
+        "feedback": 0.31,
+        "taps": 4,
+        "duck_db": 5.5
+      },
+      "reason": "Add short syncopated repeats at the last two endings.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.01 },
+          { "time_s": 10.41, "value": 0.01 },
+          { "time_s": 10.77, "value": 0.27 },
+          { "time_s": 11.02, "value": 0.02 },
+          { "time_s": 14.18, "value": 0.02 },
+          { "time_s": 14.38, "value": 0.31 },
+          { "time_s": 14.65, "value": 0 }
+        ]
+      }
+    },
+    {
+      "type": "width",
+      "target": "reverb_return",
+      "params": {
+        "width": 1.6,
+        "above_hz": 440
+      },
+      "reason": "Put the brighter part of the late tail in the sides."
+    }
+  ]
+}

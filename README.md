@@ -65,7 +65,7 @@ Compare 18 dialogue pairs and 5 singing pairs. Each row uses the same VOICEVOX p
 | Task | Input | Guide |
 | --- | --- | --- |
 | Singing performance | Mora-aligned score and optional backing | [Vocal performance skill](zundamon-vocal-performance/SKILL.md) · [Performance plan and commands](zundamon-vocal-performance/references/parameters.md) |
-| Vocal mixing | Vocal WAV, optional score and backing | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Dry, Clean and Bloom MP3](mixing-demos/dry-clean-bloom.mp3) |
+| Vocal mixing | Vocal WAV, optional score, backing and supporting stems | [Get started with vocal mixing](zundamon-vocal-mixing/README.en.md) · [Legacy vs. planned mix MP3s](mixing-demos/research/README.en.md) |
 | Dialogue FX | Dialogue WAV | [Dialogue effects and controls](zundamon-vocal-effects/README.en.md#dialogue) · [Dialogue FX skill](zundamon-dialogue-effects/SKILL.md) |
 | Singing FX | Sung WAV, score and chords as needed | [Singing effects and controls](zundamon-singing-effects/README.en.md) · [Singing FX skill](zundamon-singing-effects/SKILL.md) |
 

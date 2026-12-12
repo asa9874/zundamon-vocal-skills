@@ -2,6 +2,8 @@
 
 [한국어](README.md) · [Vocal mixing samples](../samples/README.en.md#vocal-mixing) · [Vocal mixing guide](../zundamon-vocal-mixing/README.en.md)
 
+For legacy A/B comparisons and isolated effects from the newer plan-based mixer, see the [mixing study](research/README.en.md).
+
 ## Listen to the comparisons
 
 The comparison plays the dry take, the clear `clean` mix and the more spacious `bloom` mix in order. All three are matched at about −20 LUFS.

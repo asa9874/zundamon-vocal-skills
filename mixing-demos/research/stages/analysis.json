@@ -1,0 +1,165 @@
+{
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "core",
+    "static",
+    "automated"
+  ],
+  "take_seconds": 16.6633,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": -1.29,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -6.92,
+      "crest_db": 15.57,
+      "active_100ms_rms_p90_minus_p10_db": 10.51,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.77,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    },
+    "core": {
+      "master_trim_db": -0.67,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.71,
+      "crest_db": 14.78,
+      "active_100ms_rms_p90_minus_p10_db": 8.53,
+      "stereo_correlation": 0.9981,
+      "side_to_mid_rms_db": -30.19,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    },
+    "static": {
+      "master_trim_db": -0.13,
+      "integrated_lufs": -18.01,
+      "true_peak_dbtp": -8.08,
+      "crest_db": 14.21,
+      "active_100ms_rms_p90_minus_p10_db": 7.52,
+      "stereo_correlation": 0.9619,
+      "side_to_mid_rms_db": -17.1,
+      "mono_fold_vs_stereo_rms_db": -0.08,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    },
+    "automated": {
+      "master_trim_db": -0.31,
+      "integrated_lufs": -18.01,
+      "true_peak_dbtp": -7.64,
+      "crest_db": 14.83,
+      "active_100ms_rms_p90_minus_p10_db": 7.89,
+      "stereo_correlation": 0.8944,
+      "side_to_mid_rms_db": -12.52,
+      "mono_fold_vs_stereo_rms_db": -0.24,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    }
+  },
+  "phrase_contrast": {
+    "static": [
+      {
+        "start_seconds": 0.2,
+        "end_seconds": 1.3858,
+        "dry_bus_rms_dbfs": -24.82,
+        "return_to_bus_rms_db": -14.17,
+        "return_side_to_mid_db": 1.68
+      },
+      {
+        "start_seconds": 1.49,
+        "end_seconds": 1.72,
+        "dry_bus_rms_dbfs": -22.06,
+        "return_to_bus_rms_db": -15.91,
+        "return_side_to_mid_db": 1.17
+      },
+      {
+        "start_seconds": 1.88,
+        "end_seconds": 2.88,
+        "dry_bus_rms_dbfs": -23.66,
+        "return_to_bus_rms_db": -13.26,
+        "return_side_to_mid_db": 1.93
+      },
+      {
+        "start_seconds": 3.7,
+        "end_seconds": 6.6,
+        "dry_bus_rms_dbfs": -25.25,
+        "return_to_bus_rms_db": -13.67,
+        "return_side_to_mid_db": 1.48
+      },
+      {
+        "start_seconds": 6.85,
+        "end_seconds": 9.67,
+        "dry_bus_rms_dbfs": -23.0,
+        "return_to_bus_rms_db": -12.97,
+        "return_side_to_mid_db": 2.77
+      },
+      {
+        "start_seconds": 10.22,
+        "end_seconds": 11.56,
+        "dry_bus_rms_dbfs": -23.43,
+        "return_to_bus_rms_db": -13.56,
+        "return_side_to_mid_db": 0.75
+      },
+      {
+        "start_seconds": 11.8,
+        "end_seconds": 14.63,
+        "dry_bus_rms_dbfs": -20.97,
+        "return_to_bus_rms_db": -13.85,
+        "return_side_to_mid_db": 2.26
+      }
+    ],
+    "automated": [
+      {
+        "start_seconds": 0.2,
+        "end_seconds": 1.3858,
+        "dry_bus_rms_dbfs": -25.47,
+        "return_to_bus_rms_db": -22.65,
+        "return_side_to_mid_db": 0.61
+      },
+      {
+        "start_seconds": 1.49,
+        "end_seconds": 1.72,
+        "dry_bus_rms_dbfs": -22.39,
+        "return_to_bus_rms_db": -24.76,
+        "return_side_to_mid_db": -0.13
+      },
+      {
+        "start_seconds": 1.88,
+        "end_seconds": 2.88,
+        "dry_bus_rms_dbfs": -24.2,
+        "return_to_bus_rms_db": -21.98,
+        "return_side_to_mid_db": 0.75
+      },
+      {
+        "start_seconds": 3.7,
+        "end_seconds": 6.6,
+        "dry_bus_rms_dbfs": -25.3,
+        "return_to_bus_rms_db": -22.11,
+        "return_side_to_mid_db": 0.33
+      },
+      {
+        "start_seconds": 6.85,
+        "end_seconds": 9.67,
+        "dry_bus_rms_dbfs": -23.13,
+        "return_to_bus_rms_db": -14.1,
+        "return_side_to_mid_db": 1.6
+      },
+      {
+        "start_seconds": 10.22,
+        "end_seconds": 11.56,
+        "dry_bus_rms_dbfs": -23.12,
+        "return_to_bus_rms_db": -6.94,
+        "return_side_to_mid_db": 3.65
+      },
+      {
+        "start_seconds": 11.8,
+        "end_seconds": 14.63,
+        "dry_bus_rms_dbfs": -21.15,
+        "return_to_bus_rms_db": -6.71,
+        "return_side_to_mid_db": 5.41
+      }
+    ]
+  }
+}

@@ -2,6 +2,21 @@
 
 [Mixing guide](../README.md) · [Mix decisions and outputs](mix-decisions.md)
 
+## Japanese production examples
+
+| Producer or source | What they documented | What this skill takes from it |
+| --- | --- | --- |
+| Aqu3ra, 「ロンリーユニバース」 | De-esser, compression, EQ and additional character processing on Miku. The chorus's v flower part uses separate distortion and chorus. Some attack shaping is automated. | Change density and width at particular entrances. Apply controlled saturation and use an existing stereo layer or return instead of generating a singer. [Producer interview](https://sonicwire.com/news/blog/2020/11/aqu3ra-vocal-fx-chain) |
+| はるまきごはん | Separates human-vocal and VOCALOID processing. Uses excitation for the synth vocal and describes shallow long ambience and filter moves on long notes. | Audition a nearly dry line and a longer, filtered return at a sustained ending. Listen again after adding a high shelf or color. [Producer interview](https://sonicwire.com/news/blog/2020/10/harumakigohan-vocal-fx-chain) |
+| DIVELA | Uses multiband compression for vocal body. Offers a ping-pong example around 2–8% wet, and a separate special-case 25% quarter-note effect. | Start with shallow recurring repeats and raise the send at selected ends. An insert wet percentage and this renderer's send gain have different signal paths. [Producer interview](https://sonicwire.com/news/blog/2021/02/divela-vocal-fx-chain) |
+| R Sound Design, 「Forward」 | Controls Japanese sibilants, uses a boost near 11 kHz and widens a chorus lead. | Pick a measured high band for sibilance, test air on the given vocal, and limit wide layers to the cue that needs them. [Producer interview](https://sonicwire.com/news/blog/2021/03/r-sound-design-vocal-fx-chain) |
+| 東京真中, 「メモリ」 | Describes expanding reverberation in the Bメロ and pulling it back elsewhere to shape the song. | Try a closer, more direct chorus after a wider build. The J-POP demo uses the return level to test this contrast. [Producer interview](https://sonicwire.com/news/blog/2026/12/tokyomanaka) |
+| AES vocal clarity study | Found a listener-measured benefit from some mixing treatments in its popular music test. | Use level-matched listening to evaluate lyrics. Frequency-band ratios are an acoustic diagnostic. [AES paper 9445](https://aes.org/publications/elibrary/elibrary-page/?id=18001) |
+
+The disclosed chains cover individual songs and differing source voices. Several producers describe using EQ, compression and time effects, with different settings and reasons. The interviews give specific examples for OTT, saturation and widening. They do not estimate how often these techniques are used across Vocaloid or utaite music. The suggested starting ranges in [Plan and controls](mix-plan.md) are engineering choices for this renderer. Utaite production also involves recording and performance edits that this skill leaves to the supplied tracks. [SONICWIRE utaite workflow](https://sonicwire.com/news/blog/2024/04/vocal-rec-mix)
+
+The study reports BS.1770-style integrated loudness and true peak from FFmpeg and uses fixed gain for review. −18 LUFS is the comparison target for these files. [ITU-R BS.1770-5](https://www.itu.int/rec/R-REC-BS.1770-5-202311-I) · [FFmpeg loudnorm](https://ffmpeg.org/ffmpeg-filters.html#loudnorm)
+
 ## Production methods applied
 
 | Source | Applied technique |

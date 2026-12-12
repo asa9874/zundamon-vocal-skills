@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "dynamic_eq",
+        "target": "backing",
+        "params": {
+          "source": "lead",
+          "low_hz": 300,
+          "high_hz": 1280,
+          "threshold_dbfs": -44,
+          "max_cut_db": 6,
+          "attack_ms": 8,
+          "release_ms": 125
+        },
+        "reason": "Isolate the effect of keeping the lead intact and cutting the competing guitar band."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "dynamic_eq",
+      "target": "backing",
+      "settings": {
+        "source": "lead",
+        "low_hz": 300,
+        "high_hz": 1280,
+        "threshold_dbfs": -44,
+        "max_cut_db": 6,
+        "attack_ms": 8,
+        "release_ms": 125
+      },
+      "max_band_cut_control_db": 6.0
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 15.4133,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": 0.0,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.74,
+      "crest_db": 15.12,
+      "active_100ms_rms_p90_minus_p10_db": 10.49,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.76,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    },
+    "processed": {
+      "master_trim_db": -1.94,
+      "integrated_lufs": -18.01,
+      "true_peak_dbtp": -7.52,
+      "crest_db": 15.42,
+      "active_100ms_rms_p90_minus_p10_db": 10.79,
+      "stereo_correlation": 0.9989,
+      "side_to_mid_rms_db": -32.42,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    }
+  }
+}
