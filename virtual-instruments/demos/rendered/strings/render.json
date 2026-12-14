@@ -1,0 +1,48 @@
+{
+  "title": "Strings",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -26.96,
+    "true_peak_dbtp": -12.58
+  },
+  "stems": {
+    "strings": {
+      "instrument": "strings",
+      "backend": "sfz",
+      "name": "VPO Orchestral String Sections",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/all-strings-SEC-PERF-panned.sfz",
+      "source": "Virtual Playing Orchestra 3.3",
+      "notes": 20,
+      "keyswitches": 0,
+      "controllers": [
+        1
+      ],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -12.589,
+      "raw_rms_dbfs": -31.922,
+      "unique_scheduled_onsets": 20,
+      "first_expected_sample": 13653,
+      "first_active_sample": 14477,
+      "first_onset_delta_ms": 17.167,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

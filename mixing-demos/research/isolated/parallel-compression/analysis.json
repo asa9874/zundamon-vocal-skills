@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "compress",
+        "target": "lead",
+        "params": {
+          "threshold_dbfs": -36,
+          "ratio": 5,
+          "attack_ms": 13,
+          "release_ms": 105,
+          "makeup_db": 8,
+          "mix": 0.62
+        },
+        "reason": "Audition a strong parallel density stage by itself."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "compress",
+      "target": "lead",
+      "settings": {
+        "threshold_dbfs": -36,
+        "ratio": 5,
+        "attack_ms": 13,
+        "release_ms": 105,
+        "knee_db": 6,
+        "max_gr_db": 8,
+        "makeup_db": 8,
+        "mix": 0.62
+      },
+      "max_detector_reduction_db": 8.0
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 15.4133,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": 0.0,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.74,
+      "crest_db": 15.12,
+      "active_100ms_rms_p90_minus_p10_db": 10.49,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.76,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    },
+    "processed": {
+      "master_trim_db": -2.05,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.7,
+      "crest_db": 15.14,
+      "active_100ms_rms_p90_minus_p10_db": 10.78,
+      "stereo_correlation": 0.9984,
+      "side_to_mid_rms_db": -30.83,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    }
+  }
+}

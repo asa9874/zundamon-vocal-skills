@@ -1,0 +1,502 @@
+{
+  "version": 1,
+  "title": "Acoustic Guitar",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "acoustic-guitar",
+      "role": "instrument",
+      "instrument": "acoustic-guitar"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 0.1,
+      "duration_beats": 0.72,
+      "velocity": 0.7
+    },
+    {
+      "id": "vi-0001",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 0.132,
+      "duration_beats": 0.62,
+      "velocity": 0.6649999999999999
+    },
+    {
+      "id": "vi-0002",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 0.164,
+      "duration_beats": 0.62,
+      "velocity": 0.6299999999999999
+    },
+    {
+      "id": "vi-0003",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 0.196,
+      "duration_beats": 0.62,
+      "velocity": 0.595
+    },
+    {
+      "id": "vi-0004",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 0.228,
+      "duration_beats": 0.62,
+      "velocity": 0.5599999999999999
+    },
+    {
+      "id": "vi-0005",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 1.52,
+      "duration_beats": 0.72,
+      "velocity": 0.52
+    },
+    {
+      "id": "vi-0006",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 1.552,
+      "duration_beats": 0.62,
+      "velocity": 0.485
+    },
+    {
+      "id": "vi-0007",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 1.584,
+      "duration_beats": 0.62,
+      "velocity": 0.45
+    },
+    {
+      "id": "vi-0008",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 1.616,
+      "duration_beats": 0.62,
+      "velocity": 0.41500000000000004
+    },
+    {
+      "id": "vi-0009",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 1.6480000000000001,
+      "duration_beats": 0.62,
+      "velocity": 0.38
+    },
+    {
+      "id": "vi-0010",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 2.76,
+      "duration_beats": 0.72,
+      "velocity": 0.79
+    },
+    {
+      "id": "vi-0011",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 2.792,
+      "duration_beats": 0.62,
+      "velocity": 0.755
+    },
+    {
+      "id": "vi-0012",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 2.824,
+      "duration_beats": 0.62,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0013",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 2.856,
+      "duration_beats": 0.62,
+      "velocity": 0.685
+    },
+    {
+      "id": "vi-0014",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 2.888,
+      "duration_beats": 0.62,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0015",
+      "track": "acoustic-guitar",
+      "midi": 41,
+      "start_beat": 4.0,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0016",
+      "track": "acoustic-guitar",
+      "midi": 53,
+      "start_beat": 4.51,
+      "duration_beats": 0.49,
+      "velocity": 0.5800000000000001
+    },
+    {
+      "id": "vi-0017",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 5.02,
+      "duration_beats": 0.49,
+      "velocity": 0.62
+    },
+    {
+      "id": "vi-0018",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 5.53,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0019",
+      "track": "acoustic-guitar",
+      "midi": 48,
+      "start_beat": 6.04,
+      "duration_beats": 0.49,
+      "velocity": 0.5800000000000001
+    },
+    {
+      "id": "vi-0020",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 6.55,
+      "duration_beats": 0.49,
+      "velocity": 0.62
+    },
+    {
+      "id": "vi-0021",
+      "track": "acoustic-guitar",
+      "midi": 53,
+      "start_beat": 7.0600000000000005,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0022",
+      "track": "acoustic-guitar",
+      "midi": 43,
+      "start_beat": 8.1,
+      "duration_beats": 0.72,
+      "velocity": 0.7
+    },
+    {
+      "id": "vi-0023",
+      "track": "acoustic-guitar",
+      "midi": 50,
+      "start_beat": 8.132,
+      "duration_beats": 0.62,
+      "velocity": 0.6649999999999999
+    },
+    {
+      "id": "vi-0024",
+      "track": "acoustic-guitar",
+      "midi": 55,
+      "start_beat": 8.164,
+      "duration_beats": 0.62,
+      "velocity": 0.6299999999999999
+    },
+    {
+      "id": "vi-0025",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 8.196,
+      "duration_beats": 0.62,
+      "velocity": 0.595
+    },
+    {
+      "id": "vi-0026",
+      "track": "acoustic-guitar",
+      "midi": 62,
+      "start_beat": 8.228,
+      "duration_beats": 0.62,
+      "velocity": 0.5599999999999999
+    },
+    {
+      "id": "vi-0027",
+      "track": "acoustic-guitar",
+      "midi": 62,
+      "start_beat": 9.52,
+      "duration_beats": 0.72,
+      "velocity": 0.52
+    },
+    {
+      "id": "vi-0028",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 9.552,
+      "duration_beats": 0.62,
+      "velocity": 0.485
+    },
+    {
+      "id": "vi-0029",
+      "track": "acoustic-guitar",
+      "midi": 55,
+      "start_beat": 9.584,
+      "duration_beats": 0.62,
+      "velocity": 0.45
+    },
+    {
+      "id": "vi-0030",
+      "track": "acoustic-guitar",
+      "midi": 50,
+      "start_beat": 9.616,
+      "duration_beats": 0.62,
+      "velocity": 0.41500000000000004
+    },
+    {
+      "id": "vi-0031",
+      "track": "acoustic-guitar",
+      "midi": 43,
+      "start_beat": 9.648,
+      "duration_beats": 0.62,
+      "velocity": 0.38
+    },
+    {
+      "id": "vi-0032",
+      "track": "acoustic-guitar",
+      "midi": 43,
+      "start_beat": 10.76,
+      "duration_beats": 0.72,
+      "velocity": 0.79
+    },
+    {
+      "id": "vi-0033",
+      "track": "acoustic-guitar",
+      "midi": 50,
+      "start_beat": 10.792,
+      "duration_beats": 0.62,
+      "velocity": 0.755
+    },
+    {
+      "id": "vi-0034",
+      "track": "acoustic-guitar",
+      "midi": 55,
+      "start_beat": 10.824,
+      "duration_beats": 0.62,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0035",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 10.856,
+      "duration_beats": 0.62,
+      "velocity": 0.685
+    },
+    {
+      "id": "vi-0036",
+      "track": "acoustic-guitar",
+      "midi": 62,
+      "start_beat": 10.888,
+      "duration_beats": 0.62,
+      "velocity": 0.65
+    },
+    {
+      "id": "vi-0037",
+      "track": "acoustic-guitar",
+      "midi": 43,
+      "start_beat": 12.0,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0038",
+      "track": "acoustic-guitar",
+      "midi": 55,
+      "start_beat": 12.51,
+      "duration_beats": 0.49,
+      "velocity": 0.5800000000000001
+    },
+    {
+      "id": "vi-0039",
+      "track": "acoustic-guitar",
+      "midi": 62,
+      "start_beat": 13.02,
+      "duration_beats": 0.49,
+      "velocity": 0.62
+    },
+    {
+      "id": "vi-0040",
+      "track": "acoustic-guitar",
+      "midi": 59,
+      "start_beat": 13.53,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0041",
+      "track": "acoustic-guitar",
+      "midi": 50,
+      "start_beat": 14.04,
+      "duration_beats": 0.49,
+      "velocity": 0.5800000000000001
+    },
+    {
+      "id": "vi-0042",
+      "track": "acoustic-guitar",
+      "midi": 62,
+      "start_beat": 14.55,
+      "duration_beats": 0.49,
+      "velocity": 0.62
+    },
+    {
+      "id": "vi-0043",
+      "track": "acoustic-guitar",
+      "midi": 55,
+      "start_beat": 15.06,
+      "duration_beats": 0.49,
+      "velocity": 0.54
+    },
+    {
+      "id": "vi-0044",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 16.1,
+      "duration_beats": 0.72,
+      "velocity": 0.7
+    },
+    {
+      "id": "vi-0045",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 16.132,
+      "duration_beats": 0.62,
+      "velocity": 0.6649999999999999
+    },
+    {
+      "id": "vi-0046",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 16.164,
+      "duration_beats": 0.62,
+      "velocity": 0.6299999999999999
+    },
+    {
+      "id": "vi-0047",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 16.196,
+      "duration_beats": 0.62,
+      "velocity": 0.595
+    },
+    {
+      "id": "vi-0048",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 16.228,
+      "duration_beats": 0.62,
+      "velocity": 0.5599999999999999
+    },
+    {
+      "id": "vi-0049",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 17.52,
+      "duration_beats": 0.72,
+      "velocity": 0.52
+    },
+    {
+      "id": "vi-0050",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 17.552,
+      "duration_beats": 0.62,
+      "velocity": 0.485
+    },
+    {
+      "id": "vi-0051",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 17.584,
+      "duration_beats": 0.62,
+      "velocity": 0.45
+    },
+    {
+      "id": "vi-0052",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 17.616,
+      "duration_beats": 0.62,
+      "velocity": 0.41500000000000004
+    },
+    {
+      "id": "vi-0053",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 17.648,
+      "duration_beats": 0.62,
+      "velocity": 0.38
+    },
+    {
+      "id": "vi-0054",
+      "track": "acoustic-guitar",
+      "midi": 45,
+      "start_beat": 18.759999999999998,
+      "duration_beats": 0.72,
+      "velocity": 0.79
+    },
+    {
+      "id": "vi-0055",
+      "track": "acoustic-guitar",
+      "midi": 52,
+      "start_beat": 18.791999999999998,
+      "duration_beats": 0.62,
+      "velocity": 0.755
+    },
+    {
+      "id": "vi-0056",
+      "track": "acoustic-guitar",
+      "midi": 57,
+      "start_beat": 18.823999999999998,
+      "duration_beats": 0.62,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0057",
+      "track": "acoustic-guitar",
+      "midi": 60,
+      "start_beat": 18.855999999999998,
+      "duration_beats": 0.62,
+      "velocity": 0.685
+    },
+    {
+      "id": "vi-0058",
+      "track": "acoustic-guitar",
+      "midi": 64,
+      "start_beat": 18.887999999999998,
+      "duration_beats": 0.62,
+      "velocity": 0.65
+    }
+  ],
+  "instrument_controls": []
+}

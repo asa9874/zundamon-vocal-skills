@@ -1,0 +1,547 @@
+{
+  "tempo": 60,
+  "notes": [
+    {
+      "midi": 57,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 57,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 57,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 58,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 58,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 58,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 59,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 59,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 59,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 60,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 60,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 60,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 61,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 61,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 61,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 62,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 62,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 62,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 63,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 63,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 63,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 64,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 64,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 65,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 65,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 65,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 66,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 66,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 66,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 67,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 67,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 67,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 68,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 68,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 68,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 69,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 69,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 69,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 70,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 70,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 70,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 71,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 71,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 71,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 72,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 72,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 72,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 73,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 73,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 73,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 74,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 74,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 75,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 75,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 75,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 76,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 76,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 76,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 77,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 77,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 77,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 78,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 78,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 78,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 79,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 79,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 79,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 80,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 80,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 80,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 81,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 81,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 81,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 82,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 82,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 82,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    },
+    {
+      "midi": 83,
+      "beats": 0.54,
+      "kana": "あ"
+    },
+    {
+      "midi": 83,
+      "beats": 0.43,
+      "kana": "い"
+    },
+    {
+      "midi": 83,
+      "beats": 0.43,
+      "kana": "う"
+    },
+    {
+      "midi": null,
+      "beats": 0.14,
+      "kana": ""
+    }
+  ],
+  "lyric": "あいう（各半音）",
+  "credit": "VOICEVOX:ずんだもん"
+}

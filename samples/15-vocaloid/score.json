@@ -1,0 +1,87 @@
+{
+  "id": "15-vocaloid",
+  "profile": "Vocaloid",
+  "lyric": "銀の糸で　空を縫い直す",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Even subdivisions and deliberate pitch locks",
+  "tempo": 107.14,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "ぎ"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "ん"
+    },
+    {
+      "midi": 68,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "い"
+    },
+    {
+      "midi": 70,
+      "beats": 0.75,
+      "kana": "と"
+    },
+    {
+      "midi": 68,
+      "beats": 1.25,
+      "kana": "で"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "そ"
+    },
+    {
+      "midi": 68,
+      "beats": 0.5,
+      "kana": "ら"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "ぬ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.5,
+      "kana": "い"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "な"
+    },
+    {
+      "midi": 70,
+      "beats": 0.75,
+      "kana": "お"
+    },
+    {
+      "midi": 68,
+      "beats": 2.75,
+      "kana": "す"
+    }
+  ]
+}

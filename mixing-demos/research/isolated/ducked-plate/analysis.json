@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "reverb",
+        "target": "lead",
+        "params": {
+          "color": "plate",
+          "decay_s": 1.35,
+          "predelay_ms": 48,
+          "send": 0.4,
+          "duck_db": 4.8
+        },
+        "reason": "Audition a prominent controlled plate against the dry mix."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "reverb",
+      "target": "lead",
+      "settings": {
+        "color": "plate",
+        "decay_s": 1.35,
+        "predelay_ms": 48,
+        "damping_hz": 5400,
+        "early": 0.35,
+        "send": 0.4,
+        "low_hz": 200,
+        "high_hz": 6900,
+        "duck_db": 4.8
+      },
+      "return_rms_dbfs": -30.71
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 16.8263,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": 0.81,
+      "integrated_lufs": -18.01,
+      "true_peak_dbtp": -6.92,
+      "crest_db": 15.5,
+      "active_100ms_rms_p90_minus_p10_db": 10.5,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.75,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 16.8263
+    },
+    "processed": {
+      "master_trim_db": -1.91,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -6.0,
+      "crest_db": 16.59,
+      "active_100ms_rms_p90_minus_p10_db": 10.38,
+      "stereo_correlation": 0.9093,
+      "side_to_mid_rms_db": -13.23,
+      "mono_fold_vs_stereo_rms_db": -0.2,
+      "clipped_samples": 0,
+      "seconds": 16.8263
+    }
+  }
+}

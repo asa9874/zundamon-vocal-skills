@@ -1,0 +1,25 @@
+{
+  "lyric": "あさの ひかり きみへ とどく ほら あさ",
+  "tempo": 103,
+  "chords": [{"beat":0,"tones":[0,4,7]},{"beat":4,"tones":[7,11,2]},{"beat":8,"tones":[9,0,4]},{"beat":12,"tones":[5,9,0]}],
+  "notes": [
+    {"kana":"あ", "midi":64, "beats":0.5},
+    {"kana":"さ", "midi":67, "beats":0.5},
+    {"kana":"の", "midi":67, "beats":0.75},
+    {"kana":"ひ", "midi":69, "beats":0.5},
+    {"kana":"か", "midi":67, "beats":0.75},
+    {"kana":"り", "midi":64, "beats":1},
+    {"kana":"", "midi":null, "beats":0.5},
+    {"kana":"き", "midi":67, "beats":0.5},
+    {"kana":"み", "midi":71, "beats":0.75},
+    {"kana":"へ", "midi":69, "beats":1.25},
+    {"kana":"", "midi":null, "beats":1},
+    {"kana":"と", "midi":67, "beats":0.75},
+    {"kana":"ど", "midi":69, "beats":0.75},
+    {"kana":"く", "midi":72, "beats":2.5},
+    {"kana":"ほ", "midi":69, "beats":0.75},
+    {"kana":"ら", "midi":67, "beats":0.75},
+    {"kana":"あ", "midi":69, "beats":1},
+    {"kana":"さ", "midi":72, "beats":1.5}
+  ]
+}

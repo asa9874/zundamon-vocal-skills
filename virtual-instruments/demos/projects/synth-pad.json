@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "title": "Synth Pad",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "synth-pad",
+      "role": "instrument",
+      "instrument": "synth-pad"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "synth-pad",
+      "midi": 45,
+      "start_beat": 0.0,
+      "duration_beats": 3.34,
+      "velocity": 0.66
+    },
+    {
+      "id": "vi-0001",
+      "track": "synth-pad",
+      "midi": 60,
+      "start_beat": 0.038,
+      "duration_beats": 3.34,
+      "velocity": 0.7000000000000001
+    },
+    {
+      "id": "vi-0002",
+      "track": "synth-pad",
+      "midi": 64,
+      "start_beat": 0.076,
+      "duration_beats": 3.34,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0003",
+      "track": "synth-pad",
+      "midi": 71,
+      "start_beat": 0.11399999999999999,
+      "duration_beats": 3.34,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0004",
+      "track": "synth-pad",
+      "midi": 41,
+      "start_beat": 4.0,
+      "duration_beats": 3.34,
+      "velocity": 0.66
+    },
+    {
+      "id": "vi-0005",
+      "track": "synth-pad",
+      "midi": 60,
+      "start_beat": 4.038,
+      "duration_beats": 3.34,
+      "velocity": 0.7000000000000001
+    },
+    {
+      "id": "vi-0006",
+      "track": "synth-pad",
+      "midi": 64,
+      "start_beat": 4.076,
+      "duration_beats": 3.34,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0007",
+      "track": "synth-pad",
+      "midi": 69,
+      "start_beat": 4.114,
+      "duration_beats": 3.34,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0008",
+      "track": "synth-pad",
+      "midi": 43,
+      "start_beat": 8.0,
+      "duration_beats": 3.34,
+      "velocity": 0.66
+    },
+    {
+      "id": "vi-0009",
+      "track": "synth-pad",
+      "midi": 62,
+      "start_beat": 8.038,
+      "duration_beats": 3.34,
+      "velocity": 0.7000000000000001
+    },
+    {
+      "id": "vi-0010",
+      "track": "synth-pad",
+      "midi": 64,
+      "start_beat": 8.076,
+      "duration_beats": 3.34,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0011",
+      "track": "synth-pad",
+      "midi": 69,
+      "start_beat": 8.114,
+      "duration_beats": 3.34,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0012",
+      "track": "synth-pad",
+      "midi": 43,
+      "start_beat": 12.0,
+      "duration_beats": 3.34,
+      "velocity": 0.66
+    },
+    {
+      "id": "vi-0013",
+      "track": "synth-pad",
+      "midi": 59,
+      "start_beat": 12.038,
+      "duration_beats": 3.34,
+      "velocity": 0.7000000000000001
+    },
+    {
+      "id": "vi-0014",
+      "track": "synth-pad",
+      "midi": 62,
+      "start_beat": 12.076,
+      "duration_beats": 3.34,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0015",
+      "track": "synth-pad",
+      "midi": 67,
+      "start_beat": 12.114,
+      "duration_beats": 3.34,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0016",
+      "track": "synth-pad",
+      "midi": 45,
+      "start_beat": 16.0,
+      "duration_beats": 3.34,
+      "velocity": 0.66
+    },
+    {
+      "id": "vi-0017",
+      "track": "synth-pad",
+      "midi": 60,
+      "start_beat": 16.038,
+      "duration_beats": 3.34,
+      "velocity": 0.7000000000000001
+    },
+    {
+      "id": "vi-0018",
+      "track": "synth-pad",
+      "midi": 64,
+      "start_beat": 16.076,
+      "duration_beats": 3.34,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0019",
+      "track": "synth-pad",
+      "midi": 69,
+      "start_beat": 16.114,
+      "duration_beats": 3.34,
+      "velocity": 0.78
+    }
+  ],
+  "instrument_controls": [
+    {
+      "track": "synth-pad",
+      "beat": 0,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.42
+    },
+    {
+      "track": "synth-pad",
+      "beat": 5.25,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.57
+    },
+    {
+      "track": "synth-pad",
+      "beat": 10.7,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.68
+    },
+    {
+      "track": "synth-pad",
+      "beat": 17,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.54
+    },
+    {
+      "track": "synth-pad",
+      "beat": 20,
+      "type": "parameter",
+      "parameter": "A Filter 1 Cutoff",
+      "value": 0.4
+    }
+  ]
+}

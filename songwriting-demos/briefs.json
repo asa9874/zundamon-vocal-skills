@@ -1,0 +1,9 @@
+{
+  "kawaii": {"genre": "밝고 귀여운 보컬로이드 팝", "bpm": 128, "bars": 48, "meter": [4, 4], "pitch_center": "D major", "scene": "At the laundromat, a missing button becomes a tiny excuse to see someone tomorrow. Playful concrete language."},
+  "j-pop": {"genre": "감성적인 J-POP", "bpm": 112, "bars": 42, "meter": [4, 4], "pitch_center": "G major", "scene": "One person on the last ferry watches an apartment light recede and changes their mind about what leaving means."},
+  "anime": {"genre": "애니송", "bpm": 152, "bars": 56, "meter": [4, 4], "pitch_center": "E major", "scene": "A trainee in a city of suspended rails must leave the safe platform to reach a friend. Resolve brave action rather than generic victory."},
+  "ballad": {"genre": "파워 발라드", "bpm": 80, "bars": 30, "meter": [4, 4], "pitch_center": "B-flat major", "scene": "At dawn the narrator fixes a cracked bowl inherited from a relative. Let the climax reveal what is being held together."},
+  "denpa": {"genre": "전파송", "bpm": 160, "bars": 60, "meter": [4, 4], "pitch_center": "F major", "scene": "A vending machine accepts a secret syllable instead of money. Play with comic sound and escalating consequences."},
+  "rock": {"genre": "J-Rock", "bpm": 144, "bars": 54, "meter": [4, 4], "pitch_center": "A minor", "scene": "Friends drawing a chalk door on a condemned rehearsal room wall. Urgency and chosen resistance with a clear ending."},
+  "jazz-rnb": {"genre": "재즈/R&B", "bpm": 96, "bars": 36, "meter": [4, 4], "pitch_center": "D minor", "scene": "A late-night radio host recognizes a caller by the spaces between words. Keep intimacy, timing and a small reveal."}
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "title": "窓を開ける",
+  "end_beat": 8,
+  "tempo_map": [{"beat": 0, "bpm": 92}],
+  "meter_map": [{"beat": 0, "numerator": 4, "denominator": 4}],
+  "tracks": [
+    {"id": "lead", "role": "lead", "program": 53},
+    {"id": "piano", "role": "keys", "program": 0, "patch": "piano", "gain": 0.41}
+  ],
+  "sections": [{"id": "opening", "label": "入口", "role": "verse", "start_beat": 0, "end_beat": 8}],
+  "phrases": [{"id": "window", "section_id": "opening", "start_beat": 0, "end_beat": 8}],
+  "chords": [
+    {"id": "g", "start_beat": 0, "duration_beats": 4, "symbol": "G6", "bass_midi": 43, "voicing": [55, 59, 64], "roman": "I(add6)"},
+    {"id": "c", "start_beat": 4, "duration_beats": 4, "symbol": "Cadd9", "bass_midi": 48, "voicing": [55, 60, 64, 74], "roman": "IVadd9"}
+  ],
+  "notes": [
+    {"id": "p1", "track": "piano", "midi": 43, "start_beat": 0, "duration_beats": 3.5, "velocity": 0.68},
+    {"id": "p2", "track": "piano", "midi": 59, "start_beat": 0.5, "duration_beats": 3.25, "velocity": 0.58},
+    {"id": "p3", "track": "piano", "midi": 64, "start_beat": 1.25, "duration_beats": 2.5, "velocity": 0.51},
+    {"id": "n1", "track": "lead", "phrase_id": "window", "midi": 62, "start_beat": 0.75, "duration_beats": 0.5},
+    {"id": "n2", "track": "lead", "phrase_id": "window", "midi": 64, "start_beat": 1.25, "duration_beats": 0.75},
+    {"id": "n3", "track": "lead", "phrase_id": "window", "midi": 67, "start_beat": 2, "duration_beats": 1.25},
+    {"id": "p4", "track": "piano", "midi": 48, "start_beat": 4, "duration_beats": 3.75, "velocity": 0.67},
+    {"id": "p5", "track": "piano", "midi": 55, "start_beat": 4.5, "duration_beats": 2.75, "velocity": 0.51},
+    {"id": "p6", "track": "piano", "midi": 64, "start_beat": 4.5, "duration_beats": 3, "velocity": 0.54},
+    {"id": "n4", "track": "lead", "phrase_id": "window", "midi": 69, "start_beat": 4.25, "duration_beats": 0.75},
+    {"id": "n5", "track": "lead", "phrase_id": "window", "midi": 67, "start_beat": 5, "duration_beats": 0.75},
+    {"id": "n6", "track": "lead", "phrase_id": "window", "midi": 64, "start_beat": 5.75, "duration_beats": 1.75}
+  ],
+  "lyrics": [{"id": "l1", "phrase_id": "window", "ja": "窓を開ける", "reading": "まどおあける", "ko": "창문을 열어"}],
+  "alignments": [
+    {"id": "a1", "note_ids": ["n1"], "lyric_id": "l1", "mora_indices": [0], "mode": "single"},
+    {"id": "a2", "note_ids": ["n2"], "lyric_id": "l1", "mora_indices": [1], "mode": "single"},
+    {"id": "a3", "note_ids": ["n3"], "lyric_id": "l1", "mora_indices": [2], "mode": "single"},
+    {"id": "a4", "note_ids": ["n4"], "lyric_id": "l1", "mora_indices": [3], "mode": "single"},
+    {"id": "a5", "note_ids": ["n5"], "lyric_id": "l1", "mora_indices": [4], "mode": "single"},
+    {"id": "a6", "note_ids": ["n6"], "lyric_id": "l1", "mora_indices": [5], "mode": "single"}
+  ]
+}

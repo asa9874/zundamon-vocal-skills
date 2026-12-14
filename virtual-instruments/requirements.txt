@@ -1,0 +1,4 @@
+-r ../requirements.txt
+mido==1.3.3
+soundfile==0.14.0
+dawdreamer==0.9.0

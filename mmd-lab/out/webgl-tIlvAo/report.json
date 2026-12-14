@@ -1,0 +1,311 @@
+{
+  "command": {
+    "backend": "webgl",
+    "width": 640,
+    "height": 360,
+    "fps": 30,
+    "physics": true
+  },
+  "gpu": {
+    "mode": "default",
+    "headed": false,
+    "browser": "159.0.8154.6",
+    "web": {
+      "secureContext": true,
+      "webgl2": {
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "webgpu": {
+        "vendor": "intel",
+        "architecture": "xe-2lpg",
+        "device": "",
+        "description": "",
+        "isFallbackAdapter": false,
+        "deviceCreated": true
+      },
+      "webgpuError": null
+    },
+    "chromium": {
+      "devices": [
+        {
+          "vendorId": 32902,
+          "deviceId": 25760,
+          "subSysId": 3389527117,
+          "revision": 4,
+          "vendorString": "",
+          "deviceString": "Intel(R) Arc(TM) 140V GPU (16GB)",
+          "driverVendor": "Intel",
+          "driverVersion": "32.0.101.8626"
+        },
+        {
+          "vendorId": 5140,
+          "deviceId": 140,
+          "subSysId": 0,
+          "revision": 0,
+          "vendorString": "",
+          "deviceString": "Microsoft Basic Render Driver",
+          "driverVendor": "Microsoft",
+          "driverVersion": "10.0.26100.9818"
+        }
+      ],
+      "featureStatus": {
+        "2d_canvas": "enabled",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "enabled",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "enabled_on",
+        "rasterization": "enabled",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "enabled",
+        "video_encode": "enabled",
+        "webgl": "enabled",
+        "webgpu": "enabled",
+        "webnn": "disabled_off"
+      },
+      "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.101.8626)"
+    }
+  },
+  "model": {
+    "bones": [
+      "Root",
+      "Arm",
+      "Antenna"
+    ],
+    "rigidBodies": 2,
+    "joints": 1,
+    "motionEndFrame": 120
+  },
+  "samples": [
+    {
+      "rootX": 9.805075023905374e-06,
+      "antennaMatrix": [
+        1,
+        -2.5954611828638008e-06,
+        0,
+        0,
+        2.5954611828638008e-06,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -0.13998079299926758,
+        3.6200003623962402,
+        0.09000000357627869,
+        1
+      ],
+      "cameraAlpha": -1.25,
+      "shaderReady": true
+    },
+    {
+      "rootX": 0.6799901723861694,
+      "antennaMatrix": [
+        0.8043662905693054,
+        -0.594133734703064,
+        0,
+        0,
+        0.594133734703064,
+        0.8043662905693054,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1.1907079219818115,
+        3.5873215198516846,
+        0.09000000357627869,
+        1
+      ],
+      "cameraAlpha": -1.33201,
+      "shaderReady": true
+    },
+    {
+      "rootX": -9.805075023905374e-06,
+      "antennaMatrix": [
+        0.2785508632659912,
+        0.9604215025901794,
+        0,
+        0,
+        -0.9604215025901794,
+        0.2785508632659912,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -0.3562464118003845,
+        3.605264186859131,
+        0.09000000357627869,
+        1
+      ],
+      "cameraAlpha": -1.53,
+      "shaderReady": true
+    },
+    {
+      "rootX": -0.6799901723861694,
+      "antennaMatrix": [
+        0.8146255612373352,
+        -0.5799872279167175,
+        0,
+        0,
+        0.5799872279167175,
+        0.8146255612373352,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        -1.4662624597549438,
+        3.5374062061309814,
+        0.09000000357627869,
+        1
+      ],
+      "cameraAlpha": -1.72799,
+      "shaderReady": true
+    }
+  ],
+  "physicsDelta": 0.9004557728767395,
+  "distinctColors": 187,
+  "media": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "level": 30,
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001e",
+        "width": 640,
+        "height": 360,
+        "coded_width": 640,
+        "coded_height": 360,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 61440,
+        "duration": "4.000000",
+        "bit_rate": "735172",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "120",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.24.100 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "22050",
+        "channels": 1,
+        "channel_layout": "mono",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "seek_preroll": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/22050",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 88200,
+        "duration": "4.000000",
+        "bit_rate": "110359",
+        "nb_frames": "88",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "orbit.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "4.000000",
+      "size": "428638",
+      "bit_rate": "857276",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.16.100"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "delay",
+        "target": "lead",
+        "params": {
+          "beats": 0.75,
+          "send": 0.09,
+          "feedback": 0.34,
+          "taps": 4,
+          "duck_db": 3.5
+        },
+        "reason": "Throw a dotted eighth off the cadence near 9.7 seconds and the last vowel.",
+        "automation": {
+          "send": [
+            {
+              "time_s": 0,
+              "value": 0.025
+            },
+            {
+              "time_s": 9.32,
+              "value": 0.025
+            },
+            {
+              "time_s": 9.54,
+              "value": 0.36
+            },
+            {
+              "time_s": 9.75,
+              "value": 0.39
+            },
+            {
+              "time_s": 9.98,
+              "value": 0
+            },
+            {
+              "time_s": 14.27,
+              "value": 0
+            },
+            {
+              "time_s": 14.48,
+              "value": 0.35
+            },
+            {
+              "time_s": 14.63,
+              "value": 0.35
+            },
+            {
+              "time_s": 14.83,
+              "value": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "delay",
+      "target": "lead",
+      "settings": {
+        "beats": 0.75,
+        "feedback": 0.34,
+        "taps": 4,
+        "send": 0.09,
+        "style": "pingpong",
+        "low_hz": 240,
+        "high_hz": 4700,
+        "duck_db": 3.5,
+        "resolved_delay_ms": 312.5
+      },
+      "return_rms_dbfs": -51.45
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 16.6633,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": 0.73,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -6.93,
+      "crest_db": 15.57,
+      "active_100ms_rms_p90_minus_p10_db": 10.5,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.78,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    },
+    "processed": {
+      "master_trim_db": -1.3,
+      "integrated_lufs": -17.99,
+      "true_peak_dbtp": -6.97,
+      "crest_db": 15.44,
+      "active_100ms_rms_p90_minus_p10_db": 10.52,
+      "stereo_correlation": 0.9978,
+      "side_to_mid_rms_db": -29.62,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 16.6633
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "seconds": 0.0,
+    "sample": "01-natural",
+    "version": "original"
+  },
+  {
+    "seconds": 7.347,
+    "sample": "01-natural",
+    "version": "tuned"
+  },
+  {
+    "seconds": 14.695,
+    "sample": "01-natural",
+    "version": "human"
+  }
+]

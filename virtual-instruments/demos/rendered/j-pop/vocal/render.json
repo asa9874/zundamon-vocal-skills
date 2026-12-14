@@ -1,0 +1,71 @@
+{
+  "engine": {
+    "version": "0.26.2",
+    "style": {
+      "name": "ノーマル",
+      "id": 3003,
+      "type": "frame_decode"
+    },
+    "teacher": {
+      "name": "ノーマル",
+      "id": 6000,
+      "type": "sing"
+    },
+    "teacher_character": "波音リツ",
+    "frame_rate": 93.75,
+    "can_predict_volume": true
+  },
+  "target_lufs": -17,
+  "headroom_bounded_target": -17,
+  "credit": "VOICEVOX:ずんだもん",
+  "seconds": 93.197,
+  "mix": {
+    "integrated_lufs": -16.99,
+    "true_peak_dbtp": -2.03,
+    "crest_db": 18.03,
+    "active_100ms_rms_p90_minus_p10_db": 12.56,
+    "stereo_correlation": 0.8401,
+    "side_to_mid_rms_db": -10.59,
+    "mono_fold_vs_stereo_rms_db": -0.36,
+    "clipped_samples": 0
+  },
+  "performance_limited": [],
+  "lead_processing": {
+    "high_pass_hz": 105.0,
+    "gain_ride_peak_db": 2.7,
+    "dynamic_body_cut_peak_db": 0.6,
+    "dynamic_presence_cut_peak_db": 1.69,
+    "compression_ratio": 2.2,
+    "compressor_threshold_dbfs": -26.25,
+    "compression_peak_db": 3.6,
+    "compressor_release_ms": 107.1,
+    "de_ess_hz": [
+      5100,
+      10000
+    ],
+    "de_ess_peak_db": 4.5,
+    "de_ess_frames_above_0_6_db": 1171,
+    "backing_mid_band_overlap_db": null,
+    "backing_adaptive_presence_db": 0.0
+  },
+  "effect": {
+    "predelay_ms": 56,
+    "design_rt60_seconds": 1.65
+  },
+  "plate_return_gain": 0.28,
+  "mix_profile": "clean (lead insert only)",
+  "lead_target_lufs": -23,
+  "backing_target_lufs": -24,
+  "artifact_sha256": {
+    "mix.mp3": "b7fd56ee0652ebcec991bf14c75f66e9a5325fce4f84eca102a8d97495db9526",
+    "lead-dry.flac": "3201646ae118b58b16a22645c17a0e1f9357f5ccb04d7d2370b363ab9f5ad02b",
+    "backing.flac": "cb55447bd7ae9777b81c66144370b6c8a5185c536e6e83f5f5afdb5fe14e796c"
+  },
+  "backing_source": {
+    "file": "backing.wav",
+    "sha256": "48b14449b0f856a640e76e7749ddf631b44d21699879911d0fd339f7a1846c9b",
+    "seconds": 91.39,
+    "voicevox_first_beat_seconds": 0.23466666666666666,
+    "authored_first_beat_seconds": 0.24
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "04-cozy",
+  "profile": "Cozy",
+  "lyric": "湯気の輪に　夜をあずける",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Connected line with a gentle middle crest",
+  "tempo": 100.3,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 62,
+      "beats": 0.75,
+      "kana": "ゆ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.75,
+      "kana": "げ"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 67,
+      "beats": 1,
+      "kana": "わ"
+    },
+    {
+      "midi": 65,
+      "beats": 1,
+      "kana": "に"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 64,
+      "beats": 0.5,
+      "kana": "よ"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "る"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "を"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "あ"
+    },
+    {
+      "midi": 67,
+      "beats": 0.75,
+      "kana": "ず"
+    },
+    {
+      "midi": 65,
+      "beats": 0.75,
+      "kana": "け"
+    },
+    {
+      "midi": 64,
+      "beats": 2.75,
+      "kana": "る"
+    }
+  ]
+}

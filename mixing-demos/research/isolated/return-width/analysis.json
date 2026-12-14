@@ -1,0 +1,87 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "reverb",
+        "target": "lead",
+        "params": {
+          "color": "plate",
+          "decay_s": 1.35,
+          "predelay_ms": 48,
+          "send": 0.4,
+          "duck_db": 4.8
+        },
+        "reason": "Common plate for the width comparison."
+      },
+      {
+        "type": "width",
+        "target": "reverb_return",
+        "params": {
+          "width": 1.9,
+          "above_hz": 320
+        },
+        "reason": "Only increase the existing side signal above 320 Hz."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "reverb",
+      "target": "lead",
+      "settings": {
+        "color": "plate",
+        "decay_s": 1.35,
+        "predelay_ms": 48,
+        "damping_hz": 5400,
+        "early": 0.35,
+        "send": 0.4,
+        "low_hz": 200,
+        "high_hz": 6900,
+        "duck_db": 4.8
+      },
+      "return_rms_dbfs": -30.71
+    },
+    {
+      "type": "width",
+      "target": "reverb_return",
+      "settings": {
+        "width": 1.9,
+        "above_hz": 320
+      }
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "plate",
+    "processed"
+  ],
+  "take_seconds": 16.8263,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "plate": {
+      "master_trim_db": -1.91,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -6.0,
+      "crest_db": 16.6,
+      "active_100ms_rms_p90_minus_p10_db": 10.36,
+      "stereo_correlation": 0.9093,
+      "side_to_mid_rms_db": -13.23,
+      "mono_fold_vs_stereo_rms_db": -0.2,
+      "clipped_samples": 0,
+      "seconds": 16.8263
+    },
+    "processed": {
+      "master_trim_db": -2.38,
+      "integrated_lufs": -17.99,
+      "true_peak_dbtp": -5.97,
+      "crest_db": 16.63,
+      "active_100ms_rms_p90_minus_p10_db": 10.32,
+      "stereo_correlation": 0.7277,
+      "side_to_mid_rms_db": -8.02,
+      "mono_fold_vs_stereo_rms_db": -0.64,
+      "clipped_samples": 0,
+      "seconds": 16.8263
+    }
+  }
+}

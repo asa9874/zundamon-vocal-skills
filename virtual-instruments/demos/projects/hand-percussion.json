@@ -1,0 +1,350 @@
+{
+  "version": 1,
+  "title": "Hand Percussion",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "hand-percussion",
+      "role": "drums",
+      "instrument": "hand-percussion"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "hand-percussion",
+      "midi": 64,
+      "start_beat": 0.0,
+      "duration_beats": 0.13,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0001",
+      "track": "hand-percussion",
+      "midi": 69,
+      "start_beat": 0.52,
+      "duration_beats": 0.13,
+      "velocity": 0.47
+    },
+    {
+      "id": "vi-0002",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 0.92,
+      "duration_beats": 0.13,
+      "velocity": 0.71
+    },
+    {
+      "id": "vi-0003",
+      "track": "hand-percussion",
+      "midi": 62,
+      "start_beat": 1.42,
+      "duration_beats": 0.13,
+      "velocity": 0.59
+    },
+    {
+      "id": "vi-0004",
+      "track": "hand-percussion",
+      "midi": 70,
+      "start_beat": 1.93,
+      "duration_beats": 0.13,
+      "velocity": 0.53
+    },
+    {
+      "id": "vi-0005",
+      "track": "hand-percussion",
+      "midi": 63,
+      "start_beat": 2.38,
+      "duration_beats": 0.13,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0006",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 3.11,
+      "duration_beats": 0.13,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0007",
+      "track": "hand-percussion",
+      "midi": 61,
+      "start_beat": 3.68,
+      "duration_beats": 0.13,
+      "velocity": 0.56
+    },
+    {
+      "id": "vi-0008",
+      "track": "hand-percussion",
+      "midi": 64,
+      "start_beat": 4.0,
+      "duration_beats": 0.13,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0009",
+      "track": "hand-percussion",
+      "midi": 69,
+      "start_beat": 4.52,
+      "duration_beats": 0.13,
+      "velocity": 0.47
+    },
+    {
+      "id": "vi-0010",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 4.92,
+      "duration_beats": 0.13,
+      "velocity": 0.71
+    },
+    {
+      "id": "vi-0011",
+      "track": "hand-percussion",
+      "midi": 62,
+      "start_beat": 5.42,
+      "duration_beats": 0.13,
+      "velocity": 0.59
+    },
+    {
+      "id": "vi-0012",
+      "track": "hand-percussion",
+      "midi": 70,
+      "start_beat": 5.93,
+      "duration_beats": 0.13,
+      "velocity": 0.53
+    },
+    {
+      "id": "vi-0013",
+      "track": "hand-percussion",
+      "midi": 63,
+      "start_beat": 6.38,
+      "duration_beats": 0.13,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0014",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 7.109999999999999,
+      "duration_beats": 0.13,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0015",
+      "track": "hand-percussion",
+      "midi": 61,
+      "start_beat": 7.68,
+      "duration_beats": 0.13,
+      "velocity": 0.56
+    },
+    {
+      "id": "vi-0016",
+      "track": "hand-percussion",
+      "midi": 64,
+      "start_beat": 8.0,
+      "duration_beats": 0.13,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0017",
+      "track": "hand-percussion",
+      "midi": 69,
+      "start_beat": 8.52,
+      "duration_beats": 0.13,
+      "velocity": 0.47
+    },
+    {
+      "id": "vi-0018",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 8.92,
+      "duration_beats": 0.13,
+      "velocity": 0.71
+    },
+    {
+      "id": "vi-0019",
+      "track": "hand-percussion",
+      "midi": 62,
+      "start_beat": 9.42,
+      "duration_beats": 0.13,
+      "velocity": 0.59
+    },
+    {
+      "id": "vi-0020",
+      "track": "hand-percussion",
+      "midi": 70,
+      "start_beat": 9.93,
+      "duration_beats": 0.13,
+      "velocity": 0.53
+    },
+    {
+      "id": "vi-0021",
+      "track": "hand-percussion",
+      "midi": 63,
+      "start_beat": 10.379999999999999,
+      "duration_beats": 0.13,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0022",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 11.11,
+      "duration_beats": 0.13,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0023",
+      "track": "hand-percussion",
+      "midi": 61,
+      "start_beat": 11.68,
+      "duration_beats": 0.13,
+      "velocity": 0.56
+    },
+    {
+      "id": "vi-0024",
+      "track": "hand-percussion",
+      "midi": 64,
+      "start_beat": 12.0,
+      "duration_beats": 0.13,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0025",
+      "track": "hand-percussion",
+      "midi": 69,
+      "start_beat": 12.52,
+      "duration_beats": 0.13,
+      "velocity": 0.47
+    },
+    {
+      "id": "vi-0026",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 12.92,
+      "duration_beats": 0.13,
+      "velocity": 0.71
+    },
+    {
+      "id": "vi-0027",
+      "track": "hand-percussion",
+      "midi": 62,
+      "start_beat": 13.42,
+      "duration_beats": 0.13,
+      "velocity": 0.59
+    },
+    {
+      "id": "vi-0028",
+      "track": "hand-percussion",
+      "midi": 70,
+      "start_beat": 13.93,
+      "duration_beats": 0.13,
+      "velocity": 0.53
+    },
+    {
+      "id": "vi-0029",
+      "track": "hand-percussion",
+      "midi": 63,
+      "start_beat": 14.379999999999999,
+      "duration_beats": 0.13,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0030",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 15.11,
+      "duration_beats": 0.13,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0031",
+      "track": "hand-percussion",
+      "midi": 61,
+      "start_beat": 15.68,
+      "duration_beats": 0.13,
+      "velocity": 0.56
+    },
+    {
+      "id": "vi-0032",
+      "track": "hand-percussion",
+      "midi": 64,
+      "start_beat": 16.0,
+      "duration_beats": 0.13,
+      "velocity": 0.72
+    },
+    {
+      "id": "vi-0033",
+      "track": "hand-percussion",
+      "midi": 69,
+      "start_beat": 16.52,
+      "duration_beats": 0.13,
+      "velocity": 0.47
+    },
+    {
+      "id": "vi-0034",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 16.92,
+      "duration_beats": 0.13,
+      "velocity": 0.71
+    },
+    {
+      "id": "vi-0035",
+      "track": "hand-percussion",
+      "midi": 62,
+      "start_beat": 17.42,
+      "duration_beats": 0.13,
+      "velocity": 0.59
+    },
+    {
+      "id": "vi-0036",
+      "track": "hand-percussion",
+      "midi": 70,
+      "start_beat": 17.93,
+      "duration_beats": 0.13,
+      "velocity": 0.53
+    },
+    {
+      "id": "vi-0037",
+      "track": "hand-percussion",
+      "midi": 63,
+      "start_beat": 18.38,
+      "duration_beats": 0.13,
+      "velocity": 0.74
+    },
+    {
+      "id": "vi-0038",
+      "track": "hand-percussion",
+      "midi": 60,
+      "start_beat": 19.11,
+      "duration_beats": 0.13,
+      "velocity": 0.78
+    },
+    {
+      "id": "vi-0039",
+      "track": "hand-percussion",
+      "midi": 61,
+      "start_beat": 19.68,
+      "duration_beats": 0.13,
+      "velocity": 0.56
+    }
+  ],
+  "instrument_controls": []
+}

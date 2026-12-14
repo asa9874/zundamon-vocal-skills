@@ -1,0 +1,69 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "dynamic_eq",
+        "target": "lead",
+        "params": {
+          "low_hz": 5100,
+          "high_hz": 9200,
+          "threshold_dbfs": -53,
+          "max_cut_db": 8,
+          "attack_ms": 3,
+          "release_ms": 48
+        },
+        "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "settings": {
+        "source": "self",
+        "low_hz": 5100,
+        "high_hz": 9200,
+        "threshold_dbfs": -53,
+        "max_cut_db": 8,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "max_band_cut_control_db": 8.0
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 15.4133,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": -0.01,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.74,
+      "crest_db": 15.12,
+      "active_100ms_rms_p90_minus_p10_db": 10.49,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.76,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    },
+    "processed": {
+      "master_trim_db": -1.78,
+      "integrated_lufs": -17.96,
+      "true_peak_dbtp": -8.22,
+      "crest_db": 14.46,
+      "active_100ms_rms_p90_minus_p10_db": 10.39,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.66,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    }
+  }
+}

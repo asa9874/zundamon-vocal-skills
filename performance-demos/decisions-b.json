@@ -1,0 +1,652 @@
+{
+  "j-pop": {
+    "pcenter": "engine",
+    "rationale": "The upbeat opens with a deliberately relaxed entrance, while the two hook lines grow brighter and resolve cleanly onto C.",
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "offset_ms": 78,
+        "entry_notes": 3,
+        "gain_curve": [
+          [
+            0,
+            -1.2
+          ],
+          [
+            0.66,
+            0.8
+          ],
+          [
+            1,
+            -0.6
+          ]
+        ],
+        "reason": "A late entry decaying across three notes gives the opening upbeat a human pickup against the bright backing."
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "gain_curve": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.66,
+            2.2
+          ],
+          [
+            1,
+            -0.5
+          ]
+        ],
+        "reason": "The first hook phrase arches toward 声 before easing into its long answer."
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "gain_curve": [
+          [
+            0,
+            0.8
+          ],
+          [
+            0.66,
+            2.8
+          ],
+          [
+            1,
+            -1.0
+          ]
+        ],
+        "reason": "The final hook carries the strongest rise, then opens into the resolving C."
+      }
+    ],
+    "notes": {
+      "7": {
+        "release_ratio": 0.82,
+        "reason": "A slightly shorter ら leaves the next thought clearly separated."
+      },
+      "12": {
+        "accent_db": 2.1,
+        "consonant_delta_frames": 1,
+        "reason": "The high は receives a crisp but controlled arrival."
+      },
+      "21": {
+        "accent_db": 2.8,
+        "reason": "The melodic peak on こ marks the hook without forcing the following vowel."
+      },
+      "24": {
+        "release_ratio": 0.78,
+        "gap_ms": 58,
+        "reason": "A defined exit makes room for the final hook response."
+      },
+      "32": {
+        "release_ratio": 0.96,
+        "accent_db": 1.2,
+        "reason": "The final る sustains almost fully so the cadence can settle on C."
+      }
+    }
+  },
+  "anime-pop": {
+    "pcenter": "engine",
+    "rationale": "The performance begins close and restrained, then expands through the climbing lines to the high A before relaxing into the final cadence.",
+    "phrases": [
+      {
+        "first": "0",
+        "last": "5",
+        "gain_curve": [
+          [
+            0,
+            -1.8
+          ],
+          [
+            0.66,
+            -0.4
+          ],
+          [
+            1,
+            -1.0
+          ]
+        ],
+        "reason": "The first line stays intimate despite its leap near the backbeat."
+      },
+      {
+        "first": "16",
+        "last": "22",
+        "gain_curve": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0.66,
+            2.8
+          ],
+          [
+            1,
+            -0.2
+          ]
+        ],
+        "reason": "The third line opens progressively toward its highest local pitch."
+      },
+      {
+        "first": "24",
+        "last": "30",
+        "gain_curve": [
+          [
+            0,
+            0.8
+          ],
+          [
+            0.66,
+            3.5
+          ],
+          [
+            1,
+            -1.0
+          ]
+        ],
+        "reason": "The last line reaches the song's strongest peak on た and then descends into a broad cadence."
+      }
+    ],
+    "notes": {
+      "3": {
+        "offset_ms": 18,
+        "accent_db": 1.0,
+        "reason": "A small laid-back arrival keeps the initial leap expressive rather than abrupt."
+      },
+      "8": {
+        "accent_db": 1.8,
+        "reason": "The first upper C brightens 空 without over-accenting both repeated notes."
+      },
+      "20": {
+        "accent_db": 2.7,
+        "reason": "The F peak begins the decisive lift into 翼をひらけ."
+      },
+      "26": {
+        "offset_ms": -18,
+        "accent_db": 4.0,
+        "reason": "The high A lands with urgent forward energy at the dramatic summit."
+      },
+      "30": {
+        "release_ratio": 0.95,
+        "accent_db": -0.8,
+        "reason": "The final て remains long and gently recedes into the cadence."
+      }
+    }
+  },
+  "denpa": {
+    "pcenter": "engine",
+    "rationale": "Compact, sharply differentiated calls preserve both written sokuon while the extra-bar final answer receives the broadest finish.",
+    "phrases": [
+      {
+        "first": "0",
+        "last": "7",
+        "gain_curve": [
+          [
+            0,
+            1.2
+          ],
+          [
+            0.66,
+            3.0
+          ],
+          [
+            1,
+            -0.4
+          ]
+        ],
+        "reason": "The opening call flashes upward and snaps into a short, readable answer."
+      },
+      {
+        "first": "19",
+        "last": "26",
+        "gain_curve": [
+          [
+            0,
+            0.5
+          ],
+          [
+            0.66,
+            2.6
+          ],
+          [
+            1,
+            -0.8
+          ]
+        ],
+        "reason": "The second sokuon phrase stays buoyant and clearly segmented without moving the っ."
+      },
+      {
+        "first": "29",
+        "last": "37",
+        "gain_curve": [
+          [
+            0,
+            1.0
+          ],
+          [
+            0.66,
+            3.4
+          ],
+          [
+            1,
+            -1.2
+          ]
+        ],
+        "reason": "The final answer grows through 緑 and spends its extra bar on a clean sustained vowel."
+      }
+    ],
+    "notes": {
+      "0": {
+        "offset_ms": -16,
+        "accent_db": 2.4,
+        "reason": "A slightly eager ぴ gives the first signal an immediate sparkle."
+      },
+      "3": {
+        "accent_db": 2.8,
+        "consonant_delta_frames": 1,
+        "reason": "A crisp と releases the protected っ into the bright pulse."
+      },
+      "17": {
+        "release_ratio": 0.7,
+        "gap_ms": 46,
+        "reason": "The short よ answer clears space before the next game-like call."
+      },
+      "21": {
+        "accent_db": 2.5,
+        "reason": "The accented と makes きっと intelligible without editing its っ."
+      },
+      "31": {
+        "accent_db": 3.2,
+        "reason": "The high り is the bright apex of the final signal."
+      },
+      "37": {
+        "release_ratio": 0.97,
+        "accent_db": 0.8,
+        "reason": "The extended う remains smooth and nearly full-length across the extra bar."
+      }
+    }
+  },
+  "ballad": {
+    "pcenter": "engine",
+    "rationale": "A connected opening vowel line, restrained peaks and a long reflective pause after the second thought create a vulnerable ballad delivery.",
+    "phrases": [
+      {
+        "first": "0",
+        "last": "6",
+        "gain_curve": [
+          [
+            0,
+            -2.0
+          ],
+          [
+            0.66,
+            0.2
+          ],
+          [
+            1,
+            -1.4
+          ]
+        ],
+        "reason": "The opening remains connected through あかり and blooms only gently toward its held exit."
+      },
+      {
+        "first": "8",
+        "last": "14",
+        "breath_ms": 680,
+        "gain_curve": [
+          [
+            0,
+            -1.3
+          ],
+          [
+            0.66,
+            1.3
+          ],
+          [
+            1,
+            -2.0
+          ]
+        ],
+        "reason": "The second thought rises toward と and withdraws, followed by the song's longest silence."
+      },
+      {
+        "first": "16",
+        "last": "20",
+        "offset_ms": 34,
+        "entry_notes": 2,
+        "gain_curve": [
+          [
+            0,
+            -2.2
+          ],
+          [
+            0.66,
+            0.5
+          ],
+          [
+            1,
+            -2.4
+          ]
+        ],
+        "reason": "The final farewell enters hesitantly after the pause and fades without theatrical weight."
+      }
+    ],
+    "notes": {
+      "1": {
+        "release_ratio": 0.98,
+        "reason": "Keeping か nearly connected avoids breaking the vowel flow of あかり."
+      },
+      "2": {
+        "accent_db": 1.0,
+        "release_ratio": 0.96,
+        "reason": "The long り carries the opening word with a soft central glow."
+      },
+      "6": {
+        "release_ratio": 0.84,
+        "reason": "A gentle shortening lets the first thought settle into the spacious accompaniment."
+      },
+      "11": {
+        "offset_ms": 22,
+        "accent_db": 1.6,
+        "reason": "The high と arrives slightly behind the sparse hit for a vulnerable peak."
+      },
+      "14": {
+        "release_ratio": 0.72,
+        "reason": "A shortened く makes the prescribed long pause feel intentional."
+      },
+      "20": {
+        "release_ratio": 0.9,
+        "accent_db": -1.2,
+        "reason": "The final た sustains softly and recedes instead of closing firmly."
+      }
+    }
+  },
+  "j-rock": {
+    "pcenter": "engine",
+    "rationale": "Forward consonant attacks ride the power-chord drive, the penultimate climb intensifies selectively, and the last vowel holds through the cut.",
+    "phrases": [
+      {
+        "first": "0",
+        "last": "7",
+        "gain_curve": [
+          [
+            0,
+            0.8
+          ],
+          [
+            0.66,
+            3.0
+          ],
+          [
+            1,
+            -0.2
+          ]
+        ],
+        "reason": "The opening line accelerates toward 蹴って while keeping its written sokuon untouched."
+      },
+      {
+        "first": "18",
+        "last": "24",
+        "gain_curve": [
+          [
+            0,
+            0.4
+          ],
+          [
+            0.66,
+            3.8
+          ],
+          [
+            1,
+            0.0
+          ]
+        ],
+        "reason": "The climbing penultimate line forms the main dynamic surge."
+      },
+      {
+        "first": "26",
+        "last": "33",
+        "gain_curve": [
+          [
+            0,
+            1.2
+          ],
+          [
+            0.66,
+            4.0
+          ],
+          [
+            1,
+            0.6
+          ]
+        ],
+        "reason": "The final command stays forceful through the leap and sustains into the hard cut."
+      }
+    ],
+    "notes": {
+      "5": {
+        "offset_ms": -18,
+        "accent_db": 3.1,
+        "consonant_delta_frames": 1,
+        "reason": "An eager け punches into the snare-driven phrase ending."
+      },
+      "13": {
+        "consonant_delta_frames": 2,
+        "accent_db": 2.2,
+        "reason": "A firmer き makes 切り裂く cut through the dense guitars."
+      },
+      "22": {
+        "offset_ms": -15,
+        "accent_db": 2.8,
+        "reason": "The rising れ leans forward to launch the climb's highest note."
+      },
+      "23": {
+        "accent_db": 4.2,
+        "reason": "The high な is the selective peak of the penultimate phrase."
+      },
+      "32": {
+        "offset_ms": -22,
+        "accent_db": 3.8,
+        "reason": "The leap on ゆ attacks ahead of the backing to make the final command decisive."
+      },
+      "33": {
+        "release_ratio": 1.0,
+        "accent_db": 1.4,
+        "reason": "The final け keeps its entire scored sustain through the cut."
+      }
+    }
+  },
+  "jazz": {
+    "pcenter": "engine",
+    "rationale": "The written triplet offbeats remain unmoved while selective laid-back downbeat notes and tapered exits create conversational jazz phrasing without double-swinging.",
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "gain_curve": [
+          [
+            0,
+            -0.5
+          ],
+          [
+            0.66,
+            1.2
+          ],
+          [
+            1,
+            -1.0
+          ]
+        ],
+        "reason": "The first line follows the notated swing and relaxes naturally into its long answer."
+      },
+      {
+        "first": "9",
+        "last": "15",
+        "gain_curve": [
+          [
+            0,
+            0.0
+          ],
+          [
+            0.66,
+            1.8
+          ],
+          [
+            1,
+            -1.2
+          ]
+        ],
+        "reason": "The invitation peaks lightly at 会おう and then becomes conversational."
+      },
+      {
+        "first": "26",
+        "last": "32",
+        "gain_curve": [
+          [
+            0,
+            0.2
+          ],
+          [
+            0.66,
+            2.0
+          ],
+          [
+            1,
+            -1.4
+          ]
+        ],
+        "reason": "The last line arches toward 踊る and resolves with an easy sustained よ."
+      }
+    ],
+    "notes": {
+      "2": {
+        "offset_ms": 20,
+        "accent_db": 1.0,
+        "reason": "The beat-one め sits slightly behind the walking bass while the written offbeat remains intact."
+      },
+      "5": {
+        "release_ratio": 0.92,
+        "reason": "The protected ん keeps its timing and gains only a subtle separation from だ."
+      },
+      "13": {
+        "offset_ms": 18,
+        "accent_db": 1.7,
+        "reason": "The on-beat お relaxes behind the ride after the already-swung pickup."
+      },
+      "23": {
+        "release_ratio": 0.9,
+        "reason": "The protected ん is left on-grid and slightly contained before the phrase exit."
+      },
+      "30": {
+        "offset_ms": 16,
+        "accent_db": 2.0,
+        "reason": "The high on-beat ど receives the final phrase's warmest emphasis."
+      },
+      "32": {
+        "release_ratio": 0.88,
+        "accent_db": -0.6,
+        "reason": "The final よ tapers early enough to leave a relaxed jazz cadence."
+      }
+    }
+  },
+  "rnb": {
+    "pcenter": "engine",
+    "rationale": "Selective behind-the-pocket arrivals answer the syncopated keys, while anticipated notes engage the kick and the last phrase falls smoothly back into A.",
+    "phrases": [
+      {
+        "first": "1",
+        "last": "7",
+        "offset_ms": 28,
+        "entry_notes": 2,
+        "gain_curve": [
+          [
+            0,
+            -1.0
+          ],
+          [
+            0.66,
+            1.5
+          ],
+          [
+            1,
+            -1.2
+          ]
+        ],
+        "reason": "A slightly late opening settles into the pocket before the phrase reaches its high point."
+      },
+      {
+        "first": "10",
+        "last": "16",
+        "gain_curve": [
+          [
+            0,
+            -0.8
+          ],
+          [
+            0.66,
+            1.0
+          ],
+          [
+            1,
+            -1.8
+          ]
+        ],
+        "reason": "The breath-themed middle line stays close and gradually gives away its energy."
+      },
+      {
+        "first": "19",
+        "last": "25",
+        "gain_curve": [
+          [
+            0,
+            -0.2
+          ],
+          [
+            0.66,
+            2.6
+          ],
+          [
+            1,
+            -1.5
+          ]
+        ],
+        "reason": "The last phrase expands toward its high E and then melts back into A."
+      }
+    ],
+    "notes": {
+      "5": {
+        "offset_ms": -20,
+        "accent_db": 2.2,
+        "reason": "The high き anticipates the nearby kick and briefly pulls the pocket forward."
+      },
+      "7": {
+        "release_ratio": 0.84,
+        "reason": "A controlled exit on に keeps the long note from obscuring the next groove."
+      },
+      "12": {
+        "offset_ms": 24,
+        "accent_db": 1.2,
+        "reason": "The high を rests behind the chord for a softer R&B suspension."
+      },
+      "15": {
+        "offset_ms": -18,
+        "consonant_delta_frames": 1,
+        "reason": "The け catches the anticipated kick with a clear but light consonant."
+      },
+      "22": {
+        "offset_ms": 26,
+        "accent_db": 3.0,
+        "reason": "The high ほ lands behind the pocket as the phrase's expressive summit."
+      },
+      "25": {
+        "release_ratio": 0.94,
+        "accent_db": -0.8,
+        "reason": "The final る remains smooth and long while settling back onto A."
+      }
+    }
+  }
+}

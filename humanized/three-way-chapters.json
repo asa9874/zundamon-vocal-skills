@@ -1,0 +1,227 @@
+[
+  {
+    "seconds": 0.0,
+    "sample": "01-natural",
+    "version": "original"
+  },
+  {
+    "seconds": 7.347,
+    "sample": "01-natural",
+    "version": "tuned"
+  },
+  {
+    "seconds": 14.695,
+    "sample": "01-natural",
+    "version": "human"
+  },
+  {
+    "seconds": 22.042,
+    "sample": "02-kawaii",
+    "version": "original"
+  },
+  {
+    "seconds": 29.389,
+    "sample": "02-kawaii",
+    "version": "tuned"
+  },
+  {
+    "seconds": 36.737,
+    "sample": "02-kawaii",
+    "version": "human"
+  },
+  {
+    "seconds": 44.084,
+    "sample": "03-lazy",
+    "version": "original"
+  },
+  {
+    "seconds": 51.431,
+    "sample": "03-lazy",
+    "version": "tuned"
+  },
+  {
+    "seconds": 58.779,
+    "sample": "03-lazy",
+    "version": "human"
+  },
+  {
+    "seconds": 66.126,
+    "sample": "04-cozy",
+    "version": "original"
+  },
+  {
+    "seconds": 73.473,
+    "sample": "04-cozy",
+    "version": "tuned"
+  },
+  {
+    "seconds": 80.821,
+    "sample": "04-cozy",
+    "version": "human"
+  },
+  {
+    "seconds": 88.168,
+    "sample": "05-happy",
+    "version": "original"
+  },
+  {
+    "seconds": 95.515,
+    "sample": "05-happy",
+    "version": "tuned"
+  },
+  {
+    "seconds": 102.863,
+    "sample": "05-happy",
+    "version": "human"
+  },
+  {
+    "seconds": 110.21,
+    "sample": "06-energetic",
+    "version": "original"
+  },
+  {
+    "seconds": 117.557,
+    "sample": "06-energetic",
+    "version": "tuned"
+  },
+  {
+    "seconds": 124.905,
+    "sample": "06-energetic",
+    "version": "human"
+  },
+  {
+    "seconds": 132.252,
+    "sample": "07-emotional",
+    "version": "original"
+  },
+  {
+    "seconds": 139.599,
+    "sample": "07-emotional",
+    "version": "tuned"
+  },
+  {
+    "seconds": 146.947,
+    "sample": "07-emotional",
+    "version": "human"
+  },
+  {
+    "seconds": 154.294,
+    "sample": "08-sad",
+    "version": "original"
+  },
+  {
+    "seconds": 161.641,
+    "sample": "08-sad",
+    "version": "tuned"
+  },
+  {
+    "seconds": 168.989,
+    "sample": "08-sad",
+    "version": "human"
+  },
+  {
+    "seconds": 176.336,
+    "sample": "09-ballad",
+    "version": "original"
+  },
+  {
+    "seconds": 183.683,
+    "sample": "09-ballad",
+    "version": "tuned"
+  },
+  {
+    "seconds": 191.031,
+    "sample": "09-ballad",
+    "version": "human"
+  },
+  {
+    "seconds": 198.378,
+    "sample": "10-dreamy",
+    "version": "original"
+  },
+  {
+    "seconds": 205.725,
+    "sample": "10-dreamy",
+    "version": "tuned"
+  },
+  {
+    "seconds": 213.073,
+    "sample": "10-dreamy",
+    "version": "human"
+  },
+  {
+    "seconds": 220.42,
+    "sample": "11-dramatic",
+    "version": "original"
+  },
+  {
+    "seconds": 227.767,
+    "sample": "11-dramatic",
+    "version": "tuned"
+  },
+  {
+    "seconds": 235.115,
+    "sample": "11-dramatic",
+    "version": "human"
+  },
+  {
+    "seconds": 242.462,
+    "sample": "12-playful",
+    "version": "original"
+  },
+  {
+    "seconds": 249.809,
+    "sample": "12-playful",
+    "version": "tuned"
+  },
+  {
+    "seconds": 257.157,
+    "sample": "12-playful",
+    "version": "human"
+  },
+  {
+    "seconds": 264.504,
+    "sample": "13-anime-pop",
+    "version": "original"
+  },
+  {
+    "seconds": 271.851,
+    "sample": "13-anime-pop",
+    "version": "tuned"
+  },
+  {
+    "seconds": 279.199,
+    "sample": "13-anime-pop",
+    "version": "human"
+  },
+  {
+    "seconds": 286.546,
+    "sample": "14-denpa",
+    "version": "original"
+  },
+  {
+    "seconds": 293.893,
+    "sample": "14-denpa",
+    "version": "tuned"
+  },
+  {
+    "seconds": 301.241,
+    "sample": "14-denpa",
+    "version": "human"
+  },
+  {
+    "seconds": 308.588,
+    "sample": "15-vocaloid",
+    "version": "original"
+  },
+  {
+    "seconds": 315.935,
+    "sample": "15-vocaloid",
+    "version": "tuned"
+  },
+  {
+    "seconds": 323.283,
+    "sample": "15-vocaloid",
+    "version": "human"
+  }
+]

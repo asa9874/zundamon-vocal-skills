@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MMD Lab</title>
+    <link rel="icon" href="data:,">
+    <style>
+      body { margin: 0; background: #0b1226; color: #e4f5ff; font: 15px system-ui; }
+      canvas { display: block; width: 100vw; height: 100vh; }
+      #status { position: fixed; inset: 16px auto auto 16px; margin: 0; }
+      button { position: fixed; inset: auto auto 16px 16px; padding: 8px 16px; }
+    </style>
+  </head>
+  <body>
+    <canvas id="stage" aria-label="MMD test scene"></canvas>
+    <p id="status" role="status">Loading MMD scene…</p>
+    <button id="play" type="button" hidden>Play preview</button>
+    <div id="dance-titles" hidden>
+      <div class="dance-title">
+        <p lang="ja">ずんだもん</p>
+        <h1>BEAN<br><span>STEP</span></h1>
+      </div>
+      <p class="dance-credit">Fan animation · 3D model by QUAPPA-EL<br>Character © SSS LLC.</p>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+{
+  "title": "帰りの灯 — Virtual Instruments",
+  "sample_rate": 48000,
+  "duration_s": 91.39,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 112
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -24.09,
+    "true_peak_dbtp": -6.72
+  },
+  "stems": {
+    "keys": {
+      "instrument": "grand-piano",
+      "backend": "sfz",
+      "name": "Salamander Yamaha C5 Grand",
+      "asset": ".assets/piano/SalamanderGrandPiano-SFZ+FLAC-V3+20200602/SalamanderGrandPiano-V3+20200602.sfz",
+      "source": "Salamander Grand Piano / FreePats",
+      "notes": 296,
+      "keyswitches": 0,
+      "controllers": [
+        64
+      ],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -22.316,
+      "raw_rms_dbfs": -44.048,
+      "unique_scheduled_onsets": 74,
+      "first_expected_sample": 11520,
+      "first_active_sample": 11640,
+      "first_onset_delta_ms": 2.5,
+      "potentially_silent_onset_seconds": []
+    },
+    "arp": {
+      "instrument": "electric-guitar",
+      "backend": "sfz",
+      "name": "FSBS Clean Bridge Electric Guitar",
+      "asset": ".assets/electric-guitar/EGuitarFSBS-clean SFZ+FLAC-20260807/EGuitarFSBS-clean bridge 20260807.sfz",
+      "source": "FreePats FSBS Electric Guitar Clean",
+      "notes": 110,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -19.933,
+      "raw_rms_dbfs": -37.198,
+      "unique_scheduled_onsets": 110,
+      "first_expected_sample": 30806,
+      "first_active_sample": 30854,
+      "first_onset_delta_ms": 1.0,
+      "potentially_silent_onset_seconds": []
+    },
+    "bass": {
+      "instrument": "electric-bass",
+      "backend": "sfz",
+      "name": "Picked Bass YR",
+      "asset": ".assets/bass/PickedBassYR SFZ+FLAC-20190930/PickedBassYR 20190930.sfz",
+      "source": "FreePats Bass Guitar YR",
+      "notes": 102,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -14.953,
+      "raw_rms_dbfs": -32.109,
+      "unique_scheduled_onsets": 102,
+      "first_expected_sample": 11520,
+      "first_active_sample": 11520,
+      "first_onset_delta_ms": 0.0,
+      "potentially_silent_onset_seconds": []
+    },
+    "drums": {
+      "instrument": "acoustic-drums",
+      "backend": "sf2",
+      "name": "AVL Black Pearl 4pc",
+      "asset": ".assets/Black_Pearl_4_LV2.sf2",
+      "source": "Glen MacArthur / x42 AVL Drumkits",
+      "notes": 182,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -14.472,
+      "raw_rms_dbfs": -35.362,
+      "unique_scheduled_onsets": 180,
+      "first_expected_sample": 11520,
+      "first_active_sample": 11538,
+      "first_onset_delta_ms": 0.375,
+      "potentially_silent_onset_seconds": []
+    },
+    "strings-section": {
+      "instrument": "strings",
+      "backend": "sfz",
+      "name": "VPO Orchestral String Sections",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Strings/all-strings-SEC-PERF-panned.sfz",
+      "source": "Virtual Playing Orchestra 3.3",
+      "notes": 57,
+      "keyswitches": 0,
+      "controllers": [
+        1
+      ],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -15.598,
+      "raw_rms_dbfs": -35.341,
+      "unique_scheduled_onsets": 57,
+      "first_expected_sample": 1248120,
+      "first_active_sample": 1248733,
+      "first_onset_delta_ms": 12.771,
+      "potentially_silent_onset_seconds": []
+    },
+    "horizon": {
+      "instrument": "synth-pad",
+      "backend": "vst",
+      "name": "Surge XT Soft Horizon Pad",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "source": "Surge XT 1.3.4 / authored settings",
+      "notes": 28,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "reported_latency_samples": 0,
+      "compensated_latency_samples": 0,
+      "midi_events_received": 60,
+      "automation_points": {
+        "A Filter 1 Cutoff": 8
+      },
+      "parameter_text": {
+        "A Osc 1 Shape": "14.00 %",
+        "A Osc 1 Unison Detune": "16.00 cents",
+        "A Osc 1 Unison Voices": "4 voices",
+        "A Filter 1 Type": "LP 12 dB",
+        "A Filter 1 Cutoff": "793.10 Hz",
+        "A Filter 1 Resonance": "11.00 %",
+        "A Amp EG Attack": "295.2 ms",
+        "A Amp EG Decay": "1.49 s",
+        "A Amp EG Sustain": "68.00 %",
+        "A Amp EG Release": "1.14 s"
+      },
+      "raw_peak_dbfs": -8.893,
+      "raw_rms_dbfs": -28.806,
+      "unique_scheduled_onsets": 14,
+      "first_expected_sample": 1661606,
+      "first_active_sample": 1661678,
+      "first_onset_delta_ms": 1.5,
+      "potentially_silent_onset_seconds": []
+    },
+    "flute-reply": {
+      "instrument": "flute",
+      "backend": "sfz",
+      "name": "VPO Solo Flute Performance",
+      "asset": ".assets/vpo/Virtual-Playing-Orchestra3/Woodwinds/flute-SOLO-PERF-KS-C2.sfz",
+      "source": "Virtual Playing Orchestra 3.3",
+      "notes": 12,
+      "keyswitches": 12,
+      "controllers": [
+        1
+      ],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -22.72,
+      "raw_rms_dbfs": -46.868,
+      "unique_scheduled_onsets": 12,
+      "first_expected_sample": 65520,
+      "first_active_sample": 65896,
+      "first_onset_delta_ms": 7.833,
+      "potentially_silent_onset_seconds": []
+    },
+    "machine-accents": {
+      "instrument": "electronic-drums",
+      "backend": "sf2",
+      "name": "GeneralUser Electronic",
+      "asset": ".assets/GeneralUser-GS.sf2",
+      "source": "GeneralUser GS 2.0.3",
+      "notes": 18,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -18.407,
+      "raw_rms_dbfs": -47.021,
+      "unique_scheduled_onsets": 18,
+      "first_expected_sample": 3522034,
+      "first_active_sample": 3522053,
+      "first_onset_delta_ms": 0.396,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

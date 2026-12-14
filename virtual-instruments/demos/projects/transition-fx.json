@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "title": "Transition Fx",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "transition-fx",
+      "role": "instrument",
+      "instrument": "transition-fx"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "transition-fx",
+      "midi": 56,
+      "start_beat": 0.1,
+      "duration_beats": 2.45,
+      "velocity": 0.62
+    },
+    {
+      "id": "vi-0001",
+      "track": "transition-fx",
+      "midi": 60,
+      "start_beat": 4.5,
+      "duration_beats": 2.45,
+      "velocity": 0.75
+    },
+    {
+      "id": "vi-0002",
+      "track": "transition-fx",
+      "midi": 58,
+      "start_beat": 9.2,
+      "duration_beats": 2.45,
+      "velocity": 0.84
+    },
+    {
+      "id": "vi-0003",
+      "track": "transition-fx",
+      "midi": 62,
+      "start_beat": 14.75,
+      "duration_beats": 2.45,
+      "velocity": 0.92
+    },
+    {
+      "id": "vi-0004",
+      "track": "transition-fx",
+      "midi": 69,
+      "start_beat": 17,
+      "duration_beats": 2.45,
+      "velocity": 0.76
+    }
+  ],
+  "instrument_controls": []
+}

@@ -1,0 +1,6142 @@
+{
+  "version": 1,
+  "title": "朝の茶碗",
+  "genre": "파워 발라드",
+  "target_key": "B-flat major",
+  "end_beat": 120,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 80
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "lead",
+      "role": "lead",
+      "pan": 0,
+      "program": 53,
+      "name": "Zundamon lead"
+    },
+    {
+      "id": "keys",
+      "role": "keys",
+      "patch": "piano",
+      "program": 0,
+      "pan": -0.22,
+      "gain": 0.25,
+      "name": "keys (piano)"
+    },
+    {
+      "id": "arp",
+      "role": "arp",
+      "patch": "strings",
+      "program": 48,
+      "pan": 0.31,
+      "gain": 0.26,
+      "name": "arp (strings)"
+    },
+    {
+      "id": "bass",
+      "role": "bass",
+      "patch": "round-bass",
+      "program": 33,
+      "pan": 0,
+      "gain": 0.34,
+      "name": "bass (round-bass)"
+    },
+    {
+      "id": "drums",
+      "role": "drums",
+      "patch": "kit",
+      "program": 0,
+      "pan": 0,
+      "gain": 0.47
+    }
+  ],
+  "sections": [
+    {
+      "id": "s01",
+      "label": "前奏",
+      "role": "intro",
+      "start_beat": 0,
+      "end_beat": 8
+    },
+    {
+      "id": "s02",
+      "label": "Aメロ",
+      "role": "verse",
+      "start_beat": 8,
+      "end_beat": 32
+    },
+    {
+      "id": "s03",
+      "label": "Bメロ",
+      "role": "prechorus",
+      "start_beat": 32,
+      "end_beat": 40
+    },
+    {
+      "id": "s04",
+      "label": "サビ",
+      "role": "chorus",
+      "start_beat": 40,
+      "end_beat": 64
+    },
+    {
+      "id": "s05",
+      "label": "間奏",
+      "role": "interlude",
+      "start_beat": 64,
+      "end_beat": 72
+    },
+    {
+      "id": "s06",
+      "label": "ブリッジ",
+      "role": "bridge",
+      "start_beat": 72,
+      "end_beat": 88
+    },
+    {
+      "id": "s07",
+      "label": "ラストサビ",
+      "role": "final_chorus",
+      "start_beat": 88,
+      "end_beat": 112
+    },
+    {
+      "id": "s08",
+      "label": "終奏",
+      "role": "outro",
+      "start_beat": 112,
+      "end_beat": 120
+    }
+  ],
+  "phrases": [
+    {
+      "id": "s02-01",
+      "section_id": "s02",
+      "start_beat": 8,
+      "end_beat": 16,
+      "source_cell": "a"
+    },
+    {
+      "id": "s02-02",
+      "section_id": "s02",
+      "start_beat": 16,
+      "end_beat": 24,
+      "source_cell": "b"
+    },
+    {
+      "id": "s02-03",
+      "section_id": "s02",
+      "start_beat": 24,
+      "end_beat": 32,
+      "source_cell": "c"
+    },
+    {
+      "id": "s03-01",
+      "section_id": "s03",
+      "start_beat": 32,
+      "end_beat": 40,
+      "source_cell": "d"
+    },
+    {
+      "id": "s04-01",
+      "section_id": "s04",
+      "start_beat": 40,
+      "end_beat": 48,
+      "source_cell": "e"
+    },
+    {
+      "id": "s04-02",
+      "section_id": "s04",
+      "start_beat": 48,
+      "end_beat": 56,
+      "source_cell": "f"
+    },
+    {
+      "id": "s04-03",
+      "section_id": "s04",
+      "start_beat": 56,
+      "end_beat": 64,
+      "source_cell": "g"
+    },
+    {
+      "id": "s06-01",
+      "section_id": "s06",
+      "start_beat": 72,
+      "end_beat": 80,
+      "source_cell": "b"
+    },
+    {
+      "id": "s06-02",
+      "section_id": "s06",
+      "start_beat": 80,
+      "end_beat": 88,
+      "source_cell": "h"
+    },
+    {
+      "id": "s07-01",
+      "section_id": "s07",
+      "start_beat": 88,
+      "end_beat": 96,
+      "source_cell": "e"
+    },
+    {
+      "id": "s07-02",
+      "section_id": "s07",
+      "start_beat": 96,
+      "end_beat": 104,
+      "source_cell": "f"
+    },
+    {
+      "id": "s07-03",
+      "section_id": "s07",
+      "start_beat": 104,
+      "end_beat": 112,
+      "source_cell": "g"
+    }
+  ],
+  "chords": [
+    {
+      "id": "s01-01-chord0",
+      "start_beat": 0.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "s01-01-chord1",
+      "start_beat": 4.0,
+      "duration_beats": 4.0,
+      "symbol": "F/A",
+      "bass_midi": 45,
+      "voicing": [
+        53,
+        57,
+        60,
+        65
+      ]
+    },
+    {
+      "id": "s02-01-chord0",
+      "start_beat": 8.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "s02-01-chord1",
+      "start_beat": 12.0,
+      "duration_beats": 4.0,
+      "symbol": "F/A",
+      "bass_midi": 45,
+      "voicing": [
+        53,
+        57,
+        60,
+        65
+      ]
+    },
+    {
+      "id": "s02-02-chord0",
+      "start_beat": 16.0,
+      "duration_beats": 4.0,
+      "symbol": "Gm7",
+      "bass_midi": 43,
+      "voicing": [
+        53,
+        58,
+        62,
+        67
+      ]
+    },
+    {
+      "id": "s02-02-chord1",
+      "start_beat": 20.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s02-03-chord0",
+      "start_beat": 24.0,
+      "duration_beats": 4.0,
+      "symbol": "Bb6/D",
+      "bass_midi": 38,
+      "voicing": [
+        53,
+        55,
+        58,
+        62
+      ]
+    },
+    {
+      "id": "s02-03-chord1",
+      "start_beat": 28.0,
+      "duration_beats": 4.0,
+      "symbol": "Gm/Bb",
+      "bass_midi": 34,
+      "voicing": [
+        55,
+        58,
+        62,
+        67
+      ]
+    },
+    {
+      "id": "s03-01-chord0",
+      "start_beat": 32.0,
+      "duration_beats": 4.0,
+      "symbol": "Eb/G",
+      "bass_midi": 43,
+      "voicing": [
+        55,
+        58,
+        63,
+        67
+      ]
+    },
+    {
+      "id": "s03-01-chord1",
+      "start_beat": 36.0,
+      "duration_beats": 4.0,
+      "symbol": "F7",
+      "bass_midi": 41,
+      "voicing": [
+        53,
+        57,
+        60,
+        63
+      ]
+    },
+    {
+      "id": "s04-01-chord0",
+      "start_beat": 40.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj7",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        58,
+        62
+      ]
+    },
+    {
+      "id": "s04-01-chord1",
+      "start_beat": 44.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s04-02-chord0",
+      "start_beat": 48.0,
+      "duration_beats": 4.0,
+      "symbol": "Gm7",
+      "bass_midi": 43,
+      "voicing": [
+        53,
+        58,
+        62,
+        67
+      ]
+    },
+    {
+      "id": "s04-02-chord1",
+      "start_beat": 52.0,
+      "duration_beats": 4.0,
+      "symbol": "C7",
+      "bass_midi": 36,
+      "voicing": [
+        55,
+        58,
+        60,
+        64
+      ]
+    },
+    {
+      "id": "s04-03-chord0",
+      "start_beat": 56.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s04-03-chord1",
+      "start_beat": 60.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbadd9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "s05-01-chord0",
+      "start_beat": 64.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "s05-01-chord1",
+      "start_beat": 68.0,
+      "duration_beats": 4.0,
+      "symbol": "F/A",
+      "bass_midi": 45,
+      "voicing": [
+        53,
+        57,
+        60,
+        65
+      ]
+    },
+    {
+      "id": "s06-01-chord0",
+      "start_beat": 72.0,
+      "duration_beats": 4.0,
+      "symbol": "Gm7",
+      "bass_midi": 43,
+      "voicing": [
+        53,
+        58,
+        62,
+        67
+      ]
+    },
+    {
+      "id": "s06-01-chord1",
+      "start_beat": 76.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s06-02-chord0",
+      "start_beat": 80.0,
+      "duration_beats": 4.0,
+      "symbol": "Cm7",
+      "bass_midi": 36,
+      "voicing": [
+        55,
+        58,
+        60,
+        63
+      ]
+    },
+    {
+      "id": "s06-02-chord1",
+      "start_beat": 84.0,
+      "duration_beats": 4.0,
+      "symbol": "F7sus4",
+      "bass_midi": 41,
+      "voicing": [
+        53,
+        58,
+        60,
+        63
+      ]
+    },
+    {
+      "id": "s07-01-chord0",
+      "start_beat": 88.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj7",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        58,
+        62
+      ]
+    },
+    {
+      "id": "s07-01-chord1",
+      "start_beat": 92.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s07-02-chord0",
+      "start_beat": 96.0,
+      "duration_beats": 4.0,
+      "symbol": "Gm7",
+      "bass_midi": 43,
+      "voicing": [
+        53,
+        58,
+        62,
+        67
+      ]
+    },
+    {
+      "id": "s07-02-chord1",
+      "start_beat": 100.0,
+      "duration_beats": 4.0,
+      "symbol": "C7",
+      "bass_midi": 36,
+      "voicing": [
+        55,
+        58,
+        60,
+        64
+      ]
+    },
+    {
+      "id": "s07-03-chord0",
+      "start_beat": 104.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s07-03-chord1",
+      "start_beat": 108.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbadd9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        58,
+        60,
+        62
+      ]
+    },
+    {
+      "id": "s08-01-chord0",
+      "start_beat": 112.0,
+      "duration_beats": 4.0,
+      "symbol": "Ebmaj7",
+      "bass_midi": 39,
+      "voicing": [
+        55,
+        58,
+        62,
+        63
+      ]
+    },
+    {
+      "id": "s08-01-chord1",
+      "start_beat": 116.0,
+      "duration_beats": 4.0,
+      "symbol": "Bbmaj9",
+      "bass_midi": 34,
+      "voicing": [
+        53,
+        57,
+        60,
+        62
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "s01-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 0.0,
+      "duration_beats": 3.4,
+      "midi": 34,
+      "velocity": 0.51
+    },
+    {
+      "id": "s01-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 0.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 0.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 0.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 0.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 2.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 2.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 2.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 2.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 0.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s01-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 1.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s01-01-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 3.0,
+      "duration_beats": 0.9,
+      "midi": 62,
+      "velocity": 0.5
+    },
+    {
+      "id": "s01-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 4.0,
+      "duration_beats": 3.4,
+      "midi": 45,
+      "velocity": 0.51
+    },
+    {
+      "id": "s01-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 4.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 4.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 4.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 4.0,
+      "duration_beats": 1.8,
+      "midi": 65,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s01-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 6.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 6.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 6.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 6.45,
+      "duration_beats": 1.25,
+      "midi": 65,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s01-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 4.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s01-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 5.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s01-01-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 7.0,
+      "duration_beats": 0.9,
+      "midi": 65,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-01-note01",
+      "track": "lead",
+      "start_beat": 9.0,
+      "duration_beats": 0.5,
+      "midi": 58,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note02",
+      "track": "lead",
+      "start_beat": 9.5,
+      "duration_beats": 0.5,
+      "midi": 60,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note03",
+      "track": "lead",
+      "start_beat": 10.0,
+      "duration_beats": 0.5,
+      "midi": 62,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note04",
+      "track": "lead",
+      "start_beat": 10.5,
+      "duration_beats": 1.0,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note05",
+      "track": "lead",
+      "start_beat": 11.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note06",
+      "track": "lead",
+      "start_beat": 12.0,
+      "duration_beats": 0.5,
+      "midi": 63,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note07",
+      "track": "lead",
+      "start_beat": 12.5,
+      "duration_beats": 0.5,
+      "midi": 60,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note08",
+      "track": "lead",
+      "start_beat": 13.0,
+      "duration_beats": 0.5,
+      "midi": 60,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-note09",
+      "track": "lead",
+      "start_beat": 13.5,
+      "duration_beats": 1.5,
+      "midi": 57,
+      "velocity": 0.73,
+      "phrase_id": "s02-01"
+    },
+    {
+      "id": "s02-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 8.0,
+      "duration_beats": 3.4,
+      "midi": 34,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 8.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 8.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 8.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 8.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 10.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 10.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 10.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 10.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 8.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 9.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-01-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 11.0,
+      "duration_beats": 0.9,
+      "midi": 62,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 12.0,
+      "duration_beats": 3.4,
+      "midi": 45,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 12.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 12.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 12.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 12.0,
+      "duration_beats": 1.8,
+      "midi": 65,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 14.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 14.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 14.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 14.45,
+      "duration_beats": 1.25,
+      "midi": 65,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 12.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 13.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-01-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 15.0,
+      "duration_beats": 0.9,
+      "midi": 65,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-02-note01",
+      "track": "lead",
+      "start_beat": 16.0,
+      "duration_beats": 0.5,
+      "midi": 62,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note02",
+      "track": "lead",
+      "start_beat": 16.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note03",
+      "track": "lead",
+      "start_beat": 17.0,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note04",
+      "track": "lead",
+      "start_beat": 17.5,
+      "duration_beats": 1.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note05",
+      "track": "lead",
+      "start_beat": 18.5,
+      "duration_beats": 1.0,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note06",
+      "track": "lead",
+      "start_beat": 20.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note07",
+      "track": "lead",
+      "start_beat": 20.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note08",
+      "track": "lead",
+      "start_beat": 21.0,
+      "duration_beats": 0.5,
+      "midi": 63,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-note09",
+      "track": "lead",
+      "start_beat": 21.5,
+      "duration_beats": 2.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s02-02"
+    },
+    {
+      "id": "s02-02-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 16.0,
+      "duration_beats": 3.4,
+      "midi": 43,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-02-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 16.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 16.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 16.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 16.0,
+      "duration_beats": 1.8,
+      "midi": 67,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 18.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 18.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 18.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 18.45,
+      "duration_beats": 1.25,
+      "midi": 67,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 16.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-02-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 17.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-02-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 19.0,
+      "duration_beats": 0.9,
+      "midi": 67,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-02-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 20.0,
+      "duration_beats": 3.4,
+      "midi": 39,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-02-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 20.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 20.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 20.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 20.0,
+      "duration_beats": 1.8,
+      "midi": 63,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-02-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 22.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 22.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 22.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 22.45,
+      "duration_beats": 1.25,
+      "midi": 63,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-02-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 20.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-02-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 21.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-02-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 23.0,
+      "duration_beats": 0.9,
+      "midi": 63,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-03-note01",
+      "track": "lead",
+      "start_beat": 24.5,
+      "duration_beats": 0.5,
+      "midi": 62,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note02",
+      "track": "lead",
+      "start_beat": 25.0,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note03",
+      "track": "lead",
+      "start_beat": 25.5,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note04",
+      "track": "lead",
+      "start_beat": 26.0,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note05",
+      "track": "lead",
+      "start_beat": 26.5,
+      "duration_beats": 1.0,
+      "midi": 69,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note06",
+      "track": "lead",
+      "start_beat": 28.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note07",
+      "track": "lead",
+      "start_beat": 28.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note08",
+      "track": "lead",
+      "start_beat": 29.0,
+      "duration_beats": 0.5,
+      "midi": 62,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-note09",
+      "track": "lead",
+      "start_beat": 29.5,
+      "duration_beats": 2.0,
+      "midi": 58,
+      "velocity": 0.73,
+      "phrase_id": "s02-03"
+    },
+    {
+      "id": "s02-03-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 24.0,
+      "duration_beats": 3.4,
+      "midi": 38,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-03-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 24.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 24.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 24.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 24.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 26.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 26.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 26.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 26.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 24.5,
+      "duration_beats": 0.72,
+      "midi": 55,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-03-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 25.5,
+      "duration_beats": 0.8,
+      "midi": 58,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-03-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 27.0,
+      "duration_beats": 0.9,
+      "midi": 62,
+      "velocity": 0.5
+    },
+    {
+      "id": "s02-03-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 28.0,
+      "duration_beats": 3.4,
+      "midi": 34,
+      "velocity": 0.51
+    },
+    {
+      "id": "s02-03-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 28.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 28.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 28.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 28.0,
+      "duration_beats": 1.8,
+      "midi": 67,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s02-03-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 30.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 30.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 30.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 30.45,
+      "duration_beats": 1.25,
+      "midi": 67,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s02-03-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 28.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s02-03-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 29.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s02-03-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 31.0,
+      "duration_beats": 0.9,
+      "midi": 67,
+      "velocity": 0.5
+    },
+    {
+      "id": "s03-01-note01",
+      "track": "lead",
+      "start_beat": 32.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note02",
+      "track": "lead",
+      "start_beat": 32.5,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note03",
+      "track": "lead",
+      "start_beat": 33.0,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note04",
+      "track": "lead",
+      "start_beat": 33.5,
+      "duration_beats": 0.5,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note05",
+      "track": "lead",
+      "start_beat": 34.0,
+      "duration_beats": 1.0,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note06",
+      "track": "lead",
+      "start_beat": 35.5,
+      "duration_beats": 0.5,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note07",
+      "track": "lead",
+      "start_beat": 36.0,
+      "duration_beats": 0.5,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note08",
+      "track": "lead",
+      "start_beat": 36.5,
+      "duration_beats": 0.5,
+      "midi": 69,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-note09",
+      "track": "lead",
+      "start_beat": 37.0,
+      "duration_beats": 2.0,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s03-01"
+    },
+    {
+      "id": "s03-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 32.0,
+      "duration_beats": 2.5,
+      "midi": 43,
+      "velocity": 0.69
+    },
+    {
+      "id": "s03-01-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 35.0,
+      "duration_beats": 0.61,
+      "midi": 55,
+      "velocity": 0.54
+    },
+    {
+      "id": "s03-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 32.0,
+      "duration_beats": 1.95,
+      "midi": 55,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 32.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 32.0,
+      "duration_beats": 1.95,
+      "midi": 63,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 32.0,
+      "duration_beats": 1.95,
+      "midi": 67,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 34.5,
+      "duration_beats": 1.35,
+      "midi": 55,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 34.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 34.5,
+      "duration_beats": 1.35,
+      "midi": 63,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 34.5,
+      "duration_beats": 1.35,
+      "midi": 67,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 32.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s03-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 35.5,
+      "duration_beats": 0.4,
+      "midi": 67,
+      "velocity": 0.58
+    },
+    {
+      "id": "s03-01-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 32.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s03-01-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 33.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s03-01-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 35.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s03-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 36.0,
+      "duration_beats": 2.5,
+      "midi": 41,
+      "velocity": 0.69
+    },
+    {
+      "id": "s03-01-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 39.0,
+      "duration_beats": 0.61,
+      "midi": 53,
+      "velocity": 0.54
+    },
+    {
+      "id": "s03-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 36.0,
+      "duration_beats": 1.95,
+      "midi": 53,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 36.0,
+      "duration_beats": 1.95,
+      "midi": 57,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 36.0,
+      "duration_beats": 1.95,
+      "midi": 60,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 36.0,
+      "duration_beats": 1.95,
+      "midi": 63,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s03-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 38.5,
+      "duration_beats": 1.35,
+      "midi": 53,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 38.5,
+      "duration_beats": 1.35,
+      "midi": 57,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 38.5,
+      "duration_beats": 1.35,
+      "midi": 60,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 38.5,
+      "duration_beats": 1.35,
+      "midi": 63,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s03-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 36.75,
+      "duration_beats": 0.62,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s03-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 39.5,
+      "duration_beats": 0.4,
+      "midi": 63,
+      "velocity": 0.58
+    },
+    {
+      "id": "s03-01-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 36.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s03-01-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 37.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s03-01-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 39.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-01-note01",
+      "track": "lead",
+      "start_beat": 40.0,
+      "duration_beats": 1.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note02",
+      "track": "lead",
+      "start_beat": 41.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note03",
+      "track": "lead",
+      "start_beat": 42.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note04",
+      "track": "lead",
+      "start_beat": 43.0,
+      "duration_beats": 0.5,
+      "midi": 76,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note05",
+      "track": "lead",
+      "start_beat": 43.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note06",
+      "track": "lead",
+      "start_beat": 44.0,
+      "duration_beats": 0.5,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note07",
+      "track": "lead",
+      "start_beat": 44.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-note08",
+      "track": "lead",
+      "start_beat": 45.0,
+      "duration_beats": 2.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s04-01"
+    },
+    {
+      "id": "s04-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 40.0,
+      "duration_beats": 2.5,
+      "midi": 34,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-01-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 43.0,
+      "duration_beats": 0.61,
+      "midi": 46,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 40.0,
+      "duration_beats": 1.95,
+      "midi": 53,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 40.0,
+      "duration_beats": 1.95,
+      "midi": 57,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 40.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 40.0,
+      "duration_beats": 1.95,
+      "midi": 62,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 42.5,
+      "duration_beats": 1.35,
+      "midi": 53,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 42.5,
+      "duration_beats": 1.35,
+      "midi": 57,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 42.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 42.5,
+      "duration_beats": 1.35,
+      "midi": 62,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 40.75,
+      "duration_beats": 0.62,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 43.5,
+      "duration_beats": 0.4,
+      "midi": 62,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-01-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 40.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-01-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 41.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-01-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 43.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 44.0,
+      "duration_beats": 2.5,
+      "midi": 39,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-01-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 47.0,
+      "duration_beats": 0.61,
+      "midi": 51,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 44.0,
+      "duration_beats": 1.95,
+      "midi": 55,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 44.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 44.0,
+      "duration_beats": 1.95,
+      "midi": 62,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 44.0,
+      "duration_beats": 1.95,
+      "midi": 63,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 46.5,
+      "duration_beats": 1.35,
+      "midi": 55,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 46.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 46.5,
+      "duration_beats": 1.35,
+      "midi": 62,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 46.5,
+      "duration_beats": 1.35,
+      "midi": 63,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 44.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 47.5,
+      "duration_beats": 0.4,
+      "midi": 63,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-01-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 44.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-01-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 45.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-01-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 47.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-02-note01",
+      "track": "lead",
+      "start_beat": 48.0,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note02",
+      "track": "lead",
+      "start_beat": 48.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note03",
+      "track": "lead",
+      "start_beat": 49.0,
+      "duration_beats": 0.5,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note04",
+      "track": "lead",
+      "start_beat": 49.5,
+      "duration_beats": 1.5,
+      "midi": 79,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note05",
+      "track": "lead",
+      "start_beat": 51.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note06",
+      "track": "lead",
+      "start_beat": 52.5,
+      "duration_beats": 0.5,
+      "midi": 79,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note07",
+      "track": "lead",
+      "start_beat": 53.0,
+      "duration_beats": 0.5,
+      "midi": 76,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note08",
+      "track": "lead",
+      "start_beat": 53.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-note09",
+      "track": "lead",
+      "start_beat": 54.0,
+      "duration_beats": 2.0,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s04-02"
+    },
+    {
+      "id": "s04-02-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 48.0,
+      "duration_beats": 2.5,
+      "midi": 43,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-02-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 51.0,
+      "duration_beats": 0.61,
+      "midi": 55,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-02-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 48.0,
+      "duration_beats": 1.95,
+      "midi": 53,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 48.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 48.0,
+      "duration_beats": 1.95,
+      "midi": 62,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 48.0,
+      "duration_beats": 1.95,
+      "midi": 67,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 50.5,
+      "duration_beats": 1.35,
+      "midi": 53,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 50.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 50.5,
+      "duration_beats": 1.35,
+      "midi": 62,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 50.5,
+      "duration_beats": 1.35,
+      "midi": 67,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 48.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-02-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 51.5,
+      "duration_beats": 0.4,
+      "midi": 67,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-02-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 48.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-02-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 49.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-02-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 51.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-02-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 52.0,
+      "duration_beats": 2.5,
+      "midi": 36,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-02-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 55.0,
+      "duration_beats": 0.61,
+      "midi": 48,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-02-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 52.0,
+      "duration_beats": 1.95,
+      "midi": 55,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 52.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 52.0,
+      "duration_beats": 1.95,
+      "midi": 60,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 52.0,
+      "duration_beats": 1.95,
+      "midi": 64,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-02-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 54.5,
+      "duration_beats": 1.35,
+      "midi": 55,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 54.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 54.5,
+      "duration_beats": 1.35,
+      "midi": 60,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 54.5,
+      "duration_beats": 1.35,
+      "midi": 64,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-02-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 52.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-02-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 55.5,
+      "duration_beats": 0.4,
+      "midi": 64,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-02-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 52.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-02-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 53.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-02-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 55.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-03-note01",
+      "track": "lead",
+      "start_beat": 56.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note02",
+      "track": "lead",
+      "start_beat": 56.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note03",
+      "track": "lead",
+      "start_beat": 57.0,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note04",
+      "track": "lead",
+      "start_beat": 57.5,
+      "duration_beats": 0.5,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note05",
+      "track": "lead",
+      "start_beat": 58.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note06",
+      "track": "lead",
+      "start_beat": 59.0,
+      "duration_beats": 1.0,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note07",
+      "track": "lead",
+      "start_beat": 60.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note08",
+      "track": "lead",
+      "start_beat": 61.0,
+      "duration_beats": 0.5,
+      "midi": 69,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-note09",
+      "track": "lead",
+      "start_beat": 61.5,
+      "duration_beats": 2.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s04-03"
+    },
+    {
+      "id": "s04-03-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 56.0,
+      "duration_beats": 2.5,
+      "midi": 39,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-03-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 59.0,
+      "duration_beats": 0.61,
+      "midi": 51,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-03-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 56.0,
+      "duration_beats": 1.95,
+      "midi": 55,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 56.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 56.0,
+      "duration_beats": 1.95,
+      "midi": 62,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 56.0,
+      "duration_beats": 1.95,
+      "midi": 63,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 58.5,
+      "duration_beats": 1.35,
+      "midi": 55,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 58.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 58.5,
+      "duration_beats": 1.35,
+      "midi": 62,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 58.5,
+      "duration_beats": 1.35,
+      "midi": 63,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 56.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-03-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 59.5,
+      "duration_beats": 0.4,
+      "midi": 63,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-03-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 56.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-03-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 57.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-03-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 59.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s04-03-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 60.0,
+      "duration_beats": 2.5,
+      "midi": 34,
+      "velocity": 0.69
+    },
+    {
+      "id": "s04-03-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 63.0,
+      "duration_beats": 0.61,
+      "midi": 46,
+      "velocity": 0.54
+    },
+    {
+      "id": "s04-03-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 60.0,
+      "duration_beats": 1.95,
+      "midi": 53,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 60.0,
+      "duration_beats": 1.95,
+      "midi": 58,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 60.0,
+      "duration_beats": 1.95,
+      "midi": 60,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 60.0,
+      "duration_beats": 1.95,
+      "midi": 62,
+      "velocity": 0.3546992701963429
+    },
+    {
+      "id": "s04-03-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 62.5,
+      "duration_beats": 1.35,
+      "midi": 53,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 62.5,
+      "duration_beats": 1.35,
+      "midi": 58,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 62.5,
+      "duration_beats": 1.35,
+      "midi": 60,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 62.5,
+      "duration_beats": 1.35,
+      "midi": 62,
+      "velocity": 0.30843414799681995
+    },
+    {
+      "id": "s04-03-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 60.75,
+      "duration_beats": 0.62,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s04-03-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 63.5,
+      "duration_beats": 0.4,
+      "midi": 62,
+      "velocity": 0.58
+    },
+    {
+      "id": "s04-03-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 60.0,
+      "duration_beats": 0.23,
+      "midi": 36,
+      "velocity": 0.63
+    },
+    {
+      "id": "s04-03-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 61.5,
+      "duration_beats": 0.18,
+      "midi": 42,
+      "velocity": 0.4
+    },
+    {
+      "id": "s04-03-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 63.0,
+      "duration_beats": 0.29,
+      "midi": 37,
+      "velocity": 0.53
+    },
+    {
+      "id": "s05-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 64.0,
+      "duration_beats": 3.4,
+      "midi": 34,
+      "velocity": 0.51
+    },
+    {
+      "id": "s05-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 64.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 64.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 64.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 64.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 66.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 66.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 66.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 66.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 64.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s05-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 65.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s05-01-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 67.0,
+      "duration_beats": 0.9,
+      "midi": 62,
+      "velocity": 0.5
+    },
+    {
+      "id": "s05-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 68.0,
+      "duration_beats": 3.4,
+      "midi": 45,
+      "velocity": 0.51
+    },
+    {
+      "id": "s05-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 68.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 68.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 68.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 68.0,
+      "duration_beats": 1.8,
+      "midi": 65,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s05-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 70.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 70.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 70.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 70.45,
+      "duration_beats": 1.25,
+      "midi": 65,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s05-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 68.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s05-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 69.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s05-01-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 71.0,
+      "duration_beats": 0.9,
+      "midi": 65,
+      "velocity": 0.5
+    },
+    {
+      "id": "s06-01-note01",
+      "track": "lead",
+      "start_beat": 72.0,
+      "duration_beats": 0.5,
+      "midi": 62,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note02",
+      "track": "lead",
+      "start_beat": 72.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note03",
+      "track": "lead",
+      "start_beat": 73.0,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note04",
+      "track": "lead",
+      "start_beat": 73.5,
+      "duration_beats": 1.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note05",
+      "track": "lead",
+      "start_beat": 74.5,
+      "duration_beats": 1.0,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note06",
+      "track": "lead",
+      "start_beat": 76.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note07",
+      "track": "lead",
+      "start_beat": 76.5,
+      "duration_beats": 0.5,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note08",
+      "track": "lead",
+      "start_beat": 77.0,
+      "duration_beats": 0.5,
+      "midi": 63,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-note09",
+      "track": "lead",
+      "start_beat": 77.5,
+      "duration_beats": 2.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-01"
+    },
+    {
+      "id": "s06-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 72.0,
+      "duration_beats": 3.4,
+      "midi": 43,
+      "velocity": 0.51
+    },
+    {
+      "id": "s06-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 72.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 72.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 72.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 72.0,
+      "duration_beats": 1.8,
+      "midi": 67,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 74.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 74.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 74.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 74.45,
+      "duration_beats": 1.25,
+      "midi": 67,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 72.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s06-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 73.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s06-01-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 75.0,
+      "duration_beats": 0.9,
+      "midi": 67,
+      "velocity": 0.5
+    },
+    {
+      "id": "s06-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 76.0,
+      "duration_beats": 3.4,
+      "midi": 39,
+      "velocity": 0.51
+    },
+    {
+      "id": "s06-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 76.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 76.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 76.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 76.0,
+      "duration_beats": 1.8,
+      "midi": 63,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 78.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 78.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 78.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 78.45,
+      "duration_beats": 1.25,
+      "midi": 63,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 76.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s06-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 77.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s06-01-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 79.0,
+      "duration_beats": 0.9,
+      "midi": 63,
+      "velocity": 0.5
+    },
+    {
+      "id": "s06-02-note01",
+      "track": "lead",
+      "start_beat": 80.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note02",
+      "track": "lead",
+      "start_beat": 80.5,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note03",
+      "track": "lead",
+      "start_beat": 81.0,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note04",
+      "track": "lead",
+      "start_beat": 81.5,
+      "duration_beats": 1.0,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note05",
+      "track": "lead",
+      "start_beat": 82.5,
+      "duration_beats": 0.5,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note06",
+      "track": "lead",
+      "start_beat": 83.0,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note07",
+      "track": "lead",
+      "start_beat": 84.5,
+      "duration_beats": 0.5,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note08",
+      "track": "lead",
+      "start_beat": 85.0,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note09",
+      "track": "lead",
+      "start_beat": 85.5,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-note10",
+      "track": "lead",
+      "start_beat": 86.0,
+      "duration_beats": 2.0,
+      "midi": 65,
+      "velocity": 0.73,
+      "phrase_id": "s06-02"
+    },
+    {
+      "id": "s06-02-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 80.0,
+      "duration_beats": 3.4,
+      "midi": 36,
+      "velocity": 0.51
+    },
+    {
+      "id": "s06-02-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 80.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 80.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 80.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 80.0,
+      "duration_beats": 1.8,
+      "midi": 63,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 82.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 82.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 82.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 82.45,
+      "duration_beats": 1.25,
+      "midi": 63,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 80.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s06-02-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 81.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s06-02-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 83.0,
+      "duration_beats": 0.9,
+      "midi": 63,
+      "velocity": 0.5
+    },
+    {
+      "id": "s06-02-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 84.0,
+      "duration_beats": 3.4,
+      "midi": 41,
+      "velocity": 0.51
+    },
+    {
+      "id": "s06-02-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 84.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 84.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 84.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 84.0,
+      "duration_beats": 1.8,
+      "midi": 63,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s06-02-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 86.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 86.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 86.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 86.45,
+      "duration_beats": 1.25,
+      "midi": 63,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s06-02-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 84.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s06-02-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 85.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s06-02-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 87.0,
+      "duration_beats": 0.9,
+      "midi": 63,
+      "velocity": 0.5
+    },
+    {
+      "id": "s07-01-note01",
+      "track": "lead",
+      "start_beat": 88.0,
+      "duration_beats": 1.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note02",
+      "track": "lead",
+      "start_beat": 89.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note03",
+      "track": "lead",
+      "start_beat": 90.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note04",
+      "track": "lead",
+      "start_beat": 91.0,
+      "duration_beats": 0.5,
+      "midi": 76,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note05",
+      "track": "lead",
+      "start_beat": 91.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note06",
+      "track": "lead",
+      "start_beat": 92.0,
+      "duration_beats": 0.5,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note07",
+      "track": "lead",
+      "start_beat": 92.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-note08",
+      "track": "lead",
+      "start_beat": 93.0,
+      "duration_beats": 2.0,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s07-01"
+    },
+    {
+      "id": "s07-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 88.0,
+      "duration_beats": 2.0,
+      "midi": 34,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-01-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 90.5,
+      "duration_beats": 1.39,
+      "midi": 46,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 88.0,
+      "duration_beats": 2.1,
+      "midi": 53,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 88.0,
+      "duration_beats": 2.1,
+      "midi": 57,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 88.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 88.0,
+      "duration_beats": 2.1,
+      "midi": 62,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 90.5,
+      "duration_beats": 1.42,
+      "midi": 53,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 90.5,
+      "duration_beats": 1.42,
+      "midi": 57,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 90.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 90.5,
+      "duration_beats": 1.42,
+      "midi": 62,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 89.5,
+      "duration_beats": 0.58,
+      "midi": 58,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 91.5,
+      "duration_beats": 0.43,
+      "midi": 62,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-01-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 88.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-01-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 88.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-01-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 89.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-01-0-drums-3-0",
+      "track": "drums",
+      "start_beat": 90.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-01-0-drums-4-0",
+      "track": "drums",
+      "start_beat": 91.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s07-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 92.0,
+      "duration_beats": 2.0,
+      "midi": 39,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-01-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 94.5,
+      "duration_beats": 1.39,
+      "midi": 51,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 92.0,
+      "duration_beats": 2.1,
+      "midi": 55,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 92.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 92.0,
+      "duration_beats": 2.1,
+      "midi": 62,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 92.0,
+      "duration_beats": 2.1,
+      "midi": 63,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 94.5,
+      "duration_beats": 1.42,
+      "midi": 55,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 94.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 94.5,
+      "duration_beats": 1.42,
+      "midi": 62,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 94.5,
+      "duration_beats": 1.42,
+      "midi": 63,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 93.5,
+      "duration_beats": 0.58,
+      "midi": 62,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 95.5,
+      "duration_beats": 0.43,
+      "midi": 63,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-01-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 92.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-01-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 92.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-01-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 93.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-01-4-drums-3-0",
+      "track": "drums",
+      "start_beat": 94.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-01-4-drums-4-0",
+      "track": "drums",
+      "start_beat": 95.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s07-02-note01",
+      "track": "lead",
+      "start_beat": 96.0,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note02",
+      "track": "lead",
+      "start_beat": 96.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note03",
+      "track": "lead",
+      "start_beat": 97.0,
+      "duration_beats": 0.5,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note04",
+      "track": "lead",
+      "start_beat": 97.5,
+      "duration_beats": 1.5,
+      "midi": 79,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note05",
+      "track": "lead",
+      "start_beat": 99.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note06",
+      "track": "lead",
+      "start_beat": 100.5,
+      "duration_beats": 0.5,
+      "midi": 79,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note07",
+      "track": "lead",
+      "start_beat": 101.0,
+      "duration_beats": 0.5,
+      "midi": 76,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note08",
+      "track": "lead",
+      "start_beat": 101.5,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-note09",
+      "track": "lead",
+      "start_beat": 102.0,
+      "duration_beats": 2.0,
+      "midi": 72,
+      "velocity": 0.73,
+      "phrase_id": "s07-02"
+    },
+    {
+      "id": "s07-02-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 96.0,
+      "duration_beats": 2.0,
+      "midi": 43,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-02-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 98.5,
+      "duration_beats": 1.39,
+      "midi": 55,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-02-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 96.0,
+      "duration_beats": 2.1,
+      "midi": 53,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 96.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 96.0,
+      "duration_beats": 2.1,
+      "midi": 62,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 96.0,
+      "duration_beats": 2.1,
+      "midi": 67,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 98.5,
+      "duration_beats": 1.42,
+      "midi": 53,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 98.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 98.5,
+      "duration_beats": 1.42,
+      "midi": 62,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 98.5,
+      "duration_beats": 1.42,
+      "midi": 67,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 97.5,
+      "duration_beats": 0.58,
+      "midi": 62,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-02-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 99.5,
+      "duration_beats": 0.43,
+      "midi": 67,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-02-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 96.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-02-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 96.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-02-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 97.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-02-0-drums-3-0",
+      "track": "drums",
+      "start_beat": 98.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-02-0-drums-4-0",
+      "track": "drums",
+      "start_beat": 99.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s07-02-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 100.0,
+      "duration_beats": 2.0,
+      "midi": 36,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-02-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 102.5,
+      "duration_beats": 1.39,
+      "midi": 48,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-02-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 100.0,
+      "duration_beats": 2.1,
+      "midi": 55,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 100.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 100.0,
+      "duration_beats": 2.1,
+      "midi": 60,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 100.0,
+      "duration_beats": 2.1,
+      "midi": 64,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-02-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 102.5,
+      "duration_beats": 1.42,
+      "midi": 55,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 102.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 102.5,
+      "duration_beats": 1.42,
+      "midi": 60,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 102.5,
+      "duration_beats": 1.42,
+      "midi": 64,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-02-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 101.5,
+      "duration_beats": 0.58,
+      "midi": 60,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-02-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 103.5,
+      "duration_beats": 0.43,
+      "midi": 64,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-02-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 100.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-02-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 100.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-02-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 101.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-02-4-drums-3-0",
+      "track": "drums",
+      "start_beat": 102.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-02-4-drums-4-0",
+      "track": "drums",
+      "start_beat": 103.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s07-03-note01",
+      "track": "lead",
+      "start_beat": 104.0,
+      "duration_beats": 0.5,
+      "midi": 67,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note02",
+      "track": "lead",
+      "start_beat": 104.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note03",
+      "track": "lead",
+      "start_beat": 105.0,
+      "duration_beats": 0.5,
+      "midi": 74,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note04",
+      "track": "lead",
+      "start_beat": 105.5,
+      "duration_beats": 0.5,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note05",
+      "track": "lead",
+      "start_beat": 106.0,
+      "duration_beats": 1.0,
+      "midi": 77,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note06",
+      "track": "lead",
+      "start_beat": 107.0,
+      "duration_beats": 1.0,
+      "midi": 75,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note07",
+      "track": "lead",
+      "start_beat": 108.5,
+      "duration_beats": 0.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note08",
+      "track": "lead",
+      "start_beat": 109.0,
+      "duration_beats": 0.5,
+      "midi": 69,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-note09",
+      "track": "lead",
+      "start_beat": 109.5,
+      "duration_beats": 2.5,
+      "midi": 70,
+      "velocity": 0.73,
+      "phrase_id": "s07-03"
+    },
+    {
+      "id": "s07-03-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 104.0,
+      "duration_beats": 2.0,
+      "midi": 39,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-03-0-bass-1-0",
+      "track": "bass",
+      "start_beat": 106.5,
+      "duration_beats": 1.39,
+      "midi": 51,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-03-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 104.0,
+      "duration_beats": 2.1,
+      "midi": 55,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 104.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 104.0,
+      "duration_beats": 2.1,
+      "midi": 62,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 104.0,
+      "duration_beats": 2.1,
+      "midi": 63,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 106.5,
+      "duration_beats": 1.42,
+      "midi": 55,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 106.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 106.5,
+      "duration_beats": 1.42,
+      "midi": 62,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 106.5,
+      "duration_beats": 1.42,
+      "midi": 63,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 105.5,
+      "duration_beats": 0.58,
+      "midi": 62,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-03-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 107.5,
+      "duration_beats": 0.43,
+      "midi": 63,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-03-0-drums-0-0",
+      "track": "drums",
+      "start_beat": 104.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-03-0-drums-1-0",
+      "track": "drums",
+      "start_beat": 104.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-03-0-drums-2-0",
+      "track": "drums",
+      "start_beat": 105.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-03-0-drums-3-0",
+      "track": "drums",
+      "start_beat": 106.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-03-0-drums-4-0",
+      "track": "drums",
+      "start_beat": 107.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s07-03-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 108.0,
+      "duration_beats": 2.0,
+      "midi": 34,
+      "velocity": 0.87
+    },
+    {
+      "id": "s07-03-4-bass-1-0",
+      "track": "bass",
+      "start_beat": 110.5,
+      "duration_beats": 1.39,
+      "midi": 46,
+      "velocity": 0.73
+    },
+    {
+      "id": "s07-03-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 108.0,
+      "duration_beats": 2.1,
+      "midi": 53,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 108.0,
+      "duration_beats": 2.1,
+      "midi": 58,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 108.0,
+      "duration_beats": 2.1,
+      "midi": 60,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 108.0,
+      "duration_beats": 2.1,
+      "midi": 62,
+      "velocity": 0.4215266689289872
+    },
+    {
+      "id": "s07-03-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 110.5,
+      "duration_beats": 1.42,
+      "midi": 53,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 110.5,
+      "duration_beats": 1.42,
+      "midi": 58,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 110.5,
+      "duration_beats": 1.42,
+      "midi": 60,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 110.5,
+      "duration_beats": 1.42,
+      "midi": 62,
+      "velocity": 0.3804021158627446
+    },
+    {
+      "id": "s07-03-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 109.5,
+      "duration_beats": 0.58,
+      "midi": 60,
+      "velocity": 0.61
+    },
+    {
+      "id": "s07-03-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 111.5,
+      "duration_beats": 0.43,
+      "midi": 62,
+      "velocity": 0.56
+    },
+    {
+      "id": "s07-03-4-drums-0-0",
+      "track": "drums",
+      "start_beat": 108.0,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.8
+    },
+    {
+      "id": "s07-03-4-drums-1-0",
+      "track": "drums",
+      "start_beat": 108.0,
+      "duration_beats": 0.74,
+      "midi": 49,
+      "velocity": 0.57
+    },
+    {
+      "id": "s07-03-4-drums-2-0",
+      "track": "drums",
+      "start_beat": 109.0,
+      "duration_beats": 0.24,
+      "midi": 38,
+      "velocity": 0.65
+    },
+    {
+      "id": "s07-03-4-drums-3-0",
+      "track": "drums",
+      "start_beat": 110.5,
+      "duration_beats": 0.25,
+      "midi": 36,
+      "velocity": 0.76
+    },
+    {
+      "id": "s07-03-4-drums-4-0",
+      "track": "drums",
+      "start_beat": 111.0,
+      "duration_beats": 0.28,
+      "midi": 38,
+      "velocity": 0.71
+    },
+    {
+      "id": "s08-01-0-bass-0-0",
+      "track": "bass",
+      "start_beat": 112.0,
+      "duration_beats": 3.4,
+      "midi": 39,
+      "velocity": 0.51
+    },
+    {
+      "id": "s08-01-0-keys-0-0",
+      "track": "keys",
+      "start_beat": 112.0,
+      "duration_beats": 1.8,
+      "midi": 55,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-0-keys-0-1",
+      "track": "keys",
+      "start_beat": 112.0,
+      "duration_beats": 1.8,
+      "midi": 58,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-0-keys-0-2",
+      "track": "keys",
+      "start_beat": 112.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-0-keys-0-3",
+      "track": "keys",
+      "start_beat": 112.0,
+      "duration_beats": 1.8,
+      "midi": 63,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-0-keys-1-0",
+      "track": "keys",
+      "start_beat": 114.45,
+      "duration_beats": 1.25,
+      "midi": 55,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-0-keys-1-1",
+      "track": "keys",
+      "start_beat": 114.45,
+      "duration_beats": 1.25,
+      "midi": 58,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-0-keys-1-2",
+      "track": "keys",
+      "start_beat": 114.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-0-keys-1-3",
+      "track": "keys",
+      "start_beat": 114.45,
+      "duration_beats": 1.25,
+      "midi": 63,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-0-arp-0-0",
+      "track": "arp",
+      "start_beat": 112.5,
+      "duration_beats": 0.72,
+      "midi": 58,
+      "velocity": 0.52
+    },
+    {
+      "id": "s08-01-0-arp-1-0",
+      "track": "arp",
+      "start_beat": 113.5,
+      "duration_beats": 0.8,
+      "midi": 62,
+      "velocity": 0.55
+    },
+    {
+      "id": "s08-01-0-arp-2-0",
+      "track": "arp",
+      "start_beat": 115.0,
+      "duration_beats": 0.9,
+      "midi": 63,
+      "velocity": 0.5
+    },
+    {
+      "id": "s08-01-4-bass-0-0",
+      "track": "bass",
+      "start_beat": 116.0,
+      "duration_beats": 3.4,
+      "midi": 34,
+      "velocity": 0.51
+    },
+    {
+      "id": "s08-01-4-keys-0-0",
+      "track": "keys",
+      "start_beat": 116.0,
+      "duration_beats": 1.8,
+      "midi": 53,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-4-keys-0-1",
+      "track": "keys",
+      "start_beat": 116.0,
+      "duration_beats": 1.8,
+      "midi": 57,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-4-keys-0-2",
+      "track": "keys",
+      "start_beat": 116.0,
+      "duration_beats": 1.8,
+      "midi": 60,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-4-keys-0-3",
+      "track": "keys",
+      "start_beat": 116.0,
+      "duration_beats": 1.8,
+      "midi": 62,
+      "velocity": 0.26216902579729695
+    },
+    {
+      "id": "s08-01-4-keys-1-0",
+      "track": "keys",
+      "start_beat": 118.45,
+      "duration_beats": 1.25,
+      "midi": 53,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-4-keys-1-1",
+      "track": "keys",
+      "start_beat": 118.45,
+      "duration_beats": 1.25,
+      "midi": 57,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-4-keys-1-2",
+      "track": "keys",
+      "start_beat": 118.45,
+      "duration_beats": 1.25,
+      "midi": 60,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-4-keys-1-3",
+      "track": "keys",
+      "start_beat": 118.45,
+      "duration_beats": 1.25,
+      "midi": 62,
+      "velocity": 0.24674731839745595
+    },
+    {
+      "id": "s08-01-4-arp-0-0",
+      "track": "arp",
+      "start_beat": 116.5,
+      "duration_beats": 0.72,
+      "midi": 57,
+      "velocity": 0.52
+    },
+    {
+      "id": "s08-01-4-arp-1-0",
+      "track": "arp",
+      "start_beat": 117.5,
+      "duration_beats": 0.8,
+      "midi": 60,
+      "velocity": 0.55
+    },
+    {
+      "id": "s08-01-4-arp-2-0",
+      "track": "arp",
+      "start_beat": 119.0,
+      "duration_beats": 0.9,
+      "midi": 62,
+      "velocity": 0.5
+    }
+  ],
+  "lyrics": [
+    {
+      "id": "s02-01-lyric",
+      "phrase_id": "s02-01",
+      "ja": "朝の窓を開ける",
+      "reading": "あさのまどをあける",
+      "ko": "아침 창문을 열어"
+    },
+    {
+      "id": "s02-02-lyric",
+      "phrase_id": "s02-02",
+      "ja": "祖母の茶碗を出す",
+      "reading": "そぼのちゃわんをだす",
+      "ko": "할머니의 밥그릇을 꺼내"
+    },
+    {
+      "id": "s02-03-lyric",
+      "phrase_id": "s02-03",
+      "ja": "ひびの縁をなぞる",
+      "reading": "ひびのふちをなぞる",
+      "ko": "금이 간 가장자리를 더듬어"
+    },
+    {
+      "id": "s03-01-lyric",
+      "phrase_id": "s03-01",
+      "ja": "指に土が残る",
+      "reading": "ゆびにつちがのこる",
+      "ko": "손가락에 흙이 남아"
+    },
+    {
+      "id": "s04-01-lyric",
+      "phrase_id": "s04-01",
+      "ja": "欠けたところから",
+      "reading": "かけたところから",
+      "ko": "이가 빠진 자리에서"
+    },
+    {
+      "id": "s04-02-lyric",
+      "phrase_id": "s04-02",
+      "ja": "おかえりが聞こえた",
+      "reading": "おかえりがきこえた",
+      "ko": "‘왔니’ 하는 소리가 들렸어"
+    },
+    {
+      "id": "s04-03-lyric",
+      "phrase_id": "s04-03",
+      "ja": "二人の朝を継ぐ",
+      "reading": "ふたりのあさをつぐ",
+      "ko": "두 사람의 아침을 이어 붙여"
+    },
+    {
+      "id": "s06-01-lyric",
+      "phrase_id": "s06-01",
+      "ja": "祖母の茶碗を出す",
+      "reading": "そぼのちゃわんをだす",
+      "ko": "할머니의 밥그릇을 꺼내"
+    },
+    {
+      "id": "s06-02-lyric",
+      "phrase_id": "s06-02",
+      "ja": "まだ湯気を覚えてる",
+      "reading": "まだゆげをおぼえてる",
+      "ko": "아직도 그 김을 기억해"
+    },
+    {
+      "id": "s07-01-lyric",
+      "phrase_id": "s07-01",
+      "ja": "欠けたところから",
+      "reading": "かけたところから",
+      "ko": "이가 빠진 자리에서"
+    },
+    {
+      "id": "s07-02-lyric",
+      "phrase_id": "s07-02",
+      "ja": "おかえりが聞こえた",
+      "reading": "おかえりがきこえた",
+      "ko": "‘왔니’ 하는 소리가 들렸어"
+    },
+    {
+      "id": "s07-03-lyric",
+      "phrase_id": "s07-03",
+      "ja": "二人の朝を継ぐ",
+      "reading": "ふたりのあさをつぐ",
+      "ko": "두 사람의 아침을 이어 붙여"
+    }
+  ],
+  "alignments": [
+    {
+      "id": "s02-01-note01-text",
+      "note_ids": [
+        "s02-01-note01"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note02-text",
+      "note_ids": [
+        "s02-01-note02"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note03-text",
+      "note_ids": [
+        "s02-01-note03"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note04-text",
+      "note_ids": [
+        "s02-01-note04"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note05-text",
+      "note_ids": [
+        "s02-01-note05"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note06-text",
+      "note_ids": [
+        "s02-01-note06"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note07-text",
+      "note_ids": [
+        "s02-01-note07"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note08-text",
+      "note_ids": [
+        "s02-01-note08"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-01-note09-text",
+      "note_ids": [
+        "s02-01-note09"
+      ],
+      "lyric_id": "s02-01-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note01-text",
+      "note_ids": [
+        "s02-02-note01"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note02-text",
+      "note_ids": [
+        "s02-02-note02"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note03-text",
+      "note_ids": [
+        "s02-02-note03"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note04-text",
+      "note_ids": [
+        "s02-02-note04"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note05-text",
+      "note_ids": [
+        "s02-02-note05"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note06-text",
+      "note_ids": [
+        "s02-02-note06"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note07-text",
+      "note_ids": [
+        "s02-02-note07"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note08-text",
+      "note_ids": [
+        "s02-02-note08"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-02-note09-text",
+      "note_ids": [
+        "s02-02-note09"
+      ],
+      "lyric_id": "s02-02-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note01-text",
+      "note_ids": [
+        "s02-03-note01"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note02-text",
+      "note_ids": [
+        "s02-03-note02"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note03-text",
+      "note_ids": [
+        "s02-03-note03"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note04-text",
+      "note_ids": [
+        "s02-03-note04"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note05-text",
+      "note_ids": [
+        "s02-03-note05"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note06-text",
+      "note_ids": [
+        "s02-03-note06"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note07-text",
+      "note_ids": [
+        "s02-03-note07"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note08-text",
+      "note_ids": [
+        "s02-03-note08"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s02-03-note09-text",
+      "note_ids": [
+        "s02-03-note09"
+      ],
+      "lyric_id": "s02-03-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note01-text",
+      "note_ids": [
+        "s03-01-note01"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note02-text",
+      "note_ids": [
+        "s03-01-note02"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note03-text",
+      "note_ids": [
+        "s03-01-note03"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note04-text",
+      "note_ids": [
+        "s03-01-note04"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note05-text",
+      "note_ids": [
+        "s03-01-note05"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note06-text",
+      "note_ids": [
+        "s03-01-note06"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note07-text",
+      "note_ids": [
+        "s03-01-note07"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note08-text",
+      "note_ids": [
+        "s03-01-note08"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s03-01-note09-text",
+      "note_ids": [
+        "s03-01-note09"
+      ],
+      "lyric_id": "s03-01-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note01-text",
+      "note_ids": [
+        "s04-01-note01"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note02-text",
+      "note_ids": [
+        "s04-01-note02"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note03-text",
+      "note_ids": [
+        "s04-01-note03"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note04-text",
+      "note_ids": [
+        "s04-01-note04"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note05-text",
+      "note_ids": [
+        "s04-01-note05"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note06-text",
+      "note_ids": [
+        "s04-01-note06"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note07-text",
+      "note_ids": [
+        "s04-01-note07"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-01-note08-text",
+      "note_ids": [
+        "s04-01-note08"
+      ],
+      "lyric_id": "s04-01-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note01-text",
+      "note_ids": [
+        "s04-02-note01"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note02-text",
+      "note_ids": [
+        "s04-02-note02"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note03-text",
+      "note_ids": [
+        "s04-02-note03"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note04-text",
+      "note_ids": [
+        "s04-02-note04"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note05-text",
+      "note_ids": [
+        "s04-02-note05"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note06-text",
+      "note_ids": [
+        "s04-02-note06"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note07-text",
+      "note_ids": [
+        "s04-02-note07"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note08-text",
+      "note_ids": [
+        "s04-02-note08"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-02-note09-text",
+      "note_ids": [
+        "s04-02-note09"
+      ],
+      "lyric_id": "s04-02-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note01-text",
+      "note_ids": [
+        "s04-03-note01"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note02-text",
+      "note_ids": [
+        "s04-03-note02"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note03-text",
+      "note_ids": [
+        "s04-03-note03"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note04-text",
+      "note_ids": [
+        "s04-03-note04"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note05-text",
+      "note_ids": [
+        "s04-03-note05"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note06-text",
+      "note_ids": [
+        "s04-03-note06"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note07-text",
+      "note_ids": [
+        "s04-03-note07"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note08-text",
+      "note_ids": [
+        "s04-03-note08"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s04-03-note09-text",
+      "note_ids": [
+        "s04-03-note09"
+      ],
+      "lyric_id": "s04-03-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note01-text",
+      "note_ids": [
+        "s06-01-note01"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note02-text",
+      "note_ids": [
+        "s06-01-note02"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note03-text",
+      "note_ids": [
+        "s06-01-note03"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note04-text",
+      "note_ids": [
+        "s06-01-note04"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note05-text",
+      "note_ids": [
+        "s06-01-note05"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note06-text",
+      "note_ids": [
+        "s06-01-note06"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note07-text",
+      "note_ids": [
+        "s06-01-note07"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note08-text",
+      "note_ids": [
+        "s06-01-note08"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-01-note09-text",
+      "note_ids": [
+        "s06-01-note09"
+      ],
+      "lyric_id": "s06-01-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note01-text",
+      "note_ids": [
+        "s06-02-note01"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note02-text",
+      "note_ids": [
+        "s06-02-note02"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note03-text",
+      "note_ids": [
+        "s06-02-note03"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note04-text",
+      "note_ids": [
+        "s06-02-note04"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note05-text",
+      "note_ids": [
+        "s06-02-note05"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note06-text",
+      "note_ids": [
+        "s06-02-note06"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note07-text",
+      "note_ids": [
+        "s06-02-note07"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note08-text",
+      "note_ids": [
+        "s06-02-note08"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note09-text",
+      "note_ids": [
+        "s06-02-note09"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s06-02-note10-text",
+      "note_ids": [
+        "s06-02-note10"
+      ],
+      "lyric_id": "s06-02-lyric",
+      "mora_indices": [
+        9
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note01-text",
+      "note_ids": [
+        "s07-01-note01"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note02-text",
+      "note_ids": [
+        "s07-01-note02"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note03-text",
+      "note_ids": [
+        "s07-01-note03"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note04-text",
+      "note_ids": [
+        "s07-01-note04"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note05-text",
+      "note_ids": [
+        "s07-01-note05"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note06-text",
+      "note_ids": [
+        "s07-01-note06"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note07-text",
+      "note_ids": [
+        "s07-01-note07"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-01-note08-text",
+      "note_ids": [
+        "s07-01-note08"
+      ],
+      "lyric_id": "s07-01-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note01-text",
+      "note_ids": [
+        "s07-02-note01"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note02-text",
+      "note_ids": [
+        "s07-02-note02"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note03-text",
+      "note_ids": [
+        "s07-02-note03"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note04-text",
+      "note_ids": [
+        "s07-02-note04"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note05-text",
+      "note_ids": [
+        "s07-02-note05"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note06-text",
+      "note_ids": [
+        "s07-02-note06"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note07-text",
+      "note_ids": [
+        "s07-02-note07"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note08-text",
+      "note_ids": [
+        "s07-02-note08"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-02-note09-text",
+      "note_ids": [
+        "s07-02-note09"
+      ],
+      "lyric_id": "s07-02-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note01-text",
+      "note_ids": [
+        "s07-03-note01"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        0
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note02-text",
+      "note_ids": [
+        "s07-03-note02"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        1
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note03-text",
+      "note_ids": [
+        "s07-03-note03"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        2
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note04-text",
+      "note_ids": [
+        "s07-03-note04"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        3
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note05-text",
+      "note_ids": [
+        "s07-03-note05"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        4
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note06-text",
+      "note_ids": [
+        "s07-03-note06"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        5
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note07-text",
+      "note_ids": [
+        "s07-03-note07"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        6
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note08-text",
+      "note_ids": [
+        "s07-03-note08"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        7
+      ],
+      "mode": "single"
+    },
+    {
+      "id": "s07-03-note09-text",
+      "note_ids": [
+        "s07-03-note09"
+      ],
+      "lyric_id": "s07-03-lyric",
+      "mora_indices": [
+        8
+      ],
+      "mode": "single"
+    }
+  ]
+}

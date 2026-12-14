@@ -1,0 +1,649 @@
+{
+  "context": {
+    "source": "score",
+    "bpm": 144.0,
+    "median_pitch_hz": 587.3295358348151,
+    "median_note_seconds": 0.20833333333333334,
+    "notes_or_onsets_per_second": 3.163636363636364,
+    "phrase_count": 9,
+    "score_rest_splits": 2,
+    "phrases": [
+      {
+        "start_seconds": 0.19,
+        "end_seconds": 1.06
+      },
+      {
+        "start_seconds": 1.26,
+        "end_seconds": 2.36
+      },
+      {
+        "start_seconds": 2.97,
+        "end_seconds": 3.06
+      },
+      {
+        "start_seconds": 3.69,
+        "end_seconds": 4.41
+      },
+      {
+        "start_seconds": 4.58,
+        "end_seconds": 5.74
+      },
+      {
+        "start_seconds": 6.87,
+        "end_seconds": 7.6358
+      },
+      {
+        "start_seconds": 7.74,
+        "end_seconds": 9.16
+      },
+      {
+        "start_seconds": 10.38,
+        "end_seconds": 11.2817
+      },
+      {
+        "start_seconds": 11.49,
+        "end_seconds": 13.61
+      }
+    ],
+    "median_internal_gap_seconds": 0.4091666666666667,
+    "voiced_occupancy": 0.5771725032425421
+  },
+  "legacy": {
+    "profile": "tight",
+    "backing_fader_db": -4.3,
+    "masking": [
+      {
+        "hz": [
+          200,
+          550
+        ],
+        "lead_dbfs": -41.43,
+        "backing_dbfs": -36.05,
+        "lead_minus_backing_db": -6.26,
+        "backing_louder_percent": 63.3
+      },
+      {
+        "hz": [
+          550,
+          1400
+        ],
+        "lead_dbfs": -29.12,
+        "backing_dbfs": -49.85,
+        "lead_minus_backing_db": 19.77,
+        "backing_louder_percent": 3.7
+      },
+      {
+        "hz": [
+          1400,
+          3000
+        ],
+        "lead_dbfs": -29.87,
+        "backing_dbfs": -64.22,
+        "lead_minus_backing_db": 30.55,
+        "backing_louder_percent": 1.6
+      },
+      {
+        "hz": [
+          3000,
+          5000
+        ],
+        "lead_dbfs": -43.11,
+        "backing_dbfs": -83.1,
+        "lead_minus_backing_db": 41.49,
+        "backing_louder_percent": 3.3
+      },
+      {
+        "hz": [
+          5000,
+          9500
+        ],
+        "lead_dbfs": -42.34,
+        "backing_dbfs": -78.98,
+        "lead_minus_backing_db": 33.74,
+        "backing_louder_percent": 3.0
+      }
+    ],
+    "lead": {
+      "high_pass_hz": 105.0,
+      "gain_ride_peak_db": 2.9,
+      "dynamic_body_cut_peak_db": 1.78,
+      "dynamic_presence_cut_peak_db": 0.97,
+      "compression_ratio": 2.8,
+      "compressor_threshold_dbfs": -22.33,
+      "compression_peak_db": 4.16,
+      "compressor_release_ms": 83.3,
+      "de_ess_hz": [
+        5100,
+        10000
+      ],
+      "de_ess_peak_db": 4.5,
+      "de_ess_frames_above_0_6_db": 100,
+      "backing_mid_band_overlap_db": -23.49,
+      "backing_adaptive_presence_db": 0.0
+    },
+    "ambience": {
+      "reverb_pre_delay_ms": 16.12,
+      "reverb_design_rt60_seconds": 0.571,
+      "reverb_send_db": -24.21,
+      "reverb_damping_filter_hz": 6200,
+      "ducking_peak_db": 8.0,
+      "phrase_end_delay_sends": 8,
+      "delay_first_repeat_ms": 208.33,
+      "delay_used_bpm": 144.0,
+      "delay_bpm_assumed": false,
+      "space_scale": 1.0
+    }
+  },
+  "input_masking": [
+    {
+      "hz": [
+        200,
+        550
+      ],
+      "lead_dbfs": -39.96,
+      "backing_dbfs": -36.05,
+      "lead_minus_backing_db": -4.76,
+      "backing_louder_percent": 62.0
+    },
+    {
+      "hz": [
+        550,
+        1400
+      ],
+      "lead_dbfs": -28.19,
+      "backing_dbfs": -49.85,
+      "lead_minus_backing_db": 20.82,
+      "backing_louder_percent": 3.8
+    },
+    {
+      "hz": [
+        1400,
+        3000
+      ],
+      "lead_dbfs": -28.26,
+      "backing_dbfs": -64.22,
+      "lead_minus_backing_db": 32.04,
+      "backing_louder_percent": 1.7
+    },
+    {
+      "hz": [
+        3000,
+        5000
+      ],
+      "lead_dbfs": -41.56,
+      "backing_dbfs": -83.1,
+      "lead_minus_backing_db": 43.2,
+      "backing_louder_percent": 3.0
+    },
+    {
+      "hz": [
+        5000,
+        9500
+      ],
+      "lead_dbfs": -40.92,
+      "backing_dbfs": -78.98,
+      "lead_minus_backing_db": 35.63,
+      "backing_louder_percent": 2.6
+    }
+  ],
+  "input_tone": [
+    {
+      "hz": [
+        200,
+        550
+      ],
+      "median_dbfs": -39.96
+    },
+    {
+      "hz": [
+        550,
+        1400
+      ],
+      "median_dbfs": -28.19
+    },
+    {
+      "hz": [
+        1400,
+        3000
+      ],
+      "median_dbfs": -28.26
+    },
+    {
+      "hz": [
+        3000,
+        5000
+      ],
+      "median_dbfs": -41.56
+    },
+    {
+      "hz": [
+        5000,
+        9500
+      ],
+      "median_dbfs": -40.92
+    },
+    {
+      "hz": [
+        9500,
+        16000
+      ],
+      "median_dbfs": -58.44
+    }
+  ],
+  "input_level_dbfs": {
+    "lead": -23.55,
+    "backing": -24.95
+  },
+  "plan": {
+    "version": 1,
+    "description": "Short, high-register morae. Keep the space short and use breaks for the stereo slap.",
+    "operations": [
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "highpass",
+          "hz": 93
+        },
+        "reason": "Clear sub-bass and low rumble before compression."
+      },
+      {
+        "type": "compress",
+        "target": "lead",
+        "params": {
+          "threshold_dbfs": -28.5,
+          "ratio": 2.7,
+          "attack_ms": 21,
+          "release_ms": 73,
+          "makeup_db": 2,
+          "mix": 0.76
+        },
+        "reason": "Make short notes consistent without rounding the fast consonant attacks."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "bell",
+          "hz": 2370,
+          "db": 1.7,
+          "q": 0.95
+        },
+        "reason": "Give the bright melody some definition without a permanent treble lift."
+      },
+      {
+        "type": "dynamic_eq",
+        "target": "lead",
+        "params": {
+          "low_hz": 5300,
+          "high_hz": 10300,
+          "threshold_dbfs": -44,
+          "max_cut_db": 4.8,
+          "attack_ms": 3,
+          "release_ms": 48
+        },
+        "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+      },
+      {
+        "type": "saturate",
+        "target": "lead",
+        "params": {
+          "drive_db": 17,
+          "low_hz": 450,
+          "high_hz": 4600,
+          "mix": 0.28
+        },
+        "reason": "Add some density below the sharp sibilant band."
+      },
+      {
+        "type": "reverb",
+        "target": "lead",
+        "params": {
+          "color": "room",
+          "decay_s": 0.46,
+          "predelay_ms": 16,
+          "early": 0.6,
+          "damping_hz": 5500,
+          "send": 0.12,
+          "duck_db": 5.6
+        },
+        "reason": "Use quick reflections under very short morae.",
+        "automation": {
+          "send": [
+            {
+              "time_s": 0,
+              "value": 0.07
+            },
+            {
+              "time_s": 9.9,
+              "value": 0.07
+            },
+            {
+              "time_s": 10.4,
+              "value": 0.17
+            }
+          ]
+        }
+      },
+      {
+        "type": "delay",
+        "target": "lead",
+        "params": {
+          "ms": 92,
+          "style": "stereo",
+          "send": 0.12,
+          "feedback": 0.21,
+          "taps": 2,
+          "duck_db": 4.7
+        },
+        "reason": "Use a stereo slap in the actual breaks, away from the rapid words.",
+        "automation": {
+          "send": [
+            {
+              "time_s": 0,
+              "value": 0
+            },
+            {
+              "time_s": 2.05,
+              "value": 0
+            },
+            {
+              "time_s": 2.27,
+              "value": 0.29
+            },
+            {
+              "time_s": 2.46,
+              "value": 0
+            },
+            {
+              "time_s": 5.43,
+              "value": 0
+            },
+            {
+              "time_s": 5.64,
+              "value": 0.34
+            },
+            {
+              "time_s": 5.85,
+              "value": 0
+            },
+            {
+              "time_s": 8.95,
+              "value": 0
+            },
+            {
+              "time_s": 9.12,
+              "value": 0.3
+            },
+            {
+              "time_s": 9.29,
+              "value": 0
+            },
+            {
+              "time_s": 13.34,
+              "value": 0
+            },
+            {
+              "time_s": 13.56,
+              "value": 0.33
+            },
+            {
+              "time_s": 13.79,
+              "value": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "highpass",
+        "hz": 93,
+        "q": 0.85,
+        "db": 0,
+        "mix": 1
+      }
+    },
+    {
+      "type": "compress",
+      "target": "lead",
+      "settings": {
+        "threshold_dbfs": -28.5,
+        "ratio": 2.7,
+        "attack_ms": 21,
+        "release_ms": 73,
+        "knee_db": 6,
+        "max_gr_db": 8,
+        "makeup_db": 2,
+        "mix": 0.76
+      },
+      "max_detector_reduction_db": 7.99
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "settings": {
+        "shape": "bell",
+        "hz": 2370,
+        "q": 0.95,
+        "db": 1.7,
+        "mix": 1
+      }
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "settings": {
+        "source": "self",
+        "low_hz": 5300,
+        "high_hz": 10300,
+        "threshold_dbfs": -44,
+        "max_cut_db": 4.8,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "max_band_cut_control_db": 4.8
+    },
+    {
+      "type": "saturate",
+      "target": "lead",
+      "settings": {
+        "drive_db": 17,
+        "low_hz": 450,
+        "high_hz": 4600,
+        "mix": 0.28,
+        "trim_db": 0
+      }
+    },
+    {
+      "type": "reverb",
+      "target": "lead",
+      "settings": {
+        "color": "room",
+        "decay_s": 0.46,
+        "predelay_ms": 16,
+        "damping_hz": 5500,
+        "early": 0.6,
+        "send": 0.12,
+        "low_hz": 200,
+        "high_hz": 6900,
+        "duck_db": 5.6
+      },
+      "return_rms_dbfs": -47.2
+    },
+    {
+      "type": "delay",
+      "target": "lead",
+      "settings": {
+        "ms": 92,
+        "feedback": 0.21,
+        "taps": 2,
+        "send": 0.12,
+        "style": "stereo",
+        "low_hz": 240,
+        "high_hz": 4700,
+        "duck_db": 4.7,
+        "resolved_delay_ms": 92
+      },
+      "return_rms_dbfs": -52.9
+    }
+  ],
+  "processed_masking": [
+    {
+      "hz": [
+        200,
+        550
+      ],
+      "lead_dbfs": -41.97,
+      "backing_dbfs": -36.05,
+      "lead_minus_backing_db": -6.86,
+      "backing_louder_percent": 65.6
+    },
+    {
+      "hz": [
+        550,
+        1400
+      ],
+      "lead_dbfs": -29.77,
+      "backing_dbfs": -49.85,
+      "lead_minus_backing_db": 19.41,
+      "backing_louder_percent": 3.9
+    },
+    {
+      "hz": [
+        1400,
+        3000
+      ],
+      "lead_dbfs": -29.38,
+      "backing_dbfs": -64.22,
+      "lead_minus_backing_db": 31.27,
+      "backing_louder_percent": 1.5
+    },
+    {
+      "hz": [
+        3000,
+        5000
+      ],
+      "lead_dbfs": -43.25,
+      "backing_dbfs": -83.1,
+      "lead_minus_backing_db": 41.41,
+      "backing_louder_percent": 3.9
+    },
+    {
+      "hz": [
+        5000,
+        9500
+      ],
+      "lead_dbfs": -43.15,
+      "backing_dbfs": -78.98,
+      "lead_minus_backing_db": 32.57,
+      "backing_louder_percent": 2.9
+    }
+  ],
+  "phrase_contrast": [
+    {
+      "start_seconds": 0.19,
+      "end_seconds": 1.06,
+      "dry_bus_rms_dbfs": -23.03,
+      "return_to_bus_rms_db": -25.19,
+      "return_side_to_mid_db": 0.31
+    },
+    {
+      "start_seconds": 1.26,
+      "end_seconds": 2.36,
+      "dry_bus_rms_dbfs": -23.15,
+      "return_to_bus_rms_db": -23.7,
+      "return_side_to_mid_db": -0.26
+    },
+    {
+      "start_seconds": 2.97,
+      "end_seconds": 3.06,
+      "dry_bus_rms_dbfs": -72.41,
+      "return_to_bus_rms_db": -27.52,
+      "return_side_to_mid_db": -0.04
+    },
+    {
+      "start_seconds": 3.69,
+      "end_seconds": 4.41,
+      "dry_bus_rms_dbfs": -24.84,
+      "return_to_bus_rms_db": -25.11,
+      "return_side_to_mid_db": 0.57
+    },
+    {
+      "start_seconds": 4.58,
+      "end_seconds": 5.74,
+      "dry_bus_rms_dbfs": -22.76,
+      "return_to_bus_rms_db": -22.15,
+      "return_side_to_mid_db": -5.33
+    },
+    {
+      "start_seconds": 6.87,
+      "end_seconds": 7.6358,
+      "dry_bus_rms_dbfs": -22.53,
+      "return_to_bus_rms_db": -25.06,
+      "return_side_to_mid_db": 2.02
+    },
+    {
+      "start_seconds": 7.74,
+      "end_seconds": 9.16,
+      "dry_bus_rms_dbfs": -24.63,
+      "return_to_bus_rms_db": -24.99,
+      "return_side_to_mid_db": -0.9
+    },
+    {
+      "start_seconds": 10.38,
+      "end_seconds": 11.2817,
+      "dry_bus_rms_dbfs": -23.76,
+      "return_to_bus_rms_db": -18.09,
+      "return_side_to_mid_db": -0.97
+    },
+    {
+      "start_seconds": 11.49,
+      "end_seconds": 13.61,
+      "dry_bus_rms_dbfs": -22.98,
+      "return_to_bus_rms_db": -18.19,
+      "return_side_to_mid_db": -1.75
+    }
+  ],
+  "ab": {
+    "matched_lufs": -18,
+    "comparison_order": [
+      "a-legacy",
+      "b-planned"
+    ],
+    "take_seconds": 16.1583,
+    "gap_seconds": 0.45,
+    "metrics": {
+      "a-legacy": {
+        "master_trim_db": 1.45,
+        "integrated_lufs": -18.01,
+        "true_peak_dbtp": -4.62,
+        "crest_db": 16.42,
+        "active_100ms_rms_p90_minus_p10_db": 7.4,
+        "stereo_correlation": 0.997,
+        "side_to_mid_rms_db": -28.26,
+        "mono_fold_vs_stereo_rms_db": -0.01,
+        "clipped_samples": 0,
+        "seconds": 16.1583,
+        "combined_mp3_lufs": -18.01
+      },
+      "b-planned": {
+        "master_trim_db": 1.31,
+        "integrated_lufs": -18.0,
+        "true_peak_dbtp": -5.01,
+        "crest_db": 16.08,
+        "active_100ms_rms_p90_minus_p10_db": 7.61,
+        "stereo_correlation": 0.9951,
+        "side_to_mid_rms_db": -26.06,
+        "mono_fold_vs_stereo_rms_db": -0.01,
+        "clipped_samples": 0,
+        "seconds": 16.1583,
+        "combined_mp3_lufs": -18.0
+      }
+    }
+  }
+}

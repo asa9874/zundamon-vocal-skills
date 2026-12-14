@@ -1,0 +1,7 @@
+{
+  "backend": "webgl",
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "physics": true
+}

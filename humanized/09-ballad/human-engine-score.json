@@ -1,0 +1,100 @@
+{
+  "notes": [
+    {
+      "id": "lead",
+      "key": null,
+      "frame_length": 22,
+      "lyric": ""
+    },
+    {
+      "id": "0",
+      "key": 62,
+      "frame_length": 39,
+      "lyric": "つ"
+    },
+    {
+      "id": "1",
+      "key": 65,
+      "frame_length": 41,
+      "lyric": "き"
+    },
+    {
+      "id": "2",
+      "key": 67,
+      "frame_length": 28,
+      "lyric": "の"
+    },
+    {
+      "id": "3",
+      "key": 69,
+      "frame_length": 55,
+      "lyric": "ふ"
+    },
+    {
+      "id": "4",
+      "key": 70,
+      "frame_length": 39,
+      "lyric": "ね"
+    },
+    {
+      "id": "5",
+      "key": 69,
+      "frame_length": 58,
+      "lyric": "が"
+    },
+    {
+      "id": "6",
+      "key": null,
+      "frame_length": 14,
+      "lyric": ""
+    },
+    {
+      "id": "7",
+      "key": 67,
+      "frame_length": 29,
+      "lyric": "き"
+    },
+    {
+      "id": "8",
+      "key": 65,
+      "frame_length": 24,
+      "lyric": "し"
+    },
+    {
+      "id": "9",
+      "key": 67,
+      "frame_length": 27,
+      "lyric": "を"
+    },
+    {
+      "id": "10",
+      "key": 69,
+      "frame_length": 46,
+      "lyric": "は"
+    },
+    {
+      "id": "11",
+      "key": 72,
+      "frame_length": 43,
+      "lyric": "な"
+    },
+    {
+      "id": "12",
+      "key": 70,
+      "frame_length": 33,
+      "lyric": "れ"
+    },
+    {
+      "id": "13",
+      "key": 69,
+      "frame_length": 141,
+      "lyric": "る"
+    },
+    {
+      "id": "tail",
+      "key": null,
+      "frame_length": 17,
+      "lyric": ""
+    }
+  ]
+}

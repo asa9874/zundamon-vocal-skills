@@ -1,0 +1,273 @@
+{
+  "title": "ぴかっと豆信号",
+  "genre": "Denpa Song",
+  "tempo": 144,
+  "meter": [
+    4,
+    4
+  ],
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 72,
+      "kana": "ぴ",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "か",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "っ",
+      "beats": 0.25
+    },
+    {
+      "midi": 76,
+      "kana": "と",
+      "beats": 0.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 79,
+      "kana": "ひ",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "か",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "れ",
+      "beats": 1.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 2.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "ま",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "め",
+      "beats": 0.5
+    },
+    {
+      "midi": 69,
+      "kana": "が",
+      "beats": 0.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "は",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "ね",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "る",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "よ",
+      "beats": 1.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 2.25
+    },
+    {
+      "midi": 74,
+      "kana": "き",
+      "beats": 0.75
+    },
+    {
+      "midi": 74,
+      "kana": "っ",
+      "beats": 0.25
+    },
+    {
+      "midi": 77,
+      "kana": "と",
+      "beats": 0.75
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.25
+    },
+    {
+      "midi": 77,
+      "kana": "み",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "つ",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "け",
+      "beats": 0.5
+    },
+    {
+      "midi": 71,
+      "kana": "る",
+      "beats": 2
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 2.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 72,
+      "kana": "み",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "ど",
+      "beats": 0.5
+    },
+    {
+      "midi": 79,
+      "kana": "り",
+      "beats": 0.5
+    },
+    {
+      "midi": 76,
+      "kana": "の",
+      "beats": 0.5
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "し",
+      "beats": 0.5
+    },
+    {
+      "midi": 74,
+      "kana": "ん",
+      "beats": 0.5
+    },
+    {
+      "midi": 71,
+      "kana": "ご",
+      "beats": 1
+    },
+    {
+      "midi": 72,
+      "kana": "う",
+      "beats": 3.25
+    },
+    {
+      "midi": null,
+      "kana": "",
+      "beats": 3.75
+    }
+  ],
+  "lyrics": [
+    "ぴかっと光れ",
+    "豆がはねるよ",
+    "きっと見つける",
+    "緑の信号"
+  ],
+  "phrases": [
+    {
+      "text": "ぴかっと光れ",
+      "first": "0",
+      "last": "7",
+      "notes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "text": "豆がはねるよ",
+      "first": "10",
+      "last": "17",
+      "notes": [
+        "10",
+        "11",
+        "12",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    {
+      "text": "きっと見つける",
+      "first": "19",
+      "last": "26",
+      "notes": [
+        "19",
+        "20",
+        "21",
+        "23",
+        "24",
+        "25",
+        "26"
+      ]
+    },
+    {
+      "text": "緑の信号",
+      "first": "29",
+      "last": "37",
+      "notes": [
+        "29",
+        "30",
+        "31",
+        "32",
+        "34",
+        "35",
+        "36",
+        "37"
+      ]
+    }
+  ]
+}

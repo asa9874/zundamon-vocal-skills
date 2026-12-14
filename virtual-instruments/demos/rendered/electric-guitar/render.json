@@ -1,0 +1,46 @@
+{
+  "title": "Electric Guitar",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -22.52,
+    "true_peak_dbtp": -7.16
+  },
+  "stems": {
+    "electric-guitar": {
+      "instrument": "electric-guitar",
+      "backend": "sfz",
+      "name": "FSBS Clean Bridge Electric Guitar",
+      "asset": ".assets/electric-guitar/EGuitarFSBS-clean SFZ+FLAC-20260807/EGuitarFSBS-clean bridge 20260807.sfz",
+      "source": "FreePats FSBS Electric Guitar Clean",
+      "notes": 60,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 4,
+      "same_pitch_overlaps_resolved": 1,
+      "compensated_latency_samples": 0,
+      "raw_peak_dbfs": -7.187,
+      "raw_rms_dbfs": -25.868,
+      "unique_scheduled_onsets": 60,
+      "first_expected_sample": 14187,
+      "first_active_sample": 14511,
+      "first_onset_delta_ms": 6.75,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

@@ -7,9 +7,12 @@ node_modules/
 .env
 .env.*
 engine.log
+engine-probe*
+*.tmp
+*.tmp.mp3
 /.v1-local/
 
-# Local assets retained from V1
+# Local assets and generated outputs
 /virtual-instruments/.assets/
 /mmd-lab/dist/
 /mmd-lab/out/

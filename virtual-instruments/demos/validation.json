@@ -1,0 +1,671 @@
+{
+  "python_version": "3.13.6",
+  "packages": {
+    "dawdreamer": "0.9.0",
+    "mido": "1.3.3",
+    "soundfile": "0.14.0",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3"
+  },
+  "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "note_probes": {
+    "grand-piano": {
+      "backend": "sfz",
+      "first_delta_ms": 1.771,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          43,
+          45,
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64,
+          67,
+          69,
+          71
+        ]
+      }
+    },
+    "electric-piano": {
+      "backend": "sf2",
+      "first_delta_ms": 0.5,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64,
+          67,
+          69,
+          71
+        ]
+      }
+    },
+    "acoustic-guitar": {
+      "backend": "sfz",
+      "first_delta_ms": 0.021,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          41,
+          43,
+          45,
+          48,
+          50,
+          52,
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64
+        ]
+      }
+    },
+    "electric-guitar": {
+      "backend": "sfz",
+      "first_delta_ms": 1.521,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          41,
+          43,
+          45,
+          48,
+          50,
+          52,
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64
+        ]
+      }
+    },
+    "electric-bass": {
+      "backend": "sfz",
+      "first_delta_ms": 0.0,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          31,
+          33,
+          35,
+          36,
+          38,
+          40,
+          41,
+          43,
+          45
+        ]
+      }
+    },
+    "acoustic-drums": {
+      "backend": "sf2",
+      "first_delta_ms": 0.688,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          36,
+          38,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    "electronic-drums": {
+      "backend": "sf2",
+      "first_delta_ms": 0.104,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          36,
+          38,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    "violin": {
+      "backend": "sfz",
+      "first_delta_ms": 7.625,
+      "isolated_pitches_and_articulations": {
+        "sustain": [
+          67,
+          69,
+          71,
+          73
+        ],
+        "tremolo": [
+          74
+        ],
+        "staccato": [
+          71,
+          73,
+          74,
+          76
+        ],
+        "pizzicato": [
+          71,
+          74
+        ]
+      }
+    },
+    "cello": {
+      "backend": "sfz",
+      "first_delta_ms": 16.75,
+      "isolated_pitches_and_articulations": {
+        "sustain": [
+          45,
+          47,
+          49,
+          51,
+          52
+        ],
+        "staccato": [
+          49,
+          51,
+          52,
+          54
+        ],
+        "pizzicato": [
+          49,
+          52
+        ]
+      }
+    },
+    "strings": {
+      "backend": "sfz",
+      "first_delta_ms": 6.562,
+      "isolated_pitches_and_articulations": {
+        "sustain": [
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64,
+          67,
+          69,
+          71
+        ]
+      }
+    },
+    "flute": {
+      "backend": "sfz",
+      "first_delta_ms": 11.125,
+      "isolated_pitches_and_articulations": {
+        "sustain": [
+          67,
+          69,
+          71,
+          73,
+          74
+        ],
+        "staccato": [
+          71,
+          73,
+          74,
+          76
+        ]
+      }
+    },
+    "trumpet": {
+      "backend": "sfz",
+      "first_delta_ms": 3.0,
+      "isolated_pitches_and_articulations": {
+        "sustain": [
+          60,
+          62,
+          64,
+          66,
+          67
+        ],
+        "staccato": [
+          64,
+          66,
+          67,
+          69
+        ]
+      }
+    },
+    "synth-lead": {
+      "backend": "vst",
+      "first_delta_ms": 1.062,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          69,
+          71,
+          72,
+          74,
+          76,
+          77,
+          79,
+          81
+        ]
+      }
+    },
+    "synth-pad": {
+      "backend": "vst",
+      "first_delta_ms": 1.542,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          41,
+          43,
+          45,
+          59,
+          60,
+          62,
+          64,
+          67,
+          69,
+          71
+        ]
+      }
+    },
+    "synth-pluck": {
+      "backend": "vst",
+      "first_delta_ms": 1.562,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64,
+          67,
+          69,
+          71,
+          72,
+          76,
+          79,
+          81
+        ]
+      }
+    },
+    "hand-percussion": {
+      "backend": "sf2",
+      "first_delta_ms": 0.604,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          60,
+          61,
+          62,
+          63,
+          64,
+          69,
+          70
+        ]
+      }
+    },
+    "transition-fx": {
+      "backend": "sf2",
+      "first_delta_ms": 1.271,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          56,
+          58,
+          60,
+          62,
+          69
+        ]
+      }
+    },
+    "gm-standard-drums": {
+      "backend": "sf2",
+      "first_delta_ms": 1.229,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          36,
+          38,
+          42,
+          43,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    "glockenspiel": {
+      "backend": "sf2",
+      "first_delta_ms": 1.208,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          65,
+          67,
+          69,
+          71,
+          72,
+          74,
+          76,
+          79,
+          81,
+          83
+        ]
+      }
+    },
+    "gm-overdrive": {
+      "backend": "sf2",
+      "first_delta_ms": 0.333,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          41,
+          43,
+          45,
+          48,
+          50,
+          52,
+          53,
+          55,
+          57,
+          59,
+          60,
+          62,
+          64
+        ]
+      }
+    },
+    "gm-electric-bass": {
+      "backend": "sf2",
+      "first_delta_ms": 1.292,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          31,
+          33,
+          35,
+          36,
+          38,
+          40,
+          41,
+          43,
+          45
+        ]
+      }
+    },
+    "gm-synth-bass": {
+      "backend": "sf2",
+      "first_delta_ms": 0.083,
+      "isolated_pitches_and_articulations": {
+        "default": [
+          31,
+          33,
+          36,
+          38,
+          40,
+          41,
+          43,
+          45,
+          47,
+          50,
+          52,
+          53
+        ]
+      }
+    }
+  },
+  "controls": {
+    "salamander_pedal_late_rms_delta_db": 31.79,
+    "sf2_cc11_expression_delta_db": 17.5,
+    "sf2_fader_delta_db": -6.0,
+    "sf2_manual_latency_shift_samples": 576,
+    "sf2_hard_pan_right": true,
+    "vpo_cc1_delta_db": 19.63,
+    "vpo_violin_sustain_vs_pizzicato_late_db": 131.89,
+    "surge_bend_fundamental_hz": {
+      "before": 443,
+      "after": 469
+    },
+    "surge_cutoff_upper_band_ratio": [
+      0.00225,
+      0.29039
+    ],
+    "surge_automation": {
+      "A Filter 1 Cutoff": 4
+    },
+    "vst_tempo_map_second_note_seconds": 2.5733333333333333,
+    "vst_tempo_map_second_onset_delta_ms": 0.646,
+    "midi_import": {
+      "instrument": "flute",
+      "note_on": 12,
+      "keyswitches": 12
+    }
+  },
+  "outputs": {
+    "grand-piano": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -29.05,
+        "true_peak_dbtp": -12.18
+      }
+    },
+    "electric-piano": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.52,
+        "true_peak_dbtp": -14.51
+      }
+    },
+    "acoustic-guitar": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -25.24,
+        "true_peak_dbtp": -7.06
+      }
+    },
+    "electric-guitar": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -22.52,
+        "true_peak_dbtp": -7.15
+      }
+    },
+    "electric-bass": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.2,
+        "true_peak_dbtp": -13.36
+      }
+    },
+    "acoustic-drums": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -26.93,
+        "true_peak_dbtp": -9.61
+      }
+    },
+    "electronic-drums": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.75,
+        "true_peak_dbtp": -9.42
+      }
+    },
+    "violin": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -32.67,
+        "true_peak_dbtp": -22.08
+      }
+    },
+    "cello": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -31.42,
+        "true_peak_dbtp": -20.68
+      }
+    },
+    "strings": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.0,
+        "true_peak_dbtp": -12.6
+      }
+    },
+    "flute": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -32.8,
+        "true_peak_dbtp": -19.64
+      }
+    },
+    "trumpet": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -32.89,
+        "true_peak_dbtp": -19.53
+      }
+    },
+    "synth-lead": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -24.32,
+        "true_peak_dbtp": -15.47
+      }
+    },
+    "synth-pad": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -19.29,
+        "true_peak_dbtp": -7.22
+      }
+    },
+    "synth-pluck": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -34.74,
+        "true_peak_dbtp": -17.72
+      }
+    },
+    "hand-percussion": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -35.51,
+        "true_peak_dbtp": -15.78
+      }
+    },
+    "transition-fx": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -32.15,
+        "true_peak_dbtp": -17.67
+      }
+    },
+    "gm-standard-drums": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.56,
+        "true_peak_dbtp": -9.84
+      }
+    },
+    "glockenspiel": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -33.59,
+        "true_peak_dbtp": -18.33
+      }
+    },
+    "gm-overdrive": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.23,
+        "true_peak_dbtp": -13.28
+      }
+    },
+    "gm-electric-bass": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -27.43,
+        "true_peak_dbtp": -16.35
+      }
+    },
+    "gm-synth-bass": {
+      "seconds": 12.551104166666667,
+      "tracks": 1,
+      "pcm24_sum_error": 0.0,
+      "mp3": {
+        "integrated_lufs": -28.18,
+        "true_peak_dbtp": -17.07
+      }
+    },
+    "j-pop": {
+      "seconds": 91.39,
+      "tracks": 8,
+      "pcm24_sum_error": 7.152557373046875e-07,
+      "mp3": {
+        "integrated_lufs": -24.09,
+        "true_peak_dbtp": -6.74
+      }
+    }
+  },
+  "voicevox_seconds": 93.197,
+  "voicevox_engine": "0.26.2",
+  "voicevox_mp3": {
+    "integrated_lufs": -16.99,
+    "true_peak_dbtp": -2.03
+  },
+  "voicevox_initial_grid_difference_ms": -5.333
+}

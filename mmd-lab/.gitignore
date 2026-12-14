@@ -1,0 +1,7 @@
+node_modules/
+dist/
+out/
+.cache/
+public/fixtures/*.pmx
+public/fixtures/*.vmd
+public/fixtures/*.wav

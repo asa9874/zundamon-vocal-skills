@@ -1,0 +1,82 @@
+{
+  "id": "03-lazy",
+  "profile": "Lazy",
+  "lyric": "まだ靴下が　床で寝てる",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Low register, drooping steps and staggered entrances",
+  "tempo": 100.3,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 65,
+      "beats": 1,
+      "kana": "ま"
+    },
+    {
+      "midi": 64,
+      "beats": 0.75,
+      "kana": "だ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.5,
+      "kana": "く"
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "つ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.5,
+      "kana": "し"
+    },
+    {
+      "midi": 62,
+      "beats": 0.75,
+      "kana": "た"
+    },
+    {
+      "midi": 60,
+      "beats": 1,
+      "kana": "が"
+    },
+    {
+      "midi": null,
+      "beats": 0.75,
+      "kana": ""
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "ゆ"
+    },
+    {
+      "midi": 64,
+      "beats": 0.5,
+      "kana": "か"
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "で"
+    },
+    {
+      "midi": 60,
+      "beats": 1,
+      "kana": "ね"
+    },
+    {
+      "midi": 62,
+      "beats": 0.5,
+      "kana": "て"
+    },
+    {
+      "midi": 60,
+      "beats": 2.25,
+      "kana": "る"
+    }
+  ]
+}

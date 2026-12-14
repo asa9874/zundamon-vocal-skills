@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "description": "Short, high-register morae. Keep the space short and use breaks for the stereo slap.",
+  "operations": [
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "highpass",
+        "hz": 93
+      },
+      "reason": "Clear sub-bass and low rumble before compression."
+    },
+    {
+      "type": "compress",
+      "target": "lead",
+      "params": {
+        "threshold_dbfs": -28.5,
+        "ratio": 2.7,
+        "attack_ms": 21,
+        "release_ms": 73,
+        "makeup_db": 2,
+        "mix": 0.76
+      },
+      "reason": "Make short notes consistent without rounding the fast consonant attacks."
+    },
+    {
+      "type": "eq",
+      "target": "lead",
+      "params": {
+        "shape": "bell",
+        "hz": 2370,
+        "db": 1.7,
+        "q": 0.95
+      },
+      "reason": "Give the bright melody some definition without a permanent treble lift."
+    },
+    {
+      "type": "dynamic_eq",
+      "target": "lead",
+      "params": {
+        "low_hz": 5300,
+        "high_hz": 10300,
+        "threshold_dbfs": -44,
+        "max_cut_db": 4.8,
+        "attack_ms": 3,
+        "release_ms": 48
+      },
+      "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+    },
+    {
+      "type": "saturate",
+      "target": "lead",
+      "params": {
+        "drive_db": 17,
+        "low_hz": 450,
+        "high_hz": 4600,
+        "mix": 0.28
+      },
+      "reason": "Add some density below the sharp sibilant band."
+    },
+    {
+      "type": "reverb",
+      "target": "lead",
+      "params": {
+        "color": "room",
+        "decay_s": 0.46,
+        "predelay_ms": 16,
+        "early": 0.6,
+        "damping_hz": 5500,
+        "send": 0.12,
+        "duck_db": 5.6
+      },
+      "reason": "Use quick reflections under very short morae.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0.07 },
+          { "time_s": 9.9, "value": 0.07 },
+          { "time_s": 10.4, "value": 0.17 }
+        ]
+      }
+    },
+    {
+      "type": "delay",
+      "target": "lead",
+      "params": {
+        "ms": 92,
+        "style": "stereo",
+        "send": 0.12,
+        "feedback": 0.21,
+        "taps": 2,
+        "duck_db": 4.7
+      },
+      "reason": "Use a stereo slap in the actual breaks, away from the rapid words.",
+      "automation": {
+        "send": [
+          { "time_s": 0, "value": 0 },
+          { "time_s": 2.05, "value": 0 },
+          { "time_s": 2.27, "value": 0.29 },
+          { "time_s": 2.46, "value": 0 },
+          { "time_s": 5.43, "value": 0 },
+          { "time_s": 5.64, "value": 0.34 },
+          { "time_s": 5.85, "value": 0 },
+          { "time_s": 8.95, "value": 0 },
+          { "time_s": 9.12, "value": 0.3 },
+          { "time_s": 9.29, "value": 0 },
+          { "time_s": 13.34, "value": 0 },
+          { "time_s": 13.56, "value": 0.33 },
+          { "time_s": 13.79, "value": 0 }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "07-emotional",
+  "profile": "Emotional",
+  "lyric": "胸の奥で　灯が消えない",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Delayed peak and sustained answer",
+  "tempo": 107.14,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 62,
+      "beats": 0.75,
+      "kana": "む"
+    },
+    {
+      "midi": 65,
+      "beats": 0.5,
+      "kana": "ね"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "の"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "お"
+    },
+    {
+      "midi": 67,
+      "beats": 0.75,
+      "kana": "く"
+    },
+    {
+      "midi": 65,
+      "beats": 1.25,
+      "kana": "で"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 65,
+      "beats": 0.75,
+      "kana": "ひ"
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "が"
+    },
+    {
+      "midi": 69,
+      "beats": 0.5,
+      "kana": "き"
+    },
+    {
+      "midi": 72,
+      "beats": 1,
+      "kana": "え"
+    },
+    {
+      "midi": 70,
+      "beats": 1,
+      "kana": "な"
+    },
+    {
+      "midi": 69,
+      "beats": 3,
+      "kana": "い"
+    }
+  ]
+}

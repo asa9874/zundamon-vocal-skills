@@ -1,0 +1,77 @@
+{
+  "id": "10-dreamy",
+  "profile": "Dreamy",
+  "lyric": "星の底で　水が光る",
+  "credit": "VOICEVOX:ずんだもん",
+  "intent": "Suspended intervals and floating tail",
+  "tempo": 107.14,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 0.18,
+  "notes": [
+    {
+      "midi": 65,
+      "beats": 0.75,
+      "kana": "ほ"
+    },
+    {
+      "midi": 69,
+      "beats": 0.75,
+      "kana": "し"
+    },
+    {
+      "midi": 72,
+      "beats": 0.75,
+      "kana": "の"
+    },
+    {
+      "midi": 71,
+      "beats": 1,
+      "kana": "そ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.5,
+      "kana": "こ"
+    },
+    {
+      "midi": 72,
+      "beats": 1.25,
+      "kana": "で"
+    },
+    {
+      "midi": null,
+      "beats": 0.5,
+      "kana": ""
+    },
+    {
+      "midi": 67,
+      "beats": 0.5,
+      "kana": "み"
+    },
+    {
+      "midi": 71,
+      "beats": 0.5,
+      "kana": "ず"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "が"
+    },
+    {
+      "midi": 76,
+      "beats": 1,
+      "kana": "ひ"
+    },
+    {
+      "midi": 74,
+      "beats": 0.75,
+      "kana": "か"
+    },
+    {
+      "midi": 71,
+      "beats": 2.75,
+      "kana": "る"
+    }
+  ]
+}

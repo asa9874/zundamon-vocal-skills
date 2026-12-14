@@ -1,0 +1,172 @@
+{
+  "core_count": 6,
+  "isolated": {
+    "tone-eq": [
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "highpass",
+          "hz": 92
+        },
+        "reason": "Clear sub-bass and low rumble before compression."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "bell",
+          "hz": 360,
+          "db": -2.6,
+          "q": 1.1
+        },
+        "reason": "Reduce lower mids."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "bell",
+          "hz": 2750,
+          "db": 4,
+          "q": 0.9
+        },
+        "reason": "Contrast lead presence."
+      },
+      {
+        "type": "eq",
+        "target": "lead",
+        "params": {
+          "shape": "high_shelf",
+          "hz": 9900,
+          "db": 3.1,
+          "q": 0.7
+        },
+        "reason": "Contrast upper air."
+      }
+    ],
+    "de-ess": [
+      {
+        "type": "dynamic_eq",
+        "target": "lead",
+        "params": {
+          "low_hz": 5100,
+          "high_hz": 9200,
+          "threshold_dbfs": -53,
+          "max_cut_db": 8,
+          "attack_ms": 3,
+          "release_ms": 48
+        },
+        "reason": "Contain strong consonant bursts only when the selected band crosses the threshold."
+      }
+    ],
+    "parallel-compression": [
+      {
+        "type": "compress",
+        "target": "lead",
+        "params": {
+          "threshold_dbfs": -36,
+          "ratio": 5,
+          "attack_ms": 13,
+          "release_ms": 105,
+          "makeup_db": 8,
+          "mix": 0.62
+        },
+        "reason": "Audition a strong parallel density stage by itself."
+      }
+    ],
+    "saturation": [
+      {
+        "type": "saturate",
+        "target": "lead",
+        "params": {
+          "drive_db": 24,
+          "low_hz": 370,
+          "high_hz": 6500,
+          "mix": 0.66
+        },
+        "reason": "Audition the upper bound of frequency-limited parallel soft clipping."
+      }
+    ],
+    "backing-carve": [
+      {
+        "type": "dynamic_eq",
+        "target": "backing",
+        "params": {
+          "source": "lead",
+          "low_hz": 300,
+          "high_hz": 1280,
+          "threshold_dbfs": -44,
+          "max_cut_db": 6,
+          "attack_ms": 8,
+          "release_ms": 125
+        },
+        "reason": "Isolate the effect of keeping the lead intact and cutting the competing guitar band."
+      }
+    ],
+    "ducked-plate": [
+      {
+        "type": "reverb",
+        "target": "lead",
+        "params": {
+          "color": "plate",
+          "decay_s": 1.35,
+          "predelay_ms": 48,
+          "send": 0.4,
+          "duck_db": 4.8
+        },
+        "reason": "Audition a prominent controlled plate against the dry mix."
+      }
+    ],
+    "delay-throw": [
+      {
+        "type": "delay",
+        "target": "lead",
+        "params": {
+          "beats": 0.75,
+          "send": 0.09,
+          "feedback": 0.34,
+          "taps": 4,
+          "duck_db": 3.5
+        },
+        "reason": "Throw a dotted eighth off the cadence near 9.7 seconds and the last vowel.",
+        "automation": {
+          "send": [
+            { "time_s": 0, "value": 0.025 },
+            { "time_s": 9.32, "value": 0.025 },
+            { "time_s": 9.54, "value": 0.36 },
+            { "time_s": 9.75, "value": 0.39 },
+            { "time_s": 9.98, "value": 0 },
+            { "time_s": 14.27, "value": 0 },
+            { "time_s": 14.48, "value": 0.35 },
+            { "time_s": 14.63, "value": 0.35 },
+            { "time_s": 14.83, "value": 0 }
+          ]
+        }
+      }
+    ],
+    "return-width": [
+      {
+        "type": "reverb",
+        "target": "lead",
+        "params": {
+          "color": "plate",
+          "decay_s": 1.35,
+          "predelay_ms": 48,
+          "send": 0.4,
+          "duck_db": 4.8
+        },
+        "reason": "Common plate for the width comparison."
+      },
+      {
+        "type": "width",
+        "target": "reverb_return",
+        "params": {
+          "width": 1.9,
+          "above_hz": 320
+        },
+        "reason": "Only increase the existing side signal above 320 Hz."
+      }
+    ]
+  }
+}

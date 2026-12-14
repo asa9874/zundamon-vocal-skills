@@ -1,0 +1,64 @@
+{
+  "plan": {
+    "version": 1,
+    "operations": [
+      {
+        "type": "saturate",
+        "target": "lead",
+        "params": {
+          "drive_db": 24,
+          "low_hz": 370,
+          "high_hz": 6500,
+          "mix": 0.66
+        },
+        "reason": "Audition the upper bound of frequency-limited parallel soft clipping."
+      }
+    ]
+  },
+  "processing": [
+    {
+      "type": "saturate",
+      "target": "lead",
+      "settings": {
+        "drive_db": 24,
+        "low_hz": 370,
+        "high_hz": 6500,
+        "mix": 0.66,
+        "trim_db": 0
+      }
+    }
+  ],
+  "matched_lufs": -18,
+  "comparison_order": [
+    "dry",
+    "processed"
+  ],
+  "take_seconds": 15.4133,
+  "gap_seconds": 0.45,
+  "metrics": {
+    "dry": {
+      "master_trim_db": 0.0,
+      "integrated_lufs": -18.0,
+      "true_peak_dbtp": -7.74,
+      "crest_db": 15.12,
+      "active_100ms_rms_p90_minus_p10_db": 10.49,
+      "stereo_correlation": 0.9983,
+      "side_to_mid_rms_db": -30.76,
+      "mono_fold_vs_stereo_rms_db": -0.0,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    },
+    "processed": {
+      "master_trim_db": 1.06,
+      "integrated_lufs": -18.02,
+      "true_peak_dbtp": -8.07,
+      "crest_db": 13.74,
+      "active_100ms_rms_p90_minus_p10_db": 7.36,
+      "stereo_correlation": 0.9973,
+      "side_to_mid_rms_db": -28.66,
+      "mono_fold_vs_stereo_rms_db": -0.01,
+      "clipped_samples": 0,
+      "seconds": 15.4133
+    }
+  }
+}

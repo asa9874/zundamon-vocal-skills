@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "title": "Strings",
+  "end_beat": 20,
+  "leading_seconds": 0.24,
+  "trailing_seconds": 1.2,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "tracks": [
+    {
+      "id": "strings",
+      "role": "instrument",
+      "instrument": "strings"
+    }
+  ],
+  "notes": [
+    {
+      "id": "vi-0000",
+      "track": "strings",
+      "midi": 57,
+      "start_beat": 0.08,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0001",
+      "track": "strings",
+      "midi": 60,
+      "start_beat": 0.097,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0002",
+      "track": "strings",
+      "midi": 64,
+      "start_beat": 0.114,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0003",
+      "track": "strings",
+      "midi": 71,
+      "start_beat": 0.131,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0004",
+      "track": "strings",
+      "midi": 53,
+      "start_beat": 4.08,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0005",
+      "track": "strings",
+      "midi": 60,
+      "start_beat": 4.097,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0006",
+      "track": "strings",
+      "midi": 64,
+      "start_beat": 4.114,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0007",
+      "track": "strings",
+      "midi": 69,
+      "start_beat": 4.131,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0008",
+      "track": "strings",
+      "midi": 55,
+      "start_beat": 8.08,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0009",
+      "track": "strings",
+      "midi": 62,
+      "start_beat": 8.097,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0010",
+      "track": "strings",
+      "midi": 64,
+      "start_beat": 8.114,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0011",
+      "track": "strings",
+      "midi": 69,
+      "start_beat": 8.131,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0012",
+      "track": "strings",
+      "midi": 55,
+      "start_beat": 12.08,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0013",
+      "track": "strings",
+      "midi": 59,
+      "start_beat": 12.097,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0014",
+      "track": "strings",
+      "midi": 62,
+      "start_beat": 12.114,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0015",
+      "track": "strings",
+      "midi": 67,
+      "start_beat": 12.131,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0016",
+      "track": "strings",
+      "midi": 57,
+      "start_beat": 16.08,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0017",
+      "track": "strings",
+      "midi": 60,
+      "start_beat": 16.096999999999998,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0018",
+      "track": "strings",
+      "midi": 64,
+      "start_beat": 16.113999999999997,
+      "duration_beats": 3.4,
+      "velocity": 0.71,
+      "articulation": "sustain"
+    },
+    {
+      "id": "vi-0019",
+      "track": "strings",
+      "midi": 69,
+      "start_beat": 16.130999999999997,
+      "duration_beats": 3.4,
+      "velocity": 0.76,
+      "articulation": "sustain"
+    }
+  ],
+  "instrument_controls": [
+    {
+      "track": "strings",
+      "beat": 0.0,
+      "type": "cc",
+      "cc": 1,
+      "value": 49
+    },
+    {
+      "track": "strings",
+      "beat": 3,
+      "type": "cc",
+      "cc": 1,
+      "value": 63
+    },
+    {
+      "track": "strings",
+      "beat": 6,
+      "type": "cc",
+      "cc": 1,
+      "value": 79
+    },
+    {
+      "track": "strings",
+      "beat": 9,
+      "type": "cc",
+      "cc": 1,
+      "value": 115
+    },
+    {
+      "track": "strings",
+      "beat": 12,
+      "type": "cc",
+      "cc": 1,
+      "value": 56
+    },
+    {
+      "track": "strings",
+      "beat": 15,
+      "type": "cc",
+      "cc": 1,
+      "value": 83
+    },
+    {
+      "track": "strings",
+      "beat": 18,
+      "type": "cc",
+      "cc": 1,
+      "value": 111
+    },
+    {
+      "track": "strings",
+      "beat": 19.3,
+      "type": "cc",
+      "cc": 1,
+      "value": 62
+    }
+  ]
+}

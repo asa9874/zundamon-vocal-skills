@@ -1,0 +1,61 @@
+{
+  "title": "Synth Lead",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -24.32,
+    "true_peak_dbtp": -15.46
+  },
+  "stems": {
+    "synth-lead": {
+      "instrument": "synth-lead",
+      "backend": "vst",
+      "name": "Surge XT Edge Lead",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "source": "Surge XT 1.3.4 / authored settings",
+      "notes": 18,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 6,
+      "same_pitch_overlaps_resolved": 0,
+      "reported_latency_samples": 0,
+      "compensated_latency_samples": 0,
+      "midi_events_received": 46,
+      "automation_points": {
+        "A Filter 1 Cutoff": 5
+      },
+      "parameter_text": {
+        "A Osc 1 Shape": "36.00 %",
+        "A Osc 1 Unison Voices": "2 voices",
+        "A Filter 1 Type": "LP 12 dB",
+        "A Filter 1 Cutoff": "854.95 Hz",
+        "A Filter 1 Resonance": "24.00 %",
+        "A Amp EG Attack": "8.0 ms",
+        "A Amp EG Sustain": "70.00 %",
+        "A Amp EG Release": "76.4 ms"
+      },
+      "raw_peak_dbfs": -15.458,
+      "raw_rms_dbfs": -28.394,
+      "unique_scheduled_onsets": 18,
+      "first_expected_sample": 15787,
+      "first_active_sample": 15825,
+      "first_onset_delta_ms": 0.792,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}

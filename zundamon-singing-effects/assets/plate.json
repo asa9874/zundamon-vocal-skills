@@ -1,0 +1,19 @@
+{
+  "lyric": "ゆきの あした、ひかりが さす",
+  "tempo": 84,
+  "notes": [
+    {"kana":"ゆ", "midi":62, "beats":0.5},
+    {"kana":"き", "midi":64, "beats":0.5},
+    {"kana":"の", "midi":65, "beats":1},
+    {"kana":"あ", "midi":67, "beats":0.5},
+    {"kana":"し", "midi":69, "beats":0.5},
+    {"kana":"た", "midi":67, "beats":1.5},
+    {"kana":"", "midi":null, "beats":0.75},
+    {"kana":"ひ", "midi":65, "beats":0.5},
+    {"kana":"か", "midi":67, "beats":0.5},
+    {"kana":"り", "midi":69, "beats":0.75},
+    {"kana":"が", "midi":72, "beats":0.5},
+    {"kana":"さ", "midi":69, "beats":0.75},
+    {"kana":"す", "midi":67, "beats":2.75}
+  ]
+}

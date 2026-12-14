@@ -1,0 +1,113 @@
+{
+  "engine": {
+    "version": "0.26.2",
+    "style": {
+      "name": "ノーマル",
+      "id": 3003,
+      "type": "frame_decode"
+    },
+    "teacher": {
+      "name": "ノーマル",
+      "id": 6000,
+      "type": "sing"
+    },
+    "teacher_character": "波音リツ",
+    "frame_rate": 93.75,
+    "can_predict_volume": true
+  },
+  "input_reading": {
+    "text": "切符を買って、駅へ。",
+    "reading": "キップオカッテエキエ",
+    "accent_phrases": [
+      {
+        "kana": "キップオ",
+        "moras": [
+          "き",
+          "っ",
+          "ぷ",
+          "お"
+        ],
+        "accent_nucleus": 4
+      },
+      {
+        "kana": "カッテ",
+        "moras": [
+          "か",
+          "っ",
+          "て"
+        ],
+        "accent_nucleus": 3
+      },
+      {
+        "kana": "エキエ",
+        "moras": [
+          "え",
+          "き",
+          "え"
+        ],
+        "accent_nucleus": 1
+      }
+    ],
+    "style": 3,
+    "source": "VOICEVOX speech audio_query candidate"
+  },
+  "pronunciation_probe_score": {
+    "tempo": 110,
+    "notes": [
+      {
+        "midi": 65,
+        "kana": "きゃ",
+        "beats": 0.75
+      },
+      {
+        "midi": 65,
+        "kana": "ん",
+        "beats": 0.75
+      },
+      {
+        "midi": 65,
+        "kana": "あ",
+        "beats": 0.75
+      },
+      {
+        "midi": 65,
+        "kana": "っ",
+        "beats": 0.75
+      },
+      {
+        "midi": 65,
+        "kana": "てぃ",
+        "beats": 0.75
+      },
+      {
+        "midi": 65,
+        "kana": "が",
+        "beats": 0.75
+      }
+    ]
+  },
+  "phonemes": [
+    "pau",
+    "ky",
+    "a",
+    "N",
+    "a",
+    "cl",
+    "t",
+    "i",
+    "g",
+    "a",
+    "pau"
+  ],
+  "seconds": 2.869333,
+  "edge_cases": {
+    "two_morae_in_one_note": {
+      "accepted": false,
+      "diagnostic": "sing_frame_audio_query: HTTP 400: {\"detail\":\"lyricが不正です: あお\"}"
+    },
+    "initial_silence_removed": {
+      "accepted": false,
+      "diagnostic": "sing_frame_audio_query: HTTP 400: {\"detail\":\"consonant_lengths[0] must be 0, but 5\"}"
+    }
+  }
+}

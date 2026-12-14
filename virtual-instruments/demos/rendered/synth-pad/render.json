@@ -1,0 +1,63 @@
+{
+  "title": "Synth Pad",
+  "sample_rate": 48000,
+  "duration_s": 12.551104166666667,
+  "first_score_beat_seconds": 0.24,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 108
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "master_trim_db": 0.0,
+  "output_meters": {
+    "integrated_lufs": -19.29,
+    "true_peak_dbtp": -7.21
+  },
+  "stems": {
+    "synth-pad": {
+      "instrument": "synth-pad",
+      "backend": "vst",
+      "name": "Surge XT Soft Horizon Pad",
+      "asset": ".assets/surge/Surge Synth Team/Surge XT.vst3",
+      "source": "Surge XT 1.3.4 / authored settings",
+      "notes": 20,
+      "keyswitches": 0,
+      "controllers": [],
+      "pitch_bend_events": 0,
+      "same_pitch_overlaps_resolved": 0,
+      "reported_latency_samples": 0,
+      "compensated_latency_samples": 0,
+      "midi_events_received": 44,
+      "automation_points": {
+        "A Filter 1 Cutoff": 5
+      },
+      "parameter_text": {
+        "A Osc 1 Shape": "14.00 %",
+        "A Osc 1 Unison Detune": "16.00 cents",
+        "A Osc 1 Unison Voices": "4 voices",
+        "A Filter 1 Type": "LP 12 dB",
+        "A Filter 1 Cutoff": "277.18 Hz",
+        "A Filter 1 Resonance": "11.00 %",
+        "A Amp EG Attack": "295.2 ms",
+        "A Amp EG Decay": "1.49 s",
+        "A Amp EG Sustain": "68.00 %",
+        "A Amp EG Release": "1.14 s"
+      },
+      "raw_peak_dbfs": -7.212,
+      "raw_rms_dbfs": -21.89,
+      "unique_scheduled_onsets": 20,
+      "first_expected_sample": 11520,
+      "first_active_sample": 11580,
+      "first_onset_delta_ms": 1.25,
+      "potentially_silent_onset_seconds": []
+    }
+  }
+}
