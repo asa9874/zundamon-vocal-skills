@@ -1,0 +1,61 @@
+{
+  "mode": "default",
+  "headed": false,
+  "browser": "159.0.8154.6",
+  "web": {
+    "secureContext": true,
+    "webgl2": {
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "webgpu": {
+      "vendor": "intel",
+      "architecture": "xe-2lpg",
+      "device": "",
+      "description": "",
+      "isFallbackAdapter": false,
+      "deviceCreated": true
+    },
+    "webgpuError": null
+  },
+  "chromium": {
+    "devices": [
+      {
+        "vendorId": 32902,
+        "deviceId": 25760,
+        "subSysId": 3389527117,
+        "revision": 4,
+        "vendorString": "",
+        "deviceString": "Intel(R) Arc(TM) 140V GPU (16GB)",
+        "driverVendor": "Intel",
+        "driverVersion": "32.0.101.8626"
+      },
+      {
+        "vendorId": 5140,
+        "deviceId": 140,
+        "subSysId": 0,
+        "revision": 0,
+        "vendorString": "",
+        "deviceString": "Microsoft Basic Render Driver",
+        "driverVendor": "Microsoft",
+        "driverVersion": "10.0.26100.9818"
+      }
+    ],
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "enabled",
+      "skia_graphite": "disabled_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "enabled",
+      "video_encode": "enabled",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webnn": "disabled_off"
+    },
+    "glRenderer": "ANGLE (Intel, Intel(R) Arc(TM) 140V GPU (16GB) (0x000064A0) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.101.8626)"
+  }
+}
