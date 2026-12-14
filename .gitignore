@@ -1,7 +1,19 @@
-__pycache__/
-.voicevox-cache/
-engine-probe*
-engine.log
-*.tmp
-*.tmp.mp3
+# Local tools, credentials and caches
 .venv/
+__pycache__/
+node_modules/
+.cache/
+.voicevox-cache/
+.env
+.env.*
+engine.log
+/.v1-local/
+
+# Local assets retained from V1
+/virtual-instruments/.assets/
+/mmd-lab/dist/
+/mmd-lab/out/
+/performance-video/out/
+/performance-video/public/audio/
+/performance-video/public/zundamon.png
+/performance-video/src/generated/
