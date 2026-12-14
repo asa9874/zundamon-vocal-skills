@@ -1,0 +1,39 @@
+#dance-titles {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  color: #223f31;
+  font-family: "Arial Black", Arial, "Yu Gothic UI", sans-serif;
+}
+
+.dance-title {
+  position: absolute;
+  left: 6.6%;
+  top: 21%;
+}
+
+.dance-title p,
+.dance-title h1 { margin: 0; }
+
+.dance-title p {
+  font: 700 1.6vw/1.22 "Yu Gothic UI", Arial, sans-serif;
+  letter-spacing: 0.105em;
+  margin-bottom: 1.3vw;
+}
+
+.dance-title h1 {
+  font: 900 8.5vw/0.79 "Arial Black", Arial, sans-serif;
+  letter-spacing: -0.065em;
+}
+
+.dance-title h1 span { color: #5a7940; }
+
+.dance-credit {
+  position: absolute;
+  margin: 0;
+  left: 6.8%;
+  bottom: 7%;
+  font: 650 1.1vw/1.45 "Yu Gothic UI", Arial, sans-serif;
+  letter-spacing: 0.05em;
+  color: #365344;
+}

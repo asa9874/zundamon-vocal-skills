@@ -18,7 +18,7 @@ A uses the existing singing workflow. B uses the vocal performance skill. Each s
 
 ## Feature comparisons
 
-The same J-POP score is used to hear each individual technique and several combinations. A common playback level is used within each set.
+The same J-POP score is used for the baseline, five individual techniques and the full combination. Playback levels are matched within each set.
 
 | Condition | Dry | With backing | Edit |
 | --- | --- | --- | --- |
@@ -28,9 +28,7 @@ The same J-POP score is used to hear each individual technique and several combi
 | Phrasing | [MP3](ablation/phrasing-dry.mp3) | [MP3](ablation/phrasing-backed.mp3) | Extend the gaps after the first and third phrases |
 | Dynamics | [MP3](ablation/dynamics-dry.mp3) | [MP3](ablation/dynamics-backed.mp3) | Accent selected morae and shape dynamics in two phrases |
 | Microtiming | [MP3](ablation/microtiming-dry.mp3) | [MP3](ablation/microtiming-backed.mp3) | Delay the hook entry and lead into the final phrase |
-| Timing, articulation and phrasing | [MP3](ablation/timing-and-phrasing-dry.mp3) | [MP3](ablation/timing-and-phrasing-backed.mp3) | Combine phrase, articulation and phoneme edits |
-| Timing, phrasing and dynamics | [MP3](ablation/with-dynamics-dry.mp3) | [MP3](ablation/with-dynamics-backed.mp3) | Add dynamics to the phrase and timing edits |
-| All controls | [MP3](ablation/all-dry.mp3) | [MP3](ablation/all-backed.mp3) | Combine phrasing, dynamics and selected onset shifts |
+| Combined · smooth phrasing | [MP3](ablation/all-dry.mp3) | [MP3](ablation/all-backed.mp3) | Shape dynamics and selected entries after rests while retaining vowel releases |
 
 [Feature settings and rationale](ablation/plans.json) · [Note-level measurements](ablation/analysis.json) · [Score](ablation/score.json) · [MIDI](ablation/melody.mid)
 

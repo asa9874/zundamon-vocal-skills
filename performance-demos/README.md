@@ -18,7 +18,7 @@ A는 저장소의 기존 가창 방식, B는 새 가창 연출 스킬을 사용�
 
 ## 기능별 비교
 
-같은 J-POP 악보에 기능을 하나씩 적용하고 조합했다. 독립 조건과 조합을 하나의 청취 음량으로 맞췄다.
+같은 J-POP 악보로 기본 가창, 개별 기능 다섯 가지와 전체 조합을 비교한다. 각 세트의 청취 음량을 맞췄다.
 
 | 조건 | 무반주 | 반주 포함 | 적용 |
 | --- | --- | --- | --- |
@@ -28,9 +28,7 @@ A는 저장소의 기존 가창 방식, B는 새 가창 연출 스킬을 사용�
 | 프레이징 | [MP3](ablation/phrasing-dry.mp3) | [MP3](ablation/phrasing-backed.mp3) | 첫 구절과 세 번째 구절 뒤의 여백을 확장 |
 | 강약 | [MP3](ablation/dynamics-dry.mp3) | [MP3](ablation/dynamics-backed.mp3) | 일부 모라에 강세를 넣고 두 구절의 음량을 곡선으로 조절 |
 | 미세 타이밍 | [MP3](ablation/microtiming-dry.mp3) | [MP3](ablation/microtiming-backed.mp3) | 후렴 진입은 늦추고 마지막 구절은 앞당김 |
-| 음소·아티큘레이션·프레이징 | [MP3](ablation/timing-and-phrasing-dry.mp3) | [MP3](ablation/timing-and-phrasing-backed.mp3) | 구절과 음절 경계 편집을 조합 |
-| 타이밍·프레이징·강약 | [MP3](ablation/with-dynamics-dry.mp3) | [MP3](ablation/with-dynamics-backed.mp3) | 구절 편집에 강약을 더함 |
-| 전체 조합 | [MP3](ablation/all-dry.mp3) | [MP3](ablation/all-backed.mp3) | 구절 편집과 강약, 미세 타이밍을 합침 |
+| 전체 조합 · 연결 유지 | [MP3](ablation/all-dry.mp3) | [MP3](ablation/all-backed.mp3) | 모음의 끝을 유지하고, 강약과 쉼 뒤의 진입만 조절 |
 
 [기능별 수치와 선택 근거](ablation/plans.json) · [음표별 검증](ablation/analysis.json) · [악보](ablation/score.json) · [MIDI](ablation/melody.mid)
 

@@ -2,6 +2,8 @@
 
 [한국어](README.ko.md) · [Sample library](samples/README.en.md) · [MIT License](LICENSE) · [Audio terms and credits](docs/LICENSES.md#english)
 
+[Local MMD development environment](mmd-lab/README.md)
+
 Make Japanese dialogue and singing with local VOICEVOX, mix a dry vocal, and add dialogue or musical effects.
 
 [Songwriting study](songwriting-demos/README.en.md) · [Vocal performance comparisons](#vocal-performance-comparisons) · [Duo MP3s](#normal-and-tsun-tsun-duo-mp3s) · [Dialogue and singing FX](#voice-transformation-and-effects-mp3s) · [Guides](#guides)

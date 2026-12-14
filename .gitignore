@@ -5,3 +5,4 @@ engine.log
 *.tmp
 *.tmp.mp3
 .venv/
+/.v1-local/

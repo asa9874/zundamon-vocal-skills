@@ -8,7 +8,7 @@ Separate ephemeral `gpt-5.6-sol` sessions received the same basic direction, sco
 
 All files were synthesized on local VOICEVOX Engine 0.26.2 with the same Normal Zundamon decoder and Namine Ritsu query teacher. The manifest reported 93.75 frames per second. Each pair shares the score, sung words, BPM, backing and mix settings. Static gain matches complete takes while retaining internal dynamics. Creative vocal FX were off in both conditions. The written backing lead-in is 240 ms, compared with the 22-frame (234.67 ms) engine lead-in.
 
-All 46 MP3s decoded successfully. The maximum loudness spread within any dry or backed comparison was 0.05 LU. The highest true peak was −5.83 dBTP.
+All 42 MP3s decoded successfully. The maximum loudness spread within any dry or backed comparison was 0.05 LU. The highest true peak was −5.83 dBTP.
 
 ## Feature comparisons
 
@@ -22,9 +22,9 @@ The native query placed all 28 ordinary vowels on their grid positions. The phon
 | Phrasing | 14.66 | 0.00 | 293.33 | 410.67 | 3.23 |
 | Dynamics | 13.84 | 0.00 | 293.33 | 241.07 | 3.46 |
 | Microtiming | 13.63 | 32.00 | 288.00 | 218.67 | 3.21 |
-| Phonemes, articulation and phrasing | 17.75 | 0.00 | 277.33 | 410.67 | 3.26 |
-| Previous row with dynamics | 17.75 | 0.00 | 277.33 | 410.67 | 3.48 |
-| All | 14.73 | 32.00 | 277.33 | 410.67 | 3.43 |
+| Combined · smooth phrasing | 13.73 | 0.00 | 293.33 | 237.87 | 3.45 |
+
+The revised combined take keeps the vowel releases and adjusts dynamics and two phrase entries. The earlier combined take introduced gaps of about 43–139 ms after 「ど」「け」「は」「え」. Their assigned gaps are now zero, and waveform energy returned in those intervals. The notated rests still separate phrases.
 
 ## Genre comparisons
 

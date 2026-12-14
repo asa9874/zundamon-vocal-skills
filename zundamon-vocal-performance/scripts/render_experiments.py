@@ -63,21 +63,6 @@ def render_genres(run, songs, a, b, result):
         print(f"{slug}: {report['a']['seconds']:.2f}s, 4 MP3s", flush=True)
 
 
-def merged_plan(*parts):
-    result = {}
-    notes = {}
-    phrases = {}
-    for part in parts:
-        if "pcenter" in part:
-            result["pcenter"] = part["pcenter"]
-        for note, controls in part.get("notes", {}).items():
-            notes.setdefault(note, {}).update(controls)
-        for phrase in part.get("phrases", []):
-            key = (phrase["first"], phrase["last"])
-            phrases.setdefault(key, {}).update(phrase)
-    return {**result, "notes": notes, "phrases": list(phrases.values())}
-
-
 def ablation_parts(doc):
     first, second, third, fourth = doc["phrases"]
     p = {"pcenter": "vowel_on_grid", "notes": {
@@ -115,10 +100,20 @@ def ablation_parts(doc):
     ], "notes": {
         second["notes"][3]: {"offset_ms": -27, "reason": "Anticipate the upper answer over the backbeat"},
     }}
+    connected = {
+        **d,
+        "rationale": "Keep written vowel releases and rests. Adjust only entries after existing rests.",
+        "notes": {
+            **d["notes"],
+            second["first"]: {"consonant_delta_frames": 1,
+                              "reason": "Give the new phrase a slightly clearer consonant within the rest"},
+            third["first"]: {"offset_ms": -21,
+                             "reason": "Lead into the hook from the existing rest and keep its following notes on the grid"},
+        },
+    }
     return OrderedDict((
         ("base", {}), ("phonemes", p), ("articulation", a), ("phrasing", f),
-        ("dynamics", d), ("microtiming", m), ("timing-and-phrasing", merged_plan(p, a, f)),
-        ("with-dynamics", merged_plan(p, a, f, d)), ("all", merged_plan(p, a, f, d, m)),
+        ("dynamics", d), ("microtiming", m), ("all", connected),
     ))
 
 

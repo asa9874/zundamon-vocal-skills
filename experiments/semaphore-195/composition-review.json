@@ -1,0 +1,2955 @@
+{
+  "title": "青を追い越せ",
+  "seconds": 87.3846,
+  "tempo_map": [
+    {
+      "beat": 0,
+      "bpm": 195
+    }
+  ],
+  "meter_map": [
+    {
+      "beat": 0,
+      "numerator": 4,
+      "denominator": 4
+    }
+  ],
+  "sections": [
+    {
+      "id": "intro",
+      "label": "Intro",
+      "start_beat": 0,
+      "end_beat": 16,
+      "notes": 0,
+      "range": null,
+      "tessitura_p05_p50_p95": null,
+      "duration_p10_p50_p90_s": null,
+      "notes_per_second": 0.0,
+      "unoccupied_beat_fraction": 1.0,
+      "onset_subdivision_counts": {},
+      "chord_changes": 4,
+      "arrangement_events": {
+        "instrument": 76,
+        "drums": 55
+      }
+    },
+    {
+      "id": "verse",
+      "label": "Aメロ",
+      "start_beat": 16,
+      "end_beat": 64,
+      "notes": 45,
+      "range": [
+        61,
+        71
+      ],
+      "tessitura_p05_p50_p95": [
+        61.0,
+        64.0,
+        69.0
+      ],
+      "duration_p10_p50_p90_s": [
+        0.1538,
+        0.2308,
+        0.4923
+      ],
+      "notes_per_second": 3.047,
+      "unoccupied_beat_fraction": 0.178,
+      "onset_subdivision_counts": {
+        "0.5": 15,
+        "0": 18,
+        "0.75": 6,
+        "0.25": 6
+      },
+      "chord_changes": 12,
+      "arrangement_events": {
+        "lead": 45,
+        "instrument": 133,
+        "drums": 162
+      }
+    },
+    {
+      "id": "build",
+      "label": "Bメロ",
+      "start_beat": 64,
+      "end_beat": 96,
+      "notes": 31,
+      "range": [
+        66,
+        76
+      ],
+      "tessitura_p05_p50_p95": [
+        66.0,
+        69.0,
+        75.0
+      ],
+      "duration_p10_p50_p90_s": [
+        0.1538,
+        0.2308,
+        0.6308
+      ],
+      "notes_per_second": 3.148,
+      "unoccupied_beat_fraction": 0.107,
+      "onset_subdivision_counts": {
+        "0": 13,
+        "0.5": 10,
+        "0.25": 8
+      },
+      "chord_changes": 8,
+      "arrangement_events": {
+        "lead": 31,
+        "instrument": 160,
+        "drums": 107
+      }
+    },
+    {
+      "id": "chorus",
+      "label": "サビ",
+      "start_beat": 96,
+      "end_beat": 160,
+      "notes": 64,
+      "range": [
+        66,
+        78
+      ],
+      "tessitura_p05_p50_p95": [
+        69.3,
+        74.0,
+        77.69999999999999
+      ],
+      "duration_p10_p50_p90_s": [
+        0.1538,
+        0.2308,
+        0.4923
+      ],
+      "notes_per_second": 3.25,
+      "unoccupied_beat_fraction": 0.147,
+      "onset_subdivision_counts": {
+        "0": 18,
+        "0.5": 22,
+        "0.25": 16,
+        "0.75": 8
+      },
+      "chord_changes": 16,
+      "arrangement_events": {
+        "lead": 64,
+        "instrument": 479,
+        "drums": 276
+      }
+    },
+    {
+      "id": "break",
+      "label": "間奏",
+      "start_beat": 160,
+      "end_beat": 176,
+      "notes": 0,
+      "range": null,
+      "tessitura_p05_p50_p95": null,
+      "duration_p10_p50_p90_s": null,
+      "notes_per_second": 0.0,
+      "unoccupied_beat_fraction": 1.0,
+      "onset_subdivision_counts": {},
+      "chord_changes": 4,
+      "arrangement_events": {
+        "instrument": 130,
+        "drums": 69
+      }
+    },
+    {
+      "id": "bridge",
+      "label": "Cメロ",
+      "start_beat": 176,
+      "end_beat": 208,
+      "notes": 32,
+      "range": [
+        62,
+        76
+      ],
+      "tessitura_p05_p50_p95": [
+        62.0,
+        69.0,
+        74.9
+      ],
+      "duration_p10_p50_p90_s": [
+        0.2308,
+        0.2308,
+        0.4058
+      ],
+      "notes_per_second": 3.25,
+      "unoccupied_beat_fraction": 0.113,
+      "onset_subdivision_counts": {
+        "0.5": 9,
+        "0.25": 11,
+        "0": 9,
+        "0.75": 3
+      },
+      "chord_changes": 8,
+      "arrangement_events": {
+        "lead": 32,
+        "instrument": 129,
+        "drums": 25
+      }
+    },
+    {
+      "id": "final",
+      "label": "ラスサビ",
+      "start_beat": 208,
+      "end_beat": 272,
+      "notes": 64,
+      "range": [
+        69,
+        78
+      ],
+      "tessitura_p05_p50_p95": [
+        71.0,
+        74.0,
+        77.69999999999999
+      ],
+      "duration_p10_p50_p90_s": [
+        0.1538,
+        0.2308,
+        0.4923
+      ],
+      "notes_per_second": 3.25,
+      "unoccupied_beat_fraction": 0.125,
+      "onset_subdivision_counts": {
+        "0": 19,
+        "0.5": 21,
+        "0.25": 15,
+        "0.75": 9
+      },
+      "chord_changes": 16,
+      "arrangement_events": {
+        "lead": 64,
+        "instrument": 479,
+        "drums": 276
+      }
+    },
+    {
+      "id": "outro",
+      "label": "Outro",
+      "start_beat": 272,
+      "end_beat": 284,
+      "notes": 0,
+      "range": null,
+      "tessitura_p05_p50_p95": null,
+      "duration_p10_p50_p90_s": null,
+      "notes_per_second": 0.0,
+      "unoccupied_beat_fraction": 1.0,
+      "onset_subdivision_counts": {},
+      "chord_changes": 3,
+      "arrangement_events": {
+        "instrument": 40,
+        "drums": 13
+      }
+    }
+  ],
+  "authored_tonal_center": null,
+  "chord_events_per_minute": 48.75,
+  "lead": {
+    "notes": 236,
+    "range": [
+      61,
+      78
+    ],
+    "tessitura_p05_p50_p95": [
+      63.5,
+      71.0,
+      76.0
+    ],
+    "duration_p10_p50_p90_s": [
+      0.1538,
+      0.2308,
+      0.4923
+    ],
+    "notes_per_second": 2.701,
+    "unoccupied_beat_fraction": 0.271,
+    "onset_subdivision_counts": {
+      "0.5": 77,
+      "0": 77,
+      "0.75": 26,
+      "0.25": 56
+    }
+  },
+  "highest_note_position": 0.3468,
+  "phrase_entries": [
+    {
+      "id": "p01",
+      "start": 16,
+      "first_onset": 16.5
+    },
+    {
+      "id": "p02",
+      "start": 24,
+      "first_onset": 24.25
+    },
+    {
+      "id": "p03",
+      "start": 32,
+      "first_onset": 32.25
+    },
+    {
+      "id": "p04",
+      "start": 40,
+      "first_onset": 40.25
+    },
+    {
+      "id": "p05",
+      "start": 48,
+      "first_onset": 48.5
+    },
+    {
+      "id": "p06",
+      "start": 56,
+      "first_onset": 56.5
+    },
+    {
+      "id": "p07",
+      "start": 64,
+      "first_onset": 64
+    },
+    {
+      "id": "p08",
+      "start": 72,
+      "first_onset": 72
+    },
+    {
+      "id": "p09",
+      "start": 80,
+      "first_onset": 80
+    },
+    {
+      "id": "p10",
+      "start": 88,
+      "first_onset": 88
+    },
+    {
+      "id": "p11",
+      "start": 96,
+      "first_onset": 96
+    },
+    {
+      "id": "p12",
+      "start": 104,
+      "first_onset": 104.25
+    },
+    {
+      "id": "p13",
+      "start": 112,
+      "first_onset": 112.25
+    },
+    {
+      "id": "p14",
+      "start": 120,
+      "first_onset": 120.25
+    },
+    {
+      "id": "p15",
+      "start": 128,
+      "first_onset": 128
+    },
+    {
+      "id": "p16",
+      "start": 136,
+      "first_onset": 136
+    },
+    {
+      "id": "p17",
+      "start": 144,
+      "first_onset": 144.25
+    },
+    {
+      "id": "p18",
+      "start": 152,
+      "first_onset": 152
+    },
+    {
+      "id": "p19",
+      "start": 176,
+      "first_onset": 176.5
+    },
+    {
+      "id": "p20",
+      "start": 184,
+      "first_onset": 184.5
+    },
+    {
+      "id": "p21",
+      "start": 192,
+      "first_onset": 192.5
+    },
+    {
+      "id": "p22",
+      "start": 200,
+      "first_onset": 200
+    },
+    {
+      "id": "p23",
+      "start": 208,
+      "first_onset": 208
+    },
+    {
+      "id": "p24",
+      "start": 216,
+      "first_onset": 216.25
+    },
+    {
+      "id": "p25",
+      "start": 224,
+      "first_onset": 224.25
+    },
+    {
+      "id": "p26",
+      "start": 232,
+      "first_onset": 232
+    },
+    {
+      "id": "p27",
+      "start": 240,
+      "first_onset": 240
+    },
+    {
+      "id": "p28",
+      "start": 248,
+      "first_onset": 248
+    },
+    {
+      "id": "p29",
+      "start": 256,
+      "first_onset": 256
+    },
+    {
+      "id": "p30",
+      "start": 264,
+      "first_onset": 264
+    }
+  ],
+  "intervals": {
+    "-5": 7,
+    "-4": 1,
+    "-3": 24,
+    "-2": 47,
+    "-1": 11,
+    "0": 54,
+    "1": 9,
+    "2": 39,
+    "3": 33,
+    "4": 8,
+    "5": 2
+  },
+  "pitch_classes": {
+    "1": 46,
+    "2": 34,
+    "4": 55,
+    "6": 34,
+    "8": 8,
+    "9": 26,
+    "11": 33
+  },
+  "motifs": [
+    {
+      "intervals": [
+        3,
+        0,
+        2,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        2.5,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        2.08,
+        1.5,
+        2.0
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0076",
+        "n0107",
+        "n0172",
+        "n0204"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        0,
+        2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        2.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        2.08,
+        1.5
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0076",
+        "n0107",
+        "n0172",
+        "n0204"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        2,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.667,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.387,
+        1.0,
+        1.333
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0077",
+        "n0108",
+        "n0173",
+        "n0205"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        2.08
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0076",
+        "n0107",
+        "n0172",
+        "n0204"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.667
+      ],
+      "duration_ratios": [
+        1.0,
+        1.387,
+        1.0
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0077",
+        "n0108",
+        "n0173",
+        "n0205"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        -2
+      ],
+      "onset_ratios": [
+        1.202,
+        0.721
+      ],
+      "duration_ratios": [
+        1.0,
+        0.721,
+        0.962
+      ],
+      "count": 4,
+      "first_notes": [
+        "n0078",
+        "n0109",
+        "n0174",
+        "n0206"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.5
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0015",
+        "n0115",
+        "n0212"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0029",
+        "n0052",
+        "n0164"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        1.5
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0031",
+        "n0116",
+        "n0213"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0117",
+        "n0134",
+        "n0214"
+      ]
+    },
+    {
+      "intervals": [
+        -2,
+        -1
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0118",
+        "n0215",
+        "n0223"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "count": 3,
+      "first_notes": [
+        "n0160",
+        "n0199",
+        "n0230"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        2,
+        -2,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.667,
+        1.0,
+        1.333
+      ],
+      "duration_ratios": [
+        1.0,
+        1.387,
+        1.0,
+        1.333,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0077",
+        "n0173"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        -2,
+        -2,
+        -3
+      ],
+      "onset_ratios": [
+        1.202,
+        0.721,
+        0.962,
+        0.721
+      ],
+      "duration_ratios": [
+        1.0,
+        0.721,
+        0.962,
+        0.721,
+        1.538
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0078",
+        "n0174"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        3,
+        -3,
+        1
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        1.0,
+        2.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        1.0,
+        2.0,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0083",
+        "n0179"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        -3,
+        1,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        0.667,
+        1.333,
+        0.667
+      ],
+      "duration_ratios": [
+        1.0,
+        0.667,
+        1.333,
+        0.667,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0084",
+        "n0180"
+      ]
+    },
+    {
+      "intervals": [
+        -3,
+        1,
+        0,
+        2
+      ],
+      "onset_ratios": [
+        1.0,
+        2.0,
+        1.0,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        2.0,
+        1.0,
+        1.5,
+        2.08
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0085",
+        "n0181"
+      ]
+    },
+    {
+      "intervals": [
+        1,
+        0,
+        2,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        0.5,
+        0.75,
+        1.25
+      ],
+      "duration_ratios": [
+        1.0,
+        0.5,
+        0.75,
+        1.04,
+        1.8
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0086",
+        "n0182"
+      ]
+    },
+    {
+      "intervals": [
+        4,
+        -2,
+        2,
+        3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        1.0,
+        2.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        1.0,
+        2.0,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0091",
+        "n0187"
+      ]
+    },
+    {
+      "intervals": [
+        -2,
+        2,
+        3,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        0.667,
+        1.333,
+        0.667
+      ],
+      "duration_ratios": [
+        1.0,
+        0.667,
+        1.333,
+        0.667,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0092",
+        "n0188"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        3,
+        0,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        2.0,
+        1.0,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        2.0,
+        1.0,
+        1.5,
+        2.08
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0093",
+        "n0189"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        0,
+        -2,
+        -3
+      ],
+      "onset_ratios": [
+        1.0,
+        0.5,
+        0.75,
+        1.25
+      ],
+      "duration_ratios": [
+        1.0,
+        0.5,
+        0.75,
+        1.04,
+        1.8
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0094",
+        "n0190"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        2,
+        -2,
+        -3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.667,
+        1.0,
+        1.333
+      ],
+      "duration_ratios": [
+        1.0,
+        1.387,
+        1.0,
+        1.333,
+        1.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0108",
+        "n0205"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        -2,
+        -3,
+        1
+      ],
+      "onset_ratios": [
+        1.202,
+        0.721,
+        0.962,
+        0.721
+      ],
+      "duration_ratios": [
+        1.0,
+        0.721,
+        0.962,
+        0.721,
+        1.538
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0109",
+        "n0206"
+      ]
+    },
+    {
+      "intervals": [
+        4,
+        0,
+        3,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.5,
+        1.5
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0114",
+        "n0211"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        3,
+        0,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        1.5,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0115",
+        "n0212"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        0,
+        -2,
+        -1
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        1.5,
+        1.5,
+        1.5
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0116",
+        "n0213"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        -2,
+        -1,
+        -2
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.387
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0117",
+        "n0214"
+      ]
+    },
+    {
+      "intervals": [
+        -2,
+        -1,
+        -2,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.667
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.0,
+        1.387,
+        2.267
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0118",
+        "n0215"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        3,
+        -3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        2.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        2.0,
+        1.5
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0061",
+        "n0165"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        3,
+        0
+      ],
+      "onset_ratios": [
+        1.0,
+        1.0,
+        1.667
+      ],
+      "duration_ratios": [
+        1.0,
+        1.0,
+        1.387,
+        2.733
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0072",
+        "n0168"
+      ]
+    },
+    {
+      "intervals": [
+        2,
+        -2,
+        -2
+      ],
+      "onset_ratios": [
+        1.202,
+        0.721,
+        0.962
+      ],
+      "duration_ratios": [
+        1.0,
+        0.721,
+        0.962,
+        0.721
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0078",
+        "n0174"
+      ]
+    },
+    {
+      "intervals": [
+        -2,
+        -2,
+        -3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.333,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.333,
+        1.0,
+        2.133
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0079",
+        "n0175"
+      ]
+    },
+    {
+      "intervals": [
+        0,
+        3,
+        -3
+      ],
+      "onset_ratios": [
+        1.0,
+        1.5,
+        1.0
+      ],
+      "duration_ratios": [
+        1.0,
+        1.5,
+        1.0,
+        2.0
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0083",
+        "n0179"
+      ]
+    },
+    {
+      "intervals": [
+        3,
+        -3,
+        1
+      ],
+      "onset_ratios": [
+        1.0,
+        0.667,
+        1.333
+      ],
+      "duration_ratios": [
+        1.0,
+        0.667,
+        1.333,
+        0.667
+      ],
+      "count": 2,
+      "first_notes": [
+        "n0084",
+        "n0180"
+      ]
+    }
+  ],
+  "harmony": [
+    {
+      "id": "n0000",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0001",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0002",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0003",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0004",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0005",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0006",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0007",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0008",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0009",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0010",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0011",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0012",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0013",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0014",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0015",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0016",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0017",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0018",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0019",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0020",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0021",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0022",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0023",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0024",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0025",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0026",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0027",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0028",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0029",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0030",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0031",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0032",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0033",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0034",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0035",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0036",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0037",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0038",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0039",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0040",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0041",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0042",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0043",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0044",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0045",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0046",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0047",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0048",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0049",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0050",
+      "symbol": "C#m",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0051",
+      "symbol": "C#m",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0052",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0053",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0054",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0055",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0056",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0057",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0058",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0059",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0060",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0061",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0062",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0063",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0064",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0065",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0066",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0067",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0068",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0069",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0070",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0071",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0072",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0073",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0074",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0075",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0076",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0077",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0078",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0079",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0080",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0081",
+      "symbol": "E/G#",
+      "bass": 32,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0082",
+      "symbol": "E/G#",
+      "bass": 32,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0083",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0084",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0085",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0086",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0087",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0088",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0089",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0090",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0091",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0092",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0093",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0094",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0095",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0096",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0097",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0098",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0099",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0100",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0101",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0102",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0103",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0104",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0105",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0106",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0107",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0108",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0109",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0110",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0111",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0112",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0113",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0114",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0115",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0116",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0117",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0118",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0119",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0120",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0121",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0122",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0123",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0124",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0125",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0126",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0127",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0128",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0129",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0130",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0131",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0132",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0133",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0134",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0135",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0136",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0137",
+      "symbol": "C#7",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0138",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0139",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0140",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0141",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0142",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0143",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0144",
+      "symbol": "A/C#",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0145",
+      "symbol": "A/C#",
+      "bass": 37,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0146",
+      "symbol": "A/C#",
+      "bass": 37,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0147",
+      "symbol": "A/C#",
+      "bass": 37,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0148",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0149",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0150",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0151",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0152",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0153",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0154",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0155",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0156",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0157",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0158",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0159",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0160",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0161",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0162",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0163",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0164",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0165",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0166",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0167",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0168",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0169",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0170",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0171",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0172",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0173",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0174",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0175",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0176",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0177",
+      "symbol": "E/G#",
+      "bass": 32,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0178",
+      "symbol": "E/G#",
+      "bass": 32,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0179",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0180",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0181",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0182",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0183",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0184",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0185",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0186",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0187",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0188",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0189",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0190",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0191",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0192",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0193",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0194",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0195",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0196",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0197",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0198",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0199",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0200",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0201",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0202",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0203",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0204",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0205",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0206",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0207",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0208",
+      "symbol": "F#m",
+      "bass": 30,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0209",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0210",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0211",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0212",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0213",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0214",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0215",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0216",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0217",
+      "symbol": "A/E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0218",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0219",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0220",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0221",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0222",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0223",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0224",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0225",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0226",
+      "symbol": "Bm",
+      "bass": 35,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0227",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "possible_neighbor_tone"
+    },
+    {
+      "id": "n0228",
+      "symbol": "D",
+      "bass": 38,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0229",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "unvoiced_tension"
+    },
+    {
+      "id": "n0230",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "possible_passing_tone"
+    },
+    {
+      "id": "n0231",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0232",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0233",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0234",
+      "symbol": "E",
+      "bass": 28,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    },
+    {
+      "id": "n0235",
+      "symbol": "A",
+      "bass": 33,
+      "roman": null,
+      "relation": "voiced_chord_tone"
+    }
+  ]
+}
